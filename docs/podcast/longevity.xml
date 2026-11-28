@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 20:38:57 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:13:13 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜11月26日：乳腺癌防复发，有了20多年来的第一款新激素药</title>
+      <description>本期：FDA 11月23日批准 Wilserdly（giredestrant）用于激素受体阳性、HER2阴性早期乳腺癌术后防复发，三期随机试验4170人，复发或死亡风险低30%（140例对196例），3年无病生存92.4%对89.6%，总生存未成熟。快讯：FDA批准 Welgemda（ribitol）为肢带型肌营养不良2I/R9型首款获批药，三期112人，12个月步行速度与肺功能改善，肌酸激酶平均下降82%。轮换位：CDC 11月25日更新，截至11月24日全美今年麻疹确诊6039例，97%与暴发相关，死亡9例。</description>
+      <pubDate>Thu, 26 Nov 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-11-26/audio.mp3" length="849102" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报｜11月25日：手术伤口涂一层抗菌糊，感染从一成降到百分之四</title>
       <description>本期：FDA批准首款直接涂于手术伤口的多西环素缓释糊剂Bacfenssi，三期双盲随机试验798人，术后30天手术部位感染4%对10%、治疗失败11%对18%，仅适用于切口超过20厘米的结直肠手术。快讯：FDA批准乌帕替尼为美国首款全身用白癜风疗法，两项三期614人，48周面部复色达标25%/23%对6%/7%。轮换位：肺癌靶向药neladalkib加速批准只依据单臂试验缓解率49%与32%，无对照、生存获益待确证。</description>

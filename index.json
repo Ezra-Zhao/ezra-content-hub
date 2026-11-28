@@ -5643,6 +5643,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-11-26",
+     "title": "长寿前沿日报｜11月26日：乳腺癌防复发，有了20多年来的第一款新激素药",
+     "scripture": "",
+     "theme": "本期：FDA 11月23日批准 Wilserdly（giredestrant）用于激素受体阳性、HER2阴性早期乳腺癌术后防复发，三期随机试验4170人，复发或死亡风险低30%（140例对196例），3年无病生存92.4%对89.6%，总生存未成熟。快讯：FDA批准 Welgemda（ribitol）为肢带型肌营养不良2I/R9型首款获批药，三期112人，12个月步行速度与肺功能改善，肌酸激酶平均下降82%。轮换位：CDC 11月25日更新，截至11月24日全美今年麻疹确诊6039例，97%与暴发相关，死亡9例。",
+     "audio": "content/longevity/2026-11-26/audio.mp3",
+     "page": "content/longevity/2026-11-26/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=z9Rg5cUGGjs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=z9Rg5cUGGjs"
+     }
+    },
+    {
      "date": "2026-11-25",
      "title": "长寿前沿日报｜11月25日：手术伤口涂一层抗菌糊，感染从一成降到百分之四",
      "scripture": "",
@@ -8729,8 +8745,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 32,
+   "count": 33,
    "items": [
+    {
+     "date": "2026-11-28",
+     "title": "今天13:28高潮7.5英尺，湾岸先防漫水",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-11-28-high-tide-weekend.md",
+     "page": "articles/baylocal/2026-11-28-high-tide-weekend.html"
+    },
     {
      "date": "2026-11-26",
      "title": "洪水警告今天到期，中午11:38高潮8.0英尺",
