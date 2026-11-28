@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 20:38:57 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 07:39:31 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜11月25日：核心通胀3.3%、增速上修4.3%，道指盘中跌1100点后收涨</title>
+      <description>&gt; 11月25日星期三，感恩节前最后一个完整交易日，数据齐发。10月核心PCE环比涨0.3%与预期一致、同比涨3.3%高于预期3.2%，为2023年11月以来最高；整体PCE同比涨3.8%，个人收入环比涨0.7%。三季度GDP二次估值年化增长4.3%，初值3.4%，上修0.9个百分点、为三年最快，消费支出由3.8%上修至4.2%。初请失业金18.9万低于预期20万；耐用品订单涨0.2%低于预期；新屋销售年化70.1万套、环比跳升14.2%。美联储褐皮书：12个辖区8个增长、4个持平，投入成本涨幅快于售价、难以转嫁，工资温和上涨、消费持平。收盘：道指盘中一度跌1100点，收涨0.33%报50182.95点；标普500收跌0.25%报7182.78点；纳指收跌0.62%报23585.80点，英伟达跌3.9%。明天：感恩节休市，周五提前至美东13:00收市；12月8-9日议息会议。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。</description>
+      <pubDate>Wed, 25 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-11-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-11-25/audio.mp3" length="852027" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜11月24日：消费者信心跳升到103.3，道指首次收在五万点上方</title>
       <description>&gt; 11月24日星期二，今天三份数据好于预期、股市分化。咨商会消费者信心指数11月为103.3，较10月修正后的91.9跳升11.4点，远超预期92.5，为2025年1月以来最高；标普凯斯席勒20城房价9月同比涨2.6%，全国指数同比涨2.1%、低于9月通胀3.7%，实际房价连续16个月下降；里奇蒙联储制造业综合指数11月升到3，地区制造业回到扩张一侧。收盘分化：道指收50018.70点、涨0.85%，首次收在五万点上方；标普500收7201.09点、跌0.50%；纳指收23733.54点、跌1.48%；恐慌指数回落到26.36。明日前瞻：周三08:30 ET公布10月核心PCE与三季度GDP二次估值，下午公布美联储褐皮书；周四感恩节休市。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线，模型eleven_v3）。</description>
