@@ -3785,6 +3785,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-11-25",
+     "title": "美股盘后小结 11月25日：早盘大跌午后收复+强增长热通胀同至",
+     "scripture": "",
+     "theme": "美股盘后小结，11月25日，星期三。感恩节前最后一个完整交易日，早盘恐慌大跌，午后大幅收复大半跌幅。",
+     "audio": "content/stocks-pm/2026-11-25/audio.mp3",
+     "page": "content/stocks-pm/2026-11-25/index.md",
+     "duration_sec": 61,
+     "duration": "1:01",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-24",
      "title": "美股盘后小结 11月24日：暴涨后回吐纳指跌约2%+零售财报超预期",
      "scripture": "",
@@ -4345,7 +4361,7 @@
      }
     }
    ],
-   "count": 35,
+   "count": 36,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -5013,6 +5029,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-11-25",
+     "title": "美国百指日报·晚间速报｜11月25日：核心通胀3.3%、增速上修4.3%，道指盘中跌1100点后收涨",
+     "scripture": "",
+     "theme": "> 11月25日星期三，感恩节前最后一个完整交易日，数据齐发。10月核心PCE环比涨0.3%与预期一致、同比涨3.3%高于预期3.2%，为2023年11月以来最高；整体PCE同比涨3.8%，个人收入环比涨0.7%。三季度GDP二次估值年化增长4.3%，初值3.4%，上修0.9个百分点、为三年最快，消费支出由3.8%上修至4.2%。初请失业金18.9万低于预期20万；耐用品订单涨0.2%低于预期；新屋销售年化70.1万套、环比跳升14.2%。美联储褐皮书：12个辖区8个增长、4个持平，投入成本涨幅快于售价、难以转嫁，工资温和上涨、消费持平。收盘：道指盘中一度跌1100点，收涨0.33%报50182.95点；标普500收跌0.25%报7182.78点；纳指收跌0.62%报23585.80点，英伟达跌3.9%。明天：感恩节休市，周五提前至美东13:00收市；12月8-9日议息会议。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。",
+     "audio": "content/fred-pm/2026-11-25/audio.mp3",
+     "page": "content/fred-pm/2026-11-25/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-24",
      "title": "美国百指日报·晚间速报｜11月24日：消费者信心跳升到103.3，道指首次收在五万点上方",
      "scripture": "",
@@ -5589,7 +5621,7 @@
      }
     }
    ],
-   "count": 36,
+   "count": 37,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -5610,6 +5642,22 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-11-25",
+     "title": "长寿前沿日报｜11月25日：手术伤口涂一层抗菌糊，感染从一成降到百分之四",
+     "scripture": "",
+     "theme": "本期：FDA批准首款直接涂于手术伤口的多西环素缓释糊剂Bacfenssi，三期双盲随机试验798人，术后30天手术部位感染4%对10%、治疗失败11%对18%，仅适用于切口超过20厘米的结直肠手术。快讯：FDA批准乌帕替尼为美国首款全身用白癜风疗法，两项三期614人，48周面部复色达标25%/23%对6%/7%。轮换位：肺癌靶向药neladalkib加速批准只依据单臂试验缓解率49%与32%，无对照、生存获益待确证。",
+     "audio": "content/longevity/2026-11-25/audio.mp3",
+     "page": "content/longevity/2026-11-25/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=AarnnhWnJyc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AarnnhWnJyc"
+     }
+    },
     {
      "date": "2026-11-24",
      "title": "长寿前沿日报｜11月24日：胃肠间质瘤联合新药，无进展时间接近翻倍",
@@ -6571,7 +6619,7 @@
      }
     }
    ],
-   "count": 60,
+   "count": 61,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -6593,6 +6641,54 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-11-27",
+     "title": "硅谷科技日报·晚间版｜11月27日：智能体进邮箱和日历，明年二月起只能走官方通道",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月27日，星期五。头条：智能体进邮箱和日历，明年二月起只能走官方通道。",
+     "audio": "content/silicon-valley/2026-11-27-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-27-pm/index.md",
+     "duration_sec": 123,
+     "duration": "2:03",
+     "video_url": "https://www.youtube.com/watch?v=XPI-wVXxs7o",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=XPI-wVXxs7o"
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "title": "硅谷科技日报｜11月26日：通用大模型自己设计蛋白质，实验室测出了结合",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年11月26日，星期四。头条：通用大模型只靠推理和代码，自己设计出了能用的蛋白质。",
+     "audio": "content/silicon-valley/2026-11-26/audio.mp3",
+     "page": "content/silicon-valley/2026-11-26/index.md",
+     "duration_sec": 130,
+     "duration": "2:10",
+     "video_url": "https://www.youtube.com/watch?v=pVT3CTt3vh4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=pVT3CTt3vh4"
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "title": "硅谷科技日报·晚间版｜11月26日：给聊天助手供数的接口，换了一种编程语言重写",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月26日，星期四。头条：给聊天助手供数的接口，换了一种编程语言重写。",
+     "audio": "content/silicon-valley/2026-11-26-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-26-pm/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=iaeZGu6hIwo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=iaeZGu6hIwo"
+     }
+    },
+    {
      "date": "2026-11-25",
      "title": "硅谷科技日报｜11月25日：大模型瘦身近九成，普通电脑也能跑",
      "scripture": "",
@@ -6606,6 +6702,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=Jc-qIGg-z2c"
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "title": "硅谷科技日报·晚间版｜11月25日：一句话生成的小工具，能装成桌面应用了",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月25日，星期三。头条：一句话生成的小工具，能装成桌面应用了。",
+     "audio": "content/silicon-valley/2026-11-25-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-25-pm/index.md",
+     "duration_sec": 110,
+     "duration": "1:50",
+     "video_url": "https://www.youtube.com/watch?v=5xbmf0CqK3c",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=5xbmf0CqK3c"
      }
     },
     {
@@ -7441,7 +7553,7 @@
      }
     }
    ],
-   "count": 53,
+   "count": 57,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -7959,7 +8071,7 @@
      }
     }
    ],
-   "count": 29,
+   "count": 31,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
@@ -8069,11 +8181,11 @@
      "page": "content/bay-area-benefits/2026-11-05/index.md",
      "duration_sec": 98,
      "duration": "1:38",
-     "video_url": "https://www.youtube.com/watch?v=Qql2YyIUXbc",
+     "video_url": "https://www.youtube.com/watch?v=dhuLQVGNVqQ",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Qql2YyIUXbc"
+      "youtube": "https://www.youtube.com/watch?v=dhuLQVGNVqQ"
      }
     },
     {
@@ -8257,7 +8369,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 15,
+   "count": 16,
    "related": [
     "news-am",
     "news-pm",
@@ -8268,6 +8380,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-11-24",
+     "title": "《弹古论今》11月24日｜打到利比亚的无人艇：对照围魏救赵",
+     "scripture": "",
+     "theme": "乌克兰十一月二十二日以海上无人艇在利比亚班加西港击沉俄军轻型护卫舰水星号、击中受制裁货船安加拉号，同一周打击半径从黑海拉到地中海与波罗的海；三枚俄军巡航导弹落入波兰、北约向波兰部署预警机。对应的旧剧本是围魏救赵：前三五四年魏围赵邯郸，孙膑批亢捣虚、引兵疾走大梁，前三五三年桂陵大破魏军。正面僵持时弱势方以廉价远袭打对方远端空虚处；不同在于大梁是必救之都、海外舰艇可弃，且今天战火外溢第三国的门槛低得多。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-24/audio.mp3",
+     "page": "content/history-rhymes/2026-11-24/index.md",
+     "duration_sec": 444,
+     "duration": "7:24",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-11-23",
      "title": "《弹古论今》11月23日｜十一天闪电复职：对照明英宗夺门之变",
@@ -8569,8 +8697,32 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 31,
+   "count": 34,
    "items": [
+    {
+     "date": "2026-11-29",
+     "title": "今天14:32高潮6.8英尺，洪水提示下午到期",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-11-29-high-tide-last-day.md",
+     "page": "articles/baylocal/2026-11-29-high-tide-last-day.html"
+    },
+    {
+     "date": "2026-11-28",
+     "title": "今天13:28高潮7.5英尺，湾岸先防漫水",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-11-28-high-tide-weekend.md",
+     "page": "articles/baylocal/2026-11-28-high-tide-weekend.html"
+    },
+    {
+     "date": "2026-11-26",
+     "title": "洪水警告今天到期，中午11:38高潮8.0英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-11-26-flood-warning-thanksgiving-day.md",
+     "page": "articles/baylocal/2026-11-26-flood-warning-thanksgiving-day.html"
+    },
     {
      "date": "2026-11-25",
      "title": "今天10:49高潮8.5英尺，湾岸低洼先防漫水",
