@@ -8777,8 +8777,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 33,
+   "count": 34,
    "items": [
+    {
+     "date": "2026-11-29",
+     "title": "今天14:32高潮6.8英尺，洪水提示下午到期",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-11-29-high-tide-last-day.md",
+     "page": "articles/baylocal/2026-11-29-high-tide-last-day.html"
+    },
     {
      "date": "2026-11-28",
      "title": "今天13:28高潮7.5英尺，湾岸先防漫水",
