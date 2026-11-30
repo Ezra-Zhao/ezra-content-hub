@@ -8293,11 +8293,11 @@
      "page": "content/bay-area-benefits/2026-11-05/index.md",
      "duration_sec": 98,
      "duration": "1:38",
-     "video_url": "https://www.youtube.com/watch?v=Qql2YyIUXbc",
+     "video_url": "https://www.youtube.com/watch?v=dhuLQVGNVqQ",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Qql2YyIUXbc"
+      "youtube": "https://www.youtube.com/watch?v=dhuLQVGNVqQ"
      }
     },
     {
@@ -8809,8 +8809,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "date": "2026-11-30",
+     "title": "昨天停电致绿线红线停运，昨晚已恢复",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-11-30-bart-outage-recovered.md",
+     "page": "articles/baylocal/2026-11-30-bart-outage-recovered.html"
+    },
     {
      "date": "2026-11-29",
      "title": "今天14:32高潮6.8英尺，洪水提示下午到期",
