@@ -312,7 +312,7 @@
 </div>
 <script>
 (function(){
-  var onPages = location.hostname.indexOf('github.io') !== -1;
+  var onPages = location.protocol === 'http:' || location.protocol === 'https:';
   var BASE = onPages ? 'https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/' : '../';
   function esc(s){return (s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   var STATIC = [
