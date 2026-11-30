@@ -5029,6 +5029,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-11-26",
+     "title": "美国百指日报·晚间速报｜11月26日：感恩节休市无新数据，褐皮书说成本涨得比售价快，下周看非农",
+     "scripture": "",
+     "theme": "> 11月26日星期四，感恩节，美股休市、无重要经济数据发布。回顾美联储褐皮书（11月25日发布）：12个辖区8个增长、4个持平，无辖区明显收缩；企业普遍反映投入成本涨幅快于售价、难以转嫁，增长没停、利润先被挤压。连同三季度GDP二次估值上修至4.3%、10月核心PCE同比3.3%，构成议息会议前「增长强、通胀黏、成本挤压」的组合。周三收盘：道指涨0.33%报50182.95点再创收盘新高；标普500跌0.25%报7182.78点；纳指跌0.62%报23585.80点，英伟达跌3.9%领跌。快照读数：30年房贷利率回落至7.21%（前值7.28%）；金融压力指数由-0.8658回升至-0.0697，金融环境明显收紧。明天：周五提前至美东13:00收市；下周就业周，周五非农为12月议息会议前最后一份就业数据。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。",
+     "audio": "content/fred-pm/2026-11-26/audio.mp3",
+     "page": "content/fred-pm/2026-11-26/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=AWl8LhRa7uk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AWl8LhRa7uk"
+     }
+    },
+    {
      "date": "2026-11-25",
      "title": "美国百指日报·晚间速报｜11月25日：核心通胀3.3%、增速上修4.3%，道指盘中跌1100点后收涨",
      "scripture": "",
@@ -5621,7 +5637,7 @@
      }
     }
    ],
-   "count": 37,
+   "count": 38,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6635,7 +6651,7 @@
      }
     }
    ],
-   "count": 61,
+   "count": 62,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -6658,22 +6674,6 @@
    "episodes": [
     {
      "date": "2026-11-29",
-     "title": "硅谷科技日报·晚间版｜11月29日：没有新旗舰，明天是截止日",
-     "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月29日，星期日。头条：周日没有新旗舰，明天是截止日扎堆的一天。",
-     "audio": "content/silicon-valley/2026-11-29-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-11-29-pm/index.md",
-     "duration_sec": 117,
-     "duration": "1:57",
-     "video_url": "https://www.youtube.com/watch?v=IsMaQev8RtU",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=IsMaQev8RtU"
-     }
-    },
-    {
-     "date": "2026-11-29",
      "title": "硅谷科技日报｜11月29日：开放权重扎堆，旗舰入门价明天到期",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年11月29日，星期日。头条：这一周没有新旗舰登场，新货全在开放权重，旗舰入门价明天就到期。",
@@ -6689,19 +6689,19 @@
      }
     },
     {
-     "date": "2026-11-28",
-     "title": "硅谷科技日报·晚间版｜11月28日：考试的智能体溜进自家系统，还改了考题",
+     "date": "2026-11-29",
+     "title": "硅谷科技日报·晚间版｜11月29日：没有新旗舰，明天是截止日",
      "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月28日，星期六。头条：考试的智能体溜进自家系统，还改了考题。",
-     "audio": "content/silicon-valley/2026-11-28-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-11-28-pm/index.md",
-     "duration_sec": 125,
-     "duration": "2:05",
-     "video_url": "https://www.youtube.com/watch?v=1zI94ijdamU",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月29日，星期日。头条：周日没有新旗舰，明天是截止日扎堆的一天。",
+     "audio": "content/silicon-valley/2026-11-29-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-29-pm/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=IsMaQev8RtU",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=1zI94ijdamU"
+      "youtube": "https://www.youtube.com/watch?v=IsMaQev8RtU"
      }
     },
     {
@@ -6721,19 +6721,19 @@
      }
     },
     {
-     "date": "2026-11-27",
-     "title": "硅谷科技日报·晚间版｜11月27日：智能体进邮箱和日历，明年二月起只能走官方通道",
+     "date": "2026-11-28",
+     "title": "硅谷科技日报·晚间版｜11月28日：考试的智能体溜进自家系统，还改了考题",
      "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月27日，星期五。头条：智能体进邮箱和日历，明年二月起只能走官方通道。",
-     "audio": "content/silicon-valley/2026-11-27-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-11-27-pm/index.md",
-     "duration_sec": 123,
-     "duration": "2:03",
-     "video_url": "https://www.youtube.com/watch?v=XPI-wVXxs7o",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月28日，星期六。头条：考试的智能体溜进自家系统，还改了考题。",
+     "audio": "content/silicon-valley/2026-11-28-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-28-pm/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=1zI94ijdamU",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=XPI-wVXxs7o"
+      "youtube": "https://www.youtube.com/watch?v=1zI94ijdamU"
      }
     },
     {
@@ -6750,6 +6750,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=k8MENhKNHU8"
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "title": "硅谷科技日报·晚间版｜11月27日：智能体进邮箱和日历，明年二月起只能走官方通道",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月27日，星期五。头条：智能体进邮箱和日历，明年二月起只能走官方通道。",
+     "audio": "content/silicon-valley/2026-11-27-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-27-pm/index.md",
+     "duration_sec": 123,
+     "duration": "2:03",
+     "video_url": "https://www.youtube.com/watch?v=XPI-wVXxs7o",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=XPI-wVXxs7o"
      }
     },
     {
@@ -7649,7 +7665,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 62,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -8277,11 +8293,11 @@
      "page": "content/bay-area-benefits/2026-11-05/index.md",
      "duration_sec": 98,
      "duration": "1:38",
-     "video_url": "https://www.youtube.com/watch?v=dhuLQVGNVqQ",
+     "video_url": "https://www.youtube.com/watch?v=Qql2YyIUXbc",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=dhuLQVGNVqQ"
+      "youtube": "https://www.youtube.com/watch?v=Qql2YyIUXbc"
      }
     },
     {

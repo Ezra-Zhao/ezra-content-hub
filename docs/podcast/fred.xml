@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 19:09:10 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:42:50 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜11月26日：感恩节休市无新数据，褐皮书说成本涨得比售价快，下周看非农</title>
+      <description>&gt; 11月26日星期四，感恩节，美股休市、无重要经济数据发布。回顾美联储褐皮书（11月25日发布）：12个辖区8个增长、4个持平，无辖区明显收缩；企业普遍反映投入成本涨幅快于售价、难以转嫁，增长没停、利润先被挤压。连同三季度GDP二次估值上修至4.3%、10月核心PCE同比3.3%，构成议息会议前「增长强、通胀黏、成本挤压」的组合。周三收盘：道指涨0.33%报50182.95点再创收盘新高；标普500跌0.25%报7182.78点；纳指跌0.62%报23585.80点，英伟达跌3.9%领跌。快照读数：30年房贷利率回落至7.21%（前值7.28%）；金融压力指数由-0.8658回升至-0.0697，金融环境明显收紧。明天：周五提前至美东13:00收市；下周就业周，周五非农为12月议息会议前最后一份就业数据。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。</description>
+      <pubDate>Thu, 26 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-11-26/audio.mp3" length="850147" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜11月25日：核心通胀3.3%、增速上修4.3%，道指盘中跌1100点后收涨</title>
       <description>&gt; 11月25日星期三，感恩节前最后一个完整交易日，数据齐发。10月核心PCE环比涨0.3%与预期一致、同比涨3.3%高于预期3.2%，为2023年11月以来最高；整体PCE同比涨3.8%，个人收入环比涨0.7%。三季度GDP二次估值年化增长4.3%，初值3.4%，上修0.9个百分点、为三年最快，消费支出由3.8%上修至4.2%。初请失业金18.9万低于预期20万；耐用品订单涨0.2%低于预期；新屋销售年化70.1万套、环比跳升14.2%。美联储褐皮书：12个辖区8个增长、4个持平，投入成本涨幅快于售价、难以转嫁，工资温和上涨、消费持平。收盘：道指盘中一度跌1100点，收涨0.33%报50182.95点；标普500收跌0.25%报7182.78点；纳指收跌0.62%报23585.80点，英伟达跌3.9%。明天：感恩节休市，周五提前至美东13:00收市；12月8-9日议息会议。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。</description>
