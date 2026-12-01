@@ -8962,6 +8962,35 @@
     }
    ],
    "count": 5
+  },
+  {
+   "id": "yishixianfeng",
+   "name": "以史先锋",
+   "slot": "考据",
+   "desc": "考据节目：流传甚广的历史事件与超常说法，先过科学的检验，再过圣经的标准，两头都验一验。",
+   "category": "历史",
+   "episodes": [
+    {
+     "date": "2026-11-03",
+     "title": "灵魂出体是真的吗｜罗伯特·门罗飘出身体四十年，实验室验到了哪一步",
+     "theme": "出体的「感觉」从哪来，实验室有答案；意识能否离开大脑独立存在，科学没证实、也没证伪——保罗的「被提」另有一套说法。",
+     "audio": "content/yishixianfeng/2026-11-03/audio.mp3",
+     "page": "content/yishixianfeng/2026-11-03/index.md",
+     "duration_sec": 193,
+     "duration": "3:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    }
+   ],
+   "count": 1,
+   "related": [
+    "history-rhymes",
+    "sermons"
+   ]
   }
  ],
  "articles": [

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>以史先锋｜Guangyi Zhao</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/yishixianfeng.xml" rel="self" type="application/rss+xml"/>
+    <description>以史先锋：Guangyi Zhao 的考据节目——流传甚广的历史事件与超常说法，先过科学的检验，再过圣经的标准，两头都验一验：灵魂出体、预知实验、濒死体验、双耳节拍……哪些站得住，哪些只是传说。关键词：历史、考据、科学检验、信仰。全部节目：https://ezrazhao.com/ 同组节目：《每日灵修》《瓦器分享》《小憩片刻》也在本枢纽更新。</description>
+    <language>zh-CN</language>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-yishi.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-yishi.png</url>
+      <title>以史先锋｜Guangyi Zhao</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="History"/>
+    <itunes:keywords>历史,考据,科学,信仰,灵魂出体,濒死体验</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>灵魂出体是真的吗｜罗伯特·门罗飘出身体四十年，实验室验到了哪一步</title>
+      <description>1958 年，美国广播人罗伯特·门罗开始经历「灵魂出体」，1971 年写成《灵魂出体之旅》，这个说法就此传开。本集先看实验室二十多年的检验：2002 年《自然》杂志的病例显示，电极刺激大脑角回就能造出出体感——「感觉从哪儿来」有了答案；但意识能不能离开大脑独立存在，科学没证实、也没证伪。最后回到圣经哥林多后书 12 章，看保罗说自己「被提到第三层天」时，为什么连说两次「我不知道」。</description>
+      <pubDate>Tue, 03 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">yishixianfeng-2026-11-03</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/yishixianfeng/2026-11-03/audio.mp3" length="3094701" type="audio/mpeg"/>
+      <itunes:duration>3:13</itunes:duration>
+    </item>
+  </channel>
+</rss>
