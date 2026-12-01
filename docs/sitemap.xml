@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ezrazhao.com/ar/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -194,13 +194,13 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/articles/baylocal/2026-11-26-flood-warning-thanksgiving-day.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/articles/baylocal/2026-11-28-high-tide-weekend.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -213,6 +213,12 @@
   <url>
     <loc>https://ezrazhao.com/articles/baylocal/2026-11-30-bart-outage-recovered.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ezrazhao.com/articles/baylocal/2026-12-01-coastal-flood-advisory.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -356,37 +362,37 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/books.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/de/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/en/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/es/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/fa/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/fr/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -404,37 +410,37 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/hi/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/id/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/it/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/ja/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/ko/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -452,7 +458,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/nl/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -709,6 +715,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-am-2026-11-26.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-am-2026-11-28.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-pm-2026-10-16.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>daily</changefreq>
@@ -955,8 +973,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-pm-2026-11-26.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-pm-2026-11-28.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ezrazhao.com/podcast/episodes/devotion/index.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1550,7 +1580,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/episodes/index.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1562,7 +1592,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/episodes/waqi/sermons-2026-10-08.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1610,13 +1640,13 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/preview.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/preview2.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1628,7 +1658,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/pt/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1640,7 +1670,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/ru/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1664,43 +1694,43 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/th/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/tl/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/tr/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/vi/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/zh-tw/index.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/audiobook.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/bay-area-benefits.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1730,55 +1760,55 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/devotion.xml</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/fred.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/history-rhymes.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/immigration.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/longevity.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/news.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/silicon-valley.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/stocks-pm.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/tangqa.xml</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
