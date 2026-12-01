@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 07:31:36 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:12:19 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜11月27日：皮肤感染抗生素，一针剂型获批</title>
+      <description>本期：企业11月27日宣布，FDA批准达巴万星注射液500毫克一瓶的液体制剂，单剂治疗成人与儿童急性细菌性皮肤感染；同成分新剂型、非新疗效。快讯：西格列汀仿制药同日获批上市，原研药美国年销售额约23亿美元，仿制价格未公布。轮换位：《自然·衰老》11月25日小鼠研究，骨细胞感知受力与衰老相关，仅小鼠与机制阶段、无人体数据；CDC麻疹本周无新数字，截至11月24日累计6039例、死亡9例，下次更新12月4日。</description>
+      <pubDate>Fri, 27 Nov 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-11-27/audio.mp3" length="676067" type="audio/mpeg"/>
+      <itunes:duration>1:25</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报｜11月26日：乳腺癌防复发，有了20多年来的第一款新激素药</title>
       <description>本期：FDA 11月23日批准 Wilserdly（giredestrant）用于激素受体阳性、HER2阴性早期乳腺癌术后防复发，三期随机试验4170人，复发或死亡风险低30%（140例对196例），3年无病生存92.4%对89.6%，总生存未成熟。快讯：FDA批准 Welgemda（ribitol）为肢带型肌营养不良2I/R9型首款获批药，三期112人，12个月步行速度与肺功能改善，肌酸激酶平均下降82%。轮换位：CDC 11月25日更新，截至11月24日全美今年麻疹确诊6039例，97%与暴发相关，死亡9例。</description>

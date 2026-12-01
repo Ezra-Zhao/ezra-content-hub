@@ -5659,6 +5659,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-11-27",
+     "title": "长寿前沿日报｜11月27日：皮肤感染抗生素，一针剂型获批",
+     "scripture": "",
+     "theme": "本期：企业11月27日宣布，FDA批准达巴万星注射液500毫克一瓶的液体制剂，单剂治疗成人与儿童急性细菌性皮肤感染；同成分新剂型、非新疗效。快讯：西格列汀仿制药同日获批上市，原研药美国年销售额约23亿美元，仿制价格未公布。轮换位：《自然·衰老》11月25日小鼠研究，骨细胞感知受力与衰老相关，仅小鼠与机制阶段、无人体数据；CDC麻疹本周无新数字，截至11月24日累计6039例、死亡9例，下次更新12月4日。",
+     "audio": "content/longevity/2026-11-27/audio.mp3",
+     "page": "content/longevity/2026-11-27/index.md",
+     "duration_sec": 85,
+     "duration": "1:25",
+     "video_url": "https://www.youtube.com/watch?v=Z1NrMhDoCD0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Z1NrMhDoCD0"
+     }
+    },
+    {
      "date": "2026-11-26",
      "title": "长寿前沿日报｜11月26日：乳腺癌防复发，有了20多年来的第一款新激素药",
      "scripture": "",
@@ -6651,7 +6667,7 @@
      }
     }
    ],
-   "count": 62,
+   "count": 63,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -6673,6 +6689,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-01",
+     "title": "硅谷科技日报｜12月1日：六千亿参数旗舰，正式版先走接口",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月1日，星期二。头条：6000亿参数的旗舰模型，正式版先走接口，权重还没放出来。",
+     "audio": "content/silicon-valley/2026-12-01/audio.mp3",
+     "page": "content/silicon-valley/2026-12-01/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=hVuy7Wghn7M",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=hVuy7Wghn7M"
+     }
+    },
+    {
      "date": "2026-11-30",
      "title": "硅谷科技日报｜11月30日：老模型今天退役，替换别等报错",
      "scripture": "",
@@ -6686,6 +6718,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=zHwpPlZ2VYs"
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "title": "硅谷科技日报·晚间版｜11月30日：两家领头实验室，同一天喊慢一点",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月30日，星期一。头条：两家领头实验室，同一天喊慢一点。",
+     "audio": "content/silicon-valley/2026-11-30-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-30-pm/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=PiQZjlLVlJ4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=PiQZjlLVlJ4"
      }
     },
     {
@@ -7679,25 +7727,9 @@
       "x": "",
       "youtube": ""
      }
-    },
-    {
-     "date": "2026-11-30",
-     "title": "硅谷科技日报·晚间版｜11月30日：两家领头实验室，同一天喊慢一点",
-     "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月30日，星期一。头条：两家领头实验室，同一天喊慢一点。",
-     "audio": "content/silicon-valley/2026-11-30-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-11-30-pm/index.md",
-     "duration_sec": 113,
-     "duration": "1:53",
-     "video_url": "https://www.youtube.com/watch?v=PiQZjlLVlJ4",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=PiQZjlLVlJ4"
-     }
     }
    ],
-   "count": 63,
+   "count": 65,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
