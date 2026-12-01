@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 20:07:47 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:33:13 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -21,6 +21,46 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] 安然躺下｜诗篇4:8：我必安然躺下睡觉｜睡前灵修</title>
+      <description>诗篇4:8：我必安然躺下睡觉——诗篇 4:8 的话陪你安然睡下，讲解与祷告均为原创。 经文：诗篇 4:8（和合本）</description>
+      <pubDate>Mon, 30 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-11-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-11-30/audio.mp3" length="669170" type="audio/mpeg"/>
+      <itunes:duration>1:24</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不要害怕｜以赛亚书41:10：我必用我公义的右手扶持你｜晨起读经</title>
+      <description>以赛亚书41:10：我必用我公义的右手扶持你——以赛亚书 41:10 的话陪你走今天这一步，讲解与祷告均为原创。 经文：以赛亚书 41:10（和合本）</description>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-11-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-11-30/audio.mp3" length="847221" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] 存好的盼望｜歌罗西书1:5：为你们存在天上的盼望｜睡前灵修</title>
+      <description>歌罗西书1:5：为你们存在天上的盼望——歌罗西书 1:5 的话陪你安然睡下，讲解改编自穆迪《天堂：它的盼望》、经彻底重写，祷告为原创。 经文：歌罗西书 1:5（和合本）</description>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-11-29/audio.mp3" length="707204" type="audio/mpeg"/>
+      <itunes:duration>1:28</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] 《每日灵修》中午版 2026-11-29｜马太福音11:29：心里就必得享安息｜午间灵修</title>
+      <description>马太福音11:29：心里就必得享安息——安息不在事情做完之后，在跟主同行之中；午间停靠两分钟，负祂的轭、学祂的样式，把最重的那一件先交在主手里，再一步一步走下午的路，讲解与祷告均为原创。 经文：马太福音 11:29（和合本）</description>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-11-29/audio.mp3" length="722460" type="audio/mpeg"/>
+      <itunes:duration>1:30</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不公平时｜诗篇97:2：公义和公平是祂宝座的根基｜晨起读经</title>
+      <description>诗篇97:2：公义和公平是祂宝座的根基——诗篇 97:2 的话陪你走今天这一步，讲解改编自陶恕《神的公义》、经彻底重写，祷告为原创。 经文：诗篇 97:2（和合本）</description>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-11-29/audio.mp3" length="781810" type="audio/mpeg"/>
+      <itunes:duration>1:38</itunes:duration>
+    </item>
     <item>
       <title>[PM] 不完整时｜诗篇18:30：祂的道完全，祂作盾牌｜睡前灵修</title>
       <description>诗篇18:30：祂的道完全，祂作盾牌——诗篇 18:30 的话陪你安然睡下，讲解改编自陶恕《神的完全》、经彻底重写，祷告为原创。 经文：诗篇 18:30（和合本）</description>
