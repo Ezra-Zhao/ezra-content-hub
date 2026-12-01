@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Un momento de descanso | Libros con Guangyi Zhao</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/jiangshu-es.xml" rel="self" type="application/rss+xml"/>
+    <description>Un momento de descanso: Guangyi Zhao habla de libros — un libro por episodio, de ocho a diez minutos, en rotación por negocios, tecnología, salud, teología e historia. Los libros modernos se interpretan; las lecturas completas son solo de clásicos de dominio público. Todos los programas: https://ezrazhao.com/</description>
+    <language>es</language>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-jiangshu.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-jiangshu.png</url>
+      <title>Un momento de descanso | Libros con Guangyi Zhao</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:keywords>libros,lectura,negocios,tecnología,historia,crecimiento personal</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Por qué la IA de pronto lee documentos largos | Transformer: la historia empieza con una maleta</title>
+      <description>Antes de 2017, la IA leía textos como en el juego del teléfono descompuesto: comprimía todo lo leído en una «maleta» de tamaño fijo, y en los textos largos lo primero que entraba acababa expulsado. El Transformer rompió la maleta: cada palabra mira directamente al texto original. Este episodio explica el mecanismo de atención y sus cuatro piezas —capa de atención, capa feed-forward, normalización y conexiones residuales— y cómo un simple «adivina la siguiente palabra» termina pareciendo razonamiento.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-es-ep002</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-es/ep002/audio.mp3" length="5410989" type="audio/mpeg"/>
+      <itunes:duration>5:38</itunes:duration>
+    </item>
+  </channel>
+</rss>

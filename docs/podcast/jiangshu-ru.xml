@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Минутка отдыха | Книги с Гуанъи Чжао</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/jiangshu-ru.xml" rel="self" type="application/rss+xml"/>
+    <description>Минутка отдыха: Гуанъи Чжао рассказывает о книгах — одна книга в выпуске, восемь–десять минут, ротация по темам: бизнес, технологии, здоровье, богословие и история. Современные книги только интерпретируются; полные чтения — только классика общественного достояния. Все программы: https://ezrazhao.com/</description>
+    <language>ru</language>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-jiangshu.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-jiangshu.png</url>
+      <title>Минутка отдыха | Книги с Гуанъи Чжао</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:keywords>книги,бизнес,технологии,история,личностный рост</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Почему стартапы терпят неудачу | «Личный MBA» Джоша Кауфмана: рынка, за которым вы гонитесь, просто не существует</title>
+      <description>Джош Кауфман, «The Personal MBA» («Личный MBA»): большинство стартапов гибнет вовсе не из-за слабой технологии и не из-за лени основателей, а потому, что рынка, за которым они гонятся, просто не существует. В этом выпуске — первый шаг, создание ценности: сначала убедитесь, что кому-то это действительно нужно и он готов платить, и только потом думайте, что именно вы можете продать. В следующем выпуске — двенадцать форм ценности.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ru-ep001</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-ru/ep001/audio.mp3" length="7030317" type="audio/mpeg"/>
+      <itunes:duration>7:19</itunes:duration>
+    </item>
+    <item>
+      <title>Почему ИИ вдруг научился читать длинные тексты | Transformer: история, которая началась с чемодана</title>
+      <description>До 2017 года ИИ читал тексты, как в игре в испорченный телефон: сжимал всё прочитанное в «чемодан» фиксированного размера, и в длинных текстах начало вытеснялось первым. Transformer разорвал чемодан: каждое слово смотрит прямо в исходный текст. В этом выпуске — механизм внимания и его четыре блока (слой внимания, feed-forward, нормализация и остаточные связи), а также то, как простое «угадай следующее слово» начинает выглядеть как рассуждение.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ru-ep002</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-ru/ep002/audio.mp3" length="4085421" type="audio/mpeg"/>
+      <itunes:duration>4:15</itunes:duration>
+    </item>
+    <item>
+      <title>Где платят больше — не где богаче, а где быстрее растут | «Богатство народов» Адама Смита: что определяет зарплату</title>
+      <description>Адам Смит, «Богатство народов», книга I, глава VIII «О заработной плате» (классика общественного достояния): два места — одно уже богато без меры, другое только поднимается и повсюду не хватает рук. Где работнику заплатят больше? Ответ Смита противоположен интуиции. В этом выпуске — почему зарплату определяет скорость роста, а не запас богатства, и что эта закономерность 1776 года говорит нам сегодня о выборе города и отрасли.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ru-ep003</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-ru/ep003/audio.mp3" length="5183277" type="audio/mpeg"/>
+      <itunes:duration>5:24</itunes:duration>
+    </item>
+  </channel>
+</rss>

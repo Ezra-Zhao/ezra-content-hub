@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Khoảnh Khắc Nghỉ Ngơi | Giới thiệu sách cùng Guangyi Zhao</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/jiangshu-vi.xml" rel="self" type="application/rss+xml"/>
+    <description>Khoảnh Khắc Nghỉ Ngơi: Guangyi Zhao giới thiệu sách — mỗi tập một cuốn sách, tám đến mười phút, luân phiên qua kinh doanh, công nghệ, sức khỏe, thần học và lịch sử. Sách hiện đại chỉ được diễn giải; đọc toàn văn chỉ với tác phẩm kinh điển thuộc phạm vi công cộng. Tất cả chương trình: https://ezrazhao.com/</description>
+    <language>vi</language>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-jiangshu.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-jiangshu.png</url>
+      <title>Khoảnh Khắc Nghỉ Ngơi | Giới thiệu sách cùng Guangyi Zhao</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:keywords>sách,giới thiệu sách,kinh doanh,công nghệ,lịch sử,phát triển bản thân</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Vì sao AI bỗng đọc được tài liệu dài | Transformer: câu chuyện bắt đầu từ một chiếc vali</title>
+      <description>Trước năm 2017, AI đọc văn bản như trò tam sao thất bản: nén mọi thứ đã đọc vào một «chiếc vali» kích thước cố định, tài liệu càng dài thì phần đầu càng bị đẩy ra ngoài. Transformer đã xé bỏ chiếc vali — mỗi từ nhìn thẳng về văn bản gốc. Tập này giải thích cơ chế chú ý (attention) cùng bốn khối ghép — lớp chú ý, lớp feed-forward, chuẩn hóa và kết nối residual — và cách trò «đoán từ tiếp theo» đơn giản lại tạo ra dáng vẻ của suy luận.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-vi-ep002</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-vi/ep002/audio.mp3" length="4964781" type="audio/mpeg"/>
+      <itunes:duration>5:10</itunes:duration>
+    </item>
+  </channel>
+</rss>

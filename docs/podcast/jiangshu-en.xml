@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>A Moment&#x27;s Rest | Book Talks by Guangyi Zhao</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/jiangshu-en.xml" rel="self" type="application/rss+xml"/>
+    <description>A Moment&#x27;s Rest: Guangyi Zhao talks books — one book per episode, eight to ten minutes, rotating through business, technology, health, theology and history. Modern books are discussed and interpreted; full readings only from public-domain classics. All shows: https://ezrazhao.com/</description>
+    <language>en</language>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-jiangshu.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-jiangshu.png</url>
+      <title>A Moment&#x27;s Rest | Book Talks by Guangyi Zhao</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:keywords>books,book talk,business,technology,history,personal growth</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+  </channel>
+</rss>
