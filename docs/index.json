@@ -2768,8 +2768,57 @@
    "slot": "讲书",
    "desc": "讲书节目：五大领域轮值选书，十几分钟讲清一本书的主线与取舍。",
    "category": "读书",
-   "episodes": [],
-   "count": 0,
+   "episodes": [
+    {
+     "date": "2026-11-19",
+     "title": "普通人怎么挣钱｜《个人MBA》创业失败多半不是不努力，是市场压根不存在",
+     "book": "《The Personal MBA》乔希·考夫曼",
+     "theme": "绝大多数创业失败不是技术或努力问题，而是市场压根不存在；先验证价值创造，再谈卖什么。",
+     "audio": "content/jiangshu/ep001/audio.mp3",
+     "page": "content/jiangshu/ep001/index.md",
+     "duration_sec": 536,
+     "duration": "8:56",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "把复杂讲清楚｜《Transformer》拆掉行李箱，AI 为什么突然能读懂长文章",
+     "book": "NLP 教材·Transformer 篇",
+     "theme": "Transformer 拆掉循环网络的行李箱，每个词直接回头看原文；四块积木叠出今天的大模型。",
+     "audio": "content/jiangshu/ep002/audio.mp3",
+     "page": "content/jiangshu/ep002/index.md",
+     "duration_sec": 317,
+     "duration": "5:17",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "钱从哪里来｜《国富论》工资高低不看谁更富，看哪里长得快",
+     "book": "《国富论》亚当·斯密·第一卷第八章",
+     "theme": "工资由增长速度而非存量财富决定：长得快的地方，工资更高。",
+     "audio": "content/jiangshu/ep003/audio.mp3",
+     "page": "content/jiangshu/ep003/index.md",
+     "duration_sec": 340,
+     "duration": "5:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    }
+   ],
+   "count": 3,
    "related": [
     "sermons",
     "devotion-am"

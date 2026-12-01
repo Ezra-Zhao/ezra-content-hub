@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小憩片刻｜Guangyi Zhao 讲书</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/jiangshu.xml" rel="self" type="application/rss+xml"/>
+    <description>小憩片刻：Guangyi Zhao 的讲书节目——每集用八到十分钟讲清一本书的主线与取舍，五大领域轮值：商业、科技、健康、神学、历史。每周三晚更新一集。在版书只做解读，经典选读只用公版书。关键词：讲书、读书、商业、科技、历史。全部节目：https://ezrazhao.com/ 同组节目：《每日灵修》《瓦器分享》也在本枢纽更新。</description>
+    <language>zh-CN</language>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-jiangshu.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-jiangshu.png</url>
+      <title>小憩片刻｜Guangyi Zhao 讲书</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:keywords>讲书,读书,商业,科技,健康,神学,历史,个人成长</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>普通人怎么挣钱｜《个人MBA》创业失败多半不是不努力，是市场压根不存在</title>
+      <description>乔希·考夫曼《The Personal MBA》（《个人MBA》）解读：绝大多数创业失败，根本不是技术不行，也不是不够努力，而是这个市场压根不存在。本集讲清价值创造这一步——先确认有人真的需要、愿意付钱，再谈自己能卖什么；并预告下一集的十二种价值形态。</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ep001</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu/ep001/audio.mp3" length="8573229" type="audio/mpeg"/>
+      <itunes:duration>8:56</itunes:duration>
+    </item>
+    <item>
+      <title>把复杂讲清楚｜《Transformer》拆掉行李箱，AI 为什么突然能读懂长文章</title>
+      <description>2017 年之前的人工智能靠「传话」读文章：把读到的内容压缩塞进固定大小的行李箱，文章一长，最先塞进去的就被挤没了。Transformer 把行李箱拆了——每个词直接回头看原文。本集用自写演示代码的实测数字讲清注意力机制与四块积木（注意力层、前馈层、归一化、残差连接），以及朴素的「猜下一个词」如何猜出推理的样子。</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ep002</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu/ep002/audio.mp3" length="5068461" type="audio/mpeg"/>
+      <itunes:duration>5:17</itunes:duration>
+    </item>
+    <item>
+      <title>钱从哪里来｜《国富论》工资高低不看谁更富，看哪里长得快</title>
+      <description>亚当·斯密《国富论》第一卷第八章「论劳动工资」选读（公版经典）：两个地方，一个已经富得流油，另一个还在起步、到处缺人——打工的去哪儿工资高？斯密给的答案正好与直觉相反。本集讲清工资由增长速度而非存量财富决定，以及这条 1776 年的规律对今天选城市、选行业的启发。</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ep003</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu/ep003/audio.mp3" length="5442093" type="audio/mpeg"/>
+      <itunes:duration>5:40</itunes:duration>
+    </item>
+  </channel>
+</rss>
