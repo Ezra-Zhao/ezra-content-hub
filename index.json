@@ -3785,6 +3785,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-11-30",
+     "title": "美股盘后小结 11月30日：三大指数续涨月末收高+存储全线爆发",
+     "scripture": "",
+     "theme": "美股盘后小结，11月30日，星期一。三大指数在上周大涨之后继续收高，十一月月末收官，存储与芯片是今天最强的主线。",
+     "audio": "content/stocks-pm/2026-11-30/audio.mp3",
+     "page": "content/stocks-pm/2026-11-30/index.md",
+     "duration_sec": 60,
+     "duration": "1:00",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-27",
      "title": "美股盘后小结 11月27日：半日市全线大涨+戴尔大超预期加回购",
      "scripture": "",
@@ -4377,7 +4393,7 @@
      }
     }
    ],
-   "count": 37,
+   "count": 38,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
