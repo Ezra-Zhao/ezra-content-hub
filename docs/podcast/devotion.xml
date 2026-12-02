@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 12:33:13 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:40:29 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -68,6 +68,14 @@
       <guid isPermaLink="false">devotion-pm-2026-11-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-11-28/audio.mp3" length="713265" type="audio/mpeg"/>
       <itunes:duration>1:29</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] 《每日灵修》中午版 2026-11-28｜以赛亚书30:15：得力在乎平静安稳｜午间灵修</title>
+      <description>以赛亚书30:15：得力在乎平静安稳——得救在乎归回安息，得力在乎平静安稳；午间先把心收回到他面前、安静停靠，再带着同在稳稳走完下午，讲解与祷告均为原创。 经文：以赛亚书 30:15（和合本）</description>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-2026-11-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-11-28/audio.mp3" length="1498427" type="audio/mpeg"/>
+      <itunes:duration>1:34</itunes:duration>
     </item>
     <item>
       <title>[AM] 患难中｜那鸿书1:7：耶和华本为善，患难中有保障｜晨起读经</title>
