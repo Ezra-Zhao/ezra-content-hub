@@ -2768,57 +2768,8 @@
    "slot": "讲书",
    "desc": "讲书节目：五大领域轮值选书，十几分钟讲清一本书的主线与取舍。",
    "category": "读书",
-   "episodes": [
-    {
-     "date": "2026-11-19",
-     "title": "普通人怎么挣钱｜《个人MBA》创业失败多半不是不努力，是市场压根不存在",
-     "book": "《The Personal MBA》乔希·考夫曼",
-     "theme": "绝大多数创业失败不是技术或努力问题，而是市场压根不存在；先验证价值创造，再谈卖什么。",
-     "audio": "content/jiangshu/ep001/audio.mp3",
-     "page": "content/jiangshu/ep001/index.md",
-     "duration_sec": 536,
-     "duration": "8:56",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-19",
-     "title": "把复杂讲清楚｜《Transformer》拆掉行李箱，AI 为什么突然能读懂长文章",
-     "book": "NLP 教材·Transformer 篇",
-     "theme": "Transformer 拆掉循环网络的行李箱，每个词直接回头看原文；四块积木叠出今天的大模型。",
-     "audio": "content/jiangshu/ep002/audio.mp3",
-     "page": "content/jiangshu/ep002/index.md",
-     "duration_sec": 317,
-     "duration": "5:17",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-19",
-     "title": "钱从哪里来｜《国富论》工资高低不看谁更富，看哪里长得快",
-     "book": "《国富论》亚当·斯密·第一卷第八章",
-     "theme": "工资由增长速度而非存量财富决定：长得快的地方，工资更高。",
-     "audio": "content/jiangshu/ep003/audio.mp3",
-     "page": "content/jiangshu/ep003/index.md",
-     "duration_sec": 340,
-     "duration": "5:40",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    }
-   ],
-   "count": 3,
+   "episodes": [],
+   "count": 0,
    "related": [
     "sermons",
     "devotion-am"
@@ -3834,6 +3785,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-11-27",
+     "title": "美股盘后小结 11月27日：半日市全线大涨+戴尔大超预期加回购",
+     "scripture": "",
+     "theme": "美股盘后小结，11月27日，星期五。感恩节后是缩短交易日，下午一点提前收盘，三大指数全线上涨，本周收官大涨。",
+     "audio": "content/stocks-pm/2026-11-27/audio.mp3",
+     "page": "content/stocks-pm/2026-11-27/index.md",
+     "duration_sec": 66,
+     "duration": "1:06",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-25",
      "title": "美股盘后小结 11月25日：早盘大跌午后收复+强增长热通胀同至",
      "scripture": "",
@@ -4410,7 +4377,7 @@
      }
     }
    ],
-   "count": 36,
+   "count": 37,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -5708,6 +5675,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-11-27",
+     "title": "长寿前沿日报｜11月27日：皮肤感染抗生素，一针剂型获批",
+     "scripture": "",
+     "theme": "本期：企业11月27日宣布，FDA批准达巴万星注射液500毫克一瓶的液体制剂，单剂治疗成人与儿童急性细菌性皮肤感染；同成分新剂型、非新疗效。快讯：西格列汀仿制药同日获批上市，原研药美国年销售额约23亿美元，仿制价格未公布。轮换位：《自然·衰老》11月25日小鼠研究，骨细胞感知受力与衰老相关，仅小鼠与机制阶段、无人体数据；CDC麻疹本周无新数字，截至11月24日累计6039例、死亡9例，下次更新12月4日。",
+     "audio": "content/longevity/2026-11-27/audio.mp3",
+     "page": "content/longevity/2026-11-27/index.md",
+     "duration_sec": 85,
+     "duration": "1:25",
+     "video_url": "https://www.youtube.com/watch?v=Z1NrMhDoCD0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Z1NrMhDoCD0"
+     }
+    },
+    {
      "date": "2026-11-26",
      "title": "长寿前沿日报｜11月26日：乳腺癌防复发，有了20多年来的第一款新激素药",
      "scripture": "",
@@ -6700,7 +6683,7 @@
      }
     }
    ],
-   "count": 62,
+   "count": 63,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -6722,6 +6705,38 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-01",
+     "title": "硅谷科技日报｜12月1日：六千亿参数旗舰，正式版先走接口",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月1日，星期二。头条：6000亿参数的旗舰模型，正式版先走接口，权重还没放出来。",
+     "audio": "content/silicon-valley/2026-12-01/audio.mp3",
+     "page": "content/silicon-valley/2026-12-01/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=hVuy7Wghn7M",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=hVuy7Wghn7M"
+     }
+    },
+    {
+     "date": "2026-12-01",
+     "title": "硅谷科技日报·晚间版｜12月1日：开放模型先筛药，实验室里验出了结果",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月1日，星期二。头条：开放模型先筛药，实验室里验出了结果。",
+     "audio": "content/silicon-valley/2026-12-01-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-01-pm/index.md",
+     "duration_sec": 103,
+     "duration": "1:43",
+     "video_url": "https://www.youtube.com/watch?v=vIdXd5TpV-o",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=vIdXd5TpV-o"
+     }
+    },
+    {
      "date": "2026-11-30",
      "title": "硅谷科技日报｜11月30日：老模型今天退役，替换别等报错",
      "scripture": "",
@@ -6735,6 +6750,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=zHwpPlZ2VYs"
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "title": "硅谷科技日报·晚间版｜11月30日：两家领头实验室，同一天喊慢一点",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年11月30日，星期一。头条：两家领头实验室，同一天喊慢一点。",
+     "audio": "content/silicon-valley/2026-11-30-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-11-30-pm/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=PiQZjlLVlJ4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=PiQZjlLVlJ4"
      }
     },
     {
@@ -7730,7 +7761,7 @@
      }
     }
    ],
-   "count": 63,
+   "count": 66,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
