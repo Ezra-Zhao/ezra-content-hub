@@ -21,12 +21,28 @@
     <itunes:keywords>sách,giới thiệu sách,kinh doanh,công nghệ,lịch sử,phát triển bản thân</itunes:keywords>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Vì sao phần lớn startup thất bại | «The Personal MBA» của Josh Kaufman: thị trường bạn theo đuổi đơn giản là không tồn tại</title>
+      <description>Josh Kaufman, «The Personal MBA»: phần lớn startup không chết vì công nghệ yếu hay người sáng lập lười biếng — chúng chết vì thị trường họ theo đuổi đơn giản là không tồn tại. Tập này nói về bước đầu tiên, tạo ra giá trị: trước hết hãy chắc chắn có người thật sự cần thứ bạn làm và sẵn lòng trả tiền, rồi mới nghĩ đến việc bạn có thể bán gì. Tập sau: mười hai hình thái của giá trị.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-vi-ep001</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-vi/ep001/audio.mp3" length="8182701" type="audio/mpeg"/>
+      <itunes:duration>8:31</itunes:duration>
+    </item>
+    <item>
       <title>Vì sao AI bỗng đọc được tài liệu dài | Transformer: câu chuyện bắt đầu từ một chiếc vali</title>
       <description>Trước năm 2017, AI đọc văn bản như trò tam sao thất bản: nén mọi thứ đã đọc vào một «chiếc vali» kích thước cố định, tài liệu càng dài thì phần đầu càng bị đẩy ra ngoài. Transformer đã xé bỏ chiếc vali — mỗi từ nhìn thẳng về văn bản gốc. Tập này giải thích cơ chế chú ý (attention) cùng bốn khối ghép — lớp chú ý, lớp feed-forward, chuẩn hóa và kết nối residual — và cách trò «đoán từ tiếp theo» đơn giản lại tạo ra dáng vẻ của suy luận.</description>
       <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
       <guid isPermaLink="false">jiangshu-vi-ep002</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-vi/ep002/audio.mp3" length="4964781" type="audio/mpeg"/>
       <itunes:duration>5:10</itunes:duration>
+    </item>
+    <item>
+      <title>Nơi nào trả lương cao hơn — không phải nơi giàu nhất, mà là nơi tăng trưởng nhanh nhất | «Của Cải Của Các Quốc Gia» của Adam Smith: điều gì quyết định tiền lương</title>
+      <description>Adam Smith, «Của Cải Của Các Quốc Gia», quyển I, chương VIII «Về tiền lương của lao động» (tác phẩm kinh điển thuộc phạm vi công cộng): hai nơi — một nơi đã giàu không kể xiết, nơi còn lại mới bắt đầu và đang thiếu người khắp nơi. Người lao động sẽ kiếm được nhiều hơn ở đâu? Câu trả lời của Smith ngược hẳn với trực giác. Tập này giải thích vì sao tiền lương được quyết định bởi tốc độ tăng trưởng chứ không phải lượng của cải tích lũy, và quy luật năm 1776 ấy nói gì với chúng ta hôm nay khi chọn thành phố và ngành nghề.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-vi-ep003</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-vi/ep003/audio.mp3" length="5855277" type="audio/mpeg"/>
+      <itunes:duration>6:06</itunes:duration>
     </item>
   </channel>
 </rss>

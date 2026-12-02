@@ -20,5 +20,29 @@
     <itunes:category text="Education"/>
     <itunes:keywords>books,book talk,business,technology,history,personal growth</itunes:keywords>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Why Most Startups Fail | The Personal MBA by Josh Kaufman: the market you&#x27;re chasing may not exist</title>
+      <description>Josh Kaufman&#x27;s The Personal MBA: most startups don&#x27;t die from weak technology or lazy founders — they die because the market they were chasing simply never existed. This episode covers step one, value creation: first make sure someone truly needs what you offer and is willing to pay, and only then think about what you can sell. Next episode: the twelve forms of value.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-en-ep001</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-en/ep001/audio.mp3" length="8861997" type="audio/mpeg"/>
+      <itunes:duration>9:14</itunes:duration>
+    </item>
+    <item>
+      <title>Why AI Suddenly Reads Long Documents | Transformer: the story starts with a suitcase</title>
+      <description>Before 2017, AI read text like a game of telephone: it compressed everything it had read into a fixed-size &#x27;suitcase,&#x27; and in long texts the beginning got crushed out. The Transformer tore the suitcase apart — every word looks straight back at the original text. This episode explains the attention mechanism and its four building blocks — the attention layer, the feed-forward layer, normalization and residual connections — and how a simple &#x27;guess the next word&#x27; ends up looking like reasoning.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-en-ep002</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-en/ep002/audio.mp3" length="5257773" type="audio/mpeg"/>
+      <itunes:duration>5:29</itunes:duration>
+    </item>
+    <item>
+      <title>Where Wages Are Higher — Not Where It&#x27;s Richer, but Where It Grows Faster | Adam Smith, The Wealth of Nations: what decides your pay</title>
+      <description>Adam Smith, The Wealth of Nations, Book I, Chapter VIII &#x27;Of the Wages of Labour&#x27; (a public-domain classic): two places — one already rich beyond measure, the other just starting out and short of hands everywhere. Where does a worker earn more? Smith&#x27;s answer runs against intuition. This episode explains why wages are decided by the speed of growth, not the stock of wealth, and what that 1776 law tells us today about choosing a city and an industry.</description>
+      <pubDate>Thu, 19 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-en-ep003</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-en/ep003/audio.mp3" length="5565741" type="audio/mpeg"/>
+      <itunes:duration>5:48</itunes:duration>
+    </item>
   </channel>
 </rss>

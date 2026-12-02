@@ -2896,9 +2896,169 @@
       "x": "",
       "youtube": ""
      }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Why Most Startups Fail | The Personal MBA by Josh Kaufman: the market you're chasing may not exist",
+     "book": "《The Personal MBA》Josh Kaufman",
+     "theme": "Most startups die not from technology or laziness, but because the market doesn't exist; value creation comes first.",
+     "audio": "content/jiangshu-en/ep001/audio.mp3",
+     "page": "content/jiangshu-en/ep001/index.md",
+     "duration_sec": 554,
+     "duration": "9:14",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Por qué fracasan la mayoría de los negocios | «The Personal MBA» de Josh Kaufman: el mercado que persigues simplemente no existe",
+     "book": "《The Personal MBA》Josh Kaufman",
+     "theme": "La mayoría de los negocios muere no por la tecnología ni por la pereza, sino porque el mercado no existe; primero, crear valor.",
+     "audio": "content/jiangshu-es/ep001/audio.mp3",
+     "page": "content/jiangshu-es/ep001/index.md",
+     "duration_sec": 537,
+     "duration": "8:57",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Vì sao phần lớn startup thất bại | «The Personal MBA» của Josh Kaufman: thị trường bạn theo đuổi đơn giản là không tồn tại",
+     "book": "《The Personal MBA》Josh Kaufman",
+     "theme": "Phần lớn startup chết không vì công nghệ hay sự lười biếng, mà vì thị trường không tồn tại; tạo ra giá trị phải đi trước.",
+     "audio": "content/jiangshu-vi/ep001/audio.mp3",
+     "page": "content/jiangshu-vi/ep001/index.md",
+     "duration_sec": 511,
+     "duration": "8:31",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Por que a maioria das startups fracassa | «The Personal MBA» de Josh Kaufman: o mercado que você persegue simplesmente não existe",
+     "book": "《The Personal MBA》Josh Kaufman",
+     "theme": "A maioria das startups morre não por tecnologia ou preguiça, mas porque o mercado não existe; primeiro, criar valor.",
+     "audio": "content/jiangshu-pt/ep001/audio.mp3",
+     "page": "content/jiangshu-pt/ep001/index.md",
+     "duration_sec": 525,
+     "duration": "8:45",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Why AI Suddenly Reads Long Documents | Transformer: the story starts with a suitcase",
+     "book": "Transformer · the architecture of modern AI",
+     "theme": "The Transformer tore apart the recurrent network's suitcase: every word looks straight at the source, and modern AI was born.",
+     "audio": "content/jiangshu-en/ep002/audio.mp3",
+     "page": "content/jiangshu-en/ep002/index.md",
+     "duration_sec": 329,
+     "duration": "5:29",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Por que a IA de repente lê documentos longos | Transformer: a história começa com uma mala",
+     "book": "Transformer · a arquitetura da IA moderna",
+     "theme": "O Transformer despedaçou a mala das redes recorrentes: cada palavra olha direto para a fonte, e assim nasceu a IA moderna.",
+     "audio": "content/jiangshu-pt/ep002/audio.mp3",
+     "page": "content/jiangshu-pt/ep002/index.md",
+     "duration_sec": 311,
+     "duration": "5:11",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Where Wages Are Higher — Not Where It's Richer, but Where It Grows Faster | Adam Smith, The Wealth of Nations: what decides your pay",
+     "book": "《The Wealth of Nations》Adam Smith",
+     "theme": "Smith: wages are set not by the stock of wealth but by the speed of growth — a poorer but growing place pays more than a rich, standing one.",
+     "audio": "content/jiangshu-en/ep003/audio.mp3",
+     "page": "content/jiangshu-en/ep003/index.md",
+     "duration_sec": 348,
+     "duration": "5:48",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Dónde se paga más: no donde hay más riqueza, sino donde se crece más rápido | «La riqueza de las naciones» de Adam Smith: qué decide tu salario",
+     "book": "《La riqueza de las naciones》Adam Smith",
+     "theme": "Smith: el salario lo decide no la riqueza acumulada, sino la velocidad de crecimiento — un lugar pobre pero en crecimiento paga más que uno rico y quieto.",
+     "audio": "content/jiangshu-es/ep003/audio.mp3",
+     "page": "content/jiangshu-es/ep003/index.md",
+     "duration_sec": 400,
+     "duration": "6:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Nơi nào trả lương cao hơn — không phải nơi giàu nhất, mà là nơi tăng trưởng nhanh nhất | «Của Cải Của Các Quốc Gia» của Adam Smith: điều gì quyết định tiền lương",
+     "book": "《Của Cải Của Các Quốc Gia》Adam Smith",
+     "theme": "Smith: tiền lương do tốc độ tăng trưởng quyết định, không phải lượng của cải tích lũy — nơi nghèo nhưng đang lớn lên trả lương cao hơn nơi giàu mà đứng yên.",
+     "audio": "content/jiangshu-vi/ep003/audio.mp3",
+     "page": "content/jiangshu-vi/ep003/index.md",
+     "duration_sec": 366,
+     "duration": "6:06",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Onde se paga mais — não onde há mais riqueza, mas onde se cresce mais rápido | «A Riqueza das Nações» de Adam Smith: o que decide o seu salário",
+     "book": "《A Riqueza das Nações》Adam Smith",
+     "theme": "Smith: o salário é decidido não pelo estoque de riqueza, mas pela velocidade de crescimento — um lugar pobre mas em crescimento paga mais que um rico e parado.",
+     "audio": "content/jiangshu-pt/ep003/audio.mp3",
+     "page": "content/jiangshu-pt/ep003/index.md",
+     "duration_sec": 392,
+     "duration": "6:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
     }
    ],
-   "count": 8,
+   "count": 18,
    "related": [
     "sermons",
     "devotion-am"
