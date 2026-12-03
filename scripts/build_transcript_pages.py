@@ -18,7 +18,9 @@
   - 灵修中文：每日灵修/tts-YYYYMMDD/正稿[-睡前]-YYYY-MM-DD.txt；
     缺时回退到 每日灵修/正稿[-睡前]-YYYY-MM-DD.md 的正文段（说明节之后）
   - 灵修 EN/ES：tts-YYYYMMDD/正稿-{EN|ES}[-睡前]-YYYY-MM-DD.txt
-  - 灵修 HI：播客音频线/每日灵修[-睡前]-HI-EP<YYYYMMDD>.mp3.tts.txt（部分集）
+  - 灵修 HI：播客音频线/每日灵修[-睡前]-HI-EP<YYYYMMDD>.mp3.tts.txt（部分集）；
+    缺时回退 tts-YYYYMMDD/正稿-HI-*.txt，再回退 每日灵修/正稿-HI-*.md 正文
+  - 灵修 VI：tts-YYYYMMDD/正稿-VI-*.txt；缺时回退 每日灵修/正稿-VI-*.md 正文
 新集按同一命名规律放稿后，重跑本脚本即可增量生成（已存在的页面会重建）。
 """
 import argparse
@@ -171,6 +173,22 @@ def devotion_md_body(date, pm):
     return tmp
 
 
+def devotion_md_body_lang(date, pm, lang):
+    """VI/HI 正稿 md（每日灵修/正稿-{lang}[-睡前]-日期.md）：文件头是 HTML
+    注释注记，正文为纯段落，末尾 © 行；剥注记与版权行后作落地页逐字稿。"""
+    p = os.path.join(DEVOTION_SRC, f"正稿-{lang}-{'睡前-' if pm else ''}{date}.md")
+    if not os.path.exists(p):
+        return None
+    txt = open(p, encoding="utf-8").read()
+    txt = re.sub(r"<!--.*?-->", "", txt, flags=re.S)
+    txt = re.sub(r"©.*$", "", txt, flags=re.S).strip()
+    if not txt:
+        return None
+    tmp = os.path.join("/tmp", f"devotion-body-{lang}-{date}-{'pm' if pm else 'am'}.txt")
+    open(tmp, "w", encoding="utf-8").write(txt)
+    return tmp
+
+
 def resolve_devotion(item, lang=None):
     # 中文 feed guid: devotion-am-YYYY-MM-DD；外语 feed: devotion-am-en-YYYY-MM-DD
     m = re.match(r"devotion-(am|pm)-(?:[a-z]{2}-)?(\d{4}-\d{2}-\d{2})", item["guid"])
@@ -178,13 +196,20 @@ def resolve_devotion(item, lang=None):
         return None, ""
     pm = m.group(1) == "pm"
     date = m.group(2)
-    if lang in ("VI",):
-        return None, ""  # VI 稿散存，未成册，标缺待整
     if lang == "HI":
         ymd = date.replace("-", "")
         p = os.path.join(PODCAST_LINE,
                          f"每日灵修-{'睡前-' if pm else ''}HI-EP{ymd}.mp3.tts.txt")
-        return (p, "口播稿（tts 旁存）") if os.path.exists(p) else (None, "")
+        if os.path.exists(p):
+            return p, "口播稿（tts 旁存）"
+    if lang in ("VI", "HI"):
+        p = devotion_txt(date, pm, lang)
+        if p:
+            return p, "口播全文（tts 定版）"
+        p2 = devotion_md_body_lang(date, pm, lang)
+        if p2:
+            return p2, "正稿正文（定版稿）"
+        return None, ""
     p = devotion_txt(date, pm, lang)
     if p:
         return p, "口播全文（tts 定版）"
