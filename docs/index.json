@@ -5077,6 +5077,22 @@
      }
     },
     {
+     "date": "2026-11-27",
+     "title": "美国百指日报·晚间速报｜11月27日：黑五短日三大指数齐涨，标普本周涨5.6%，下周看非农",
+     "scripture": "",
+     "theme": "> 黑色星期五缩短交易日，三大指数一起大涨：标普本周涨5.6%、创这轮回调以来最强一周；但截面没变——金融压力还在高位、融资条件没松，下周就业周的非农才定议息基调。",
+     "audio": "content/fred-pm/2026-11-27/audio.mp3",
+     "page": "content/fred-pm/2026-11-27/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=I1qma4cWvoE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=I1qma4cWvoE"
+     }
+    },
+    {
      "date": "2026-11-26",
      "title": "美国百指日报·晚间速报｜11月26日：感恩节休市无新数据，褐皮书说成本涨得比售价快，下周看非农",
      "scripture": "",
@@ -5685,7 +5701,7 @@
      }
     }
    ],
-   "count": 39,
+   "count": 40,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6737,6 +6753,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-03",
+     "title": "硅谷科技日报｜12月3日：常开智能体下放，20美元就能用",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月3日，星期四。头条：常开智能体下放到20美元月费档，普通订户也能用。",
+     "audio": "content/silicon-valley/2026-12-03/audio.mp3",
+     "page": "content/silicon-valley/2026-12-03/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=waTBqHRY9CU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=waTBqHRY9CU"
+     }
+    },
+    {
      "date": "2026-12-02",
      "title": "硅谷科技日报｜12月2日：一点一万亿参数，权重免费下载",
      "scripture": "",
@@ -6750,6 +6782,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=FIAHTa_XxLQ"
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "title": "硅谷科技日报·晚间版｜12月2日：语音模型开口快三倍，先应声再干活",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月2日，星期三。头条：谷歌语音模型开口快了三倍多。",
+     "audio": "content/silicon-valley/2026-12-02-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-02-pm/index.md",
+     "duration_sec": 94,
+     "duration": "1:34",
+     "video_url": "https://www.youtube.com/watch?v=zc0M2siNVus",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=zc0M2siNVus"
      }
     },
     {
@@ -7809,7 +7857,7 @@
      }
     }
    ],
-   "count": 67,
+   "count": 69,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"

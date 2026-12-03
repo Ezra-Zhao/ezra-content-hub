@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 07:24:25 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:38:40 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -28,6 +28,14 @@
       <guid isPermaLink="false">fred-pm-2026-11-29</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-11-29/audio.mp3" length="837399" type="audio/mpeg"/>
       <itunes:duration>1:45</itunes:duration>
+    </item>
+    <item>
+      <title>美国百指日报·晚间速报｜11月27日：黑五短日三大指数齐涨，标普本周涨5.6%，下周看非农</title>
+      <description>&gt; 黑色星期五缩短交易日，三大指数一起大涨：标普本周涨5.6%、创这轮回调以来最强一周；但截面没变——金融压力还在高位、融资条件没松，下周就业周的非农才定议息基调。</description>
+      <pubDate>Fri, 27 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-11-27/audio.mp3" length="867492" type="audio/mpeg"/>
+      <itunes:duration>1:48</itunes:duration>
     </item>
     <item>
       <title>美国百指日报·晚间速报｜11月26日：感恩节休市无新数据，褐皮书说成本涨得比售价快，下周看非农</title>
