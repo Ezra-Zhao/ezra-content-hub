@@ -7895,6 +7895,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-03",
+     "title": "移民政策速报｜2026年12月3日：I-131邮寄地址已变更，新版表格12月21日起强制",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月三日，星期四。本期主打：旅行证件申请表的邮寄地址已经变更，新版表格十二月二十一日起强制使用。",
+     "audio": "content/immigration/2026-12-03/audio.mp3",
+     "page": "content/immigration/2026-12-03/index.md",
+     "duration_sec": 105,
+     "duration": "1:45",
+     "video_url": "https://www.youtube.com/watch?v=mlKjubWihVE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=mlKjubWihVE"
+     }
+    },
+    {
      "date": "2026-12-02",
      "title": "移民政策速报｜2026年12月2日：新判例成为先例，公民子女困难未达取消递解门槛",
      "scripture": "",
@@ -8423,7 +8439,7 @@
      }
     }
    ],
-   "count": 33,
+   "count": 34,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"

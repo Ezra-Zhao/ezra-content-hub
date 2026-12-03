@@ -4,5 +4,5 @@
 【主打】圣心社区服务节日食物盒——11月23–25日，圣何塞
 
 时长：1:38
-视频：https://www.youtube.com/watch?v=Qql2YyIUXbc
+视频：https://www.youtube.com/watch?v=dhuLQVGNVqQ
 来源：存量成品，2026-10-21 分发攻坚登记入枢纽。
