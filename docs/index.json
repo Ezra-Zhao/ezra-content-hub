@@ -5061,6 +5061,38 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-01",
+     "title": "美国百指日报·晚间速报｜12月1日：制造业55.4稳在高位，职位空缺773.9万超预期",
+     "scripture": "",
+     "theme": "> 全国定版出来了：ISM制造业指数11月55.4（前值55.5），新订单56.9、就业54.2为2022年8月以来最高；劳工统计局职位空缺10月773.9万个，高于预期与前值752.3万个。增长与用工都没降温，但投入价格指数70.2仍在高位。截面：金融压力指数-0.0697、30年期房贷利率7.21%，地产许可仍在榜尾。就业定调看周五非农。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。",
+     "audio": "content/fred-pm/2026-12-01/audio.mp3",
+     "page": "content/fred-pm/2026-12-01/index.md",
+     "duration_sec": 90,
+     "duration": "1:30",
+     "video_url": "https://www.youtube.com/watch?v=i6dG14_Rddc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=i6dG14_Rddc"
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "title": "美国百指日报·晚间速报｜11月30日：芝加哥PMI升到57.4超预期，达拉斯联储降到6.8，纳指涨1.45%",
+     "scripture": "",
+     "theme": "> 就业周开场，地区制造业一强一弱：芝加哥采购经理人指数11月57.4，高于预期55.0与10月55.3；达拉斯联储制造业一般活动指数11月6.8，低于预期10.2与10月13.4，生产指数降到4.4、新订单转负。今日收盘：道指涨0.10%报50823.73点、标普500涨0.65%报7344.73点、纳指涨1.45%报24479.21点；但11月全月标普跌3.1%、纳指跌3.8%，今日上涨属月末修复。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。",
+     "audio": "content/fred-pm/2026-11-30/audio.mp3",
+     "page": "content/fred-pm/2026-11-30/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=ft1xRUWxBD0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ft1xRUWxBD0"
+     }
+    },
+    {
      "date": "2026-11-29",
      "title": "美国百指日报·晚间速报｜11月29日：周日无新数据，感恩节周普涨收官确认，下周就业周看非农",
      "scripture": "",
@@ -5717,7 +5749,7 @@
      }
     }
    ],
-   "count": 41,
+   "count": 43,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6782,6 +6814,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=waTBqHRY9CU"
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "title": "硅谷科技日报·晚间版｜12月3日：加密迁移提速，八家巨头同日表态",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月3日，星期四。头条：加密迁移提速，八家巨头同日表态。",
+     "audio": "content/silicon-valley/2026-12-03-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-03-pm/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=rY1csdr9BqI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=rY1csdr9BqI"
      }
     },
     {
@@ -7873,7 +7921,7 @@
      }
     }
    ],
-   "count": 69,
+   "count": 70,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
