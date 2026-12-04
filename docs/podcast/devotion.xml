@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 10:05:35 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:35:29 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -94,12 +94,28 @@
       <itunes:duration>1:45</itunes:duration>
     </item>
     <item>
+      <title>[PM] 神的怜悯｜诗篇103:8：耶和华有怜悯，有恩典，不轻易发怒｜睡前灵修</title>
+      <description>诗篇103:8：耶和华有怜悯，有恩典，不轻易发怒，且有丰盛的慈爱——他的怜悯在先，我们的悔改在后，今晚带着这句已经说定的话安然睡下，讲解改编自陶恕《神的怜悯》、经彻底重写，祷告为原创。 经文：诗篇 103:8（和合本）</description>
+      <pubDate>Fri, 27 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-11-27/audio.mp3" length="1348380" type="audio/mpeg"/>
+      <itunes:duration>1:24</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 《每日灵修》中午版 2026-11-27｜以赛亚书40:31：等候的必从新得力｜午间灵修</title>
       <description>以赛亚书40:31：等候的必从新得力——力气不是靠咬牙撑出来的，是在等候里换来的；午间停靠两分钟，把旧力气交出去、领回新力气，再起身走完下午的路，讲解与祷告均为原创。 经文：以赛亚书 40:31（和合本）</description>
       <pubDate>Fri, 27 Nov 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-11-27</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-11-27/audio.mp3" length="1347544" type="audio/mpeg"/>
       <itunes:duration>1:24</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 圣洁敬畏｜以赛亚书6:3：圣哉圣哉圣哉，万军之耶和华｜晨起读经</title>
+      <description>以赛亚书6:3：圣哉！圣哉！圣哉！万军之耶和华——先认他是圣的，这一天的脚步就有了准星，讲解改编自陶恕《神的圣洁》、经彻底重写，祷告为原创。 经文：以赛亚书 6:3（和合本）</description>
+      <pubDate>Fri, 27 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-11-27/audio.mp3" length="1543985" type="audio/mpeg"/>
+      <itunes:duration>1:36</itunes:duration>
     </item>
     <item>
       <title>[PM] 怕不够时｜诗篇23:1：耶和华是我的牧者，我必不至缺乏｜睡前灵修</title>
