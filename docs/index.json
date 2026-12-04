@@ -5803,6 +5803,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-04",
+     "title": "长寿前沿日报｜12月4日：红斑狼疮有了新打法，一款抗体药扩大获批",
+     "scripture": "",
+     "theme": "本期：FDA 12月4日批准抗体药Gazyva（obinutuzumab）扩大用于中重度系统性红斑狼疮，三期ALLEGORY约300人、52周综合应答76.7%对53.5%、激素减量维持80.0%对54.1%。快讯：《科学报告》12月3日荟萃分析（17项随机试验、60岁以上），抗阻训练同时增肌减脂时代谢与炎症改善更大，但证据确定性很低。疫情跟踪：CDC 12月4日更新，截至12月3日全美2026年确认麻疹6943例、95%与暴发相关、CDC确认死亡12例，约为2025年全年2289例的三倍多。",
+     "audio": "content/longevity/2026-12-04/audio.mp3",
+     "page": "content/longevity/2026-12-04/index.md",
+     "duration_sec": 105,
+     "duration": "1:45",
+     "video_url": "https://www.youtube.com/watch?v=UEvGnNpfHgY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=UEvGnNpfHgY"
+     }
+    },
+    {
      "date": "2026-11-27",
      "title": "长寿前沿日报｜11月27日：皮肤感染抗生素，一针剂型获批",
      "scripture": "",
@@ -6811,7 +6827,7 @@
      }
     }
    ],
-   "count": 63,
+   "count": 64,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8551,7 +8567,7 @@
      }
     }
    ],
-   "count": 34,
+   "count": 35,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
