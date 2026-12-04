@@ -23,6 +23,31 @@ article li{margin:4px 0}
 article hr{border:none;border-top:1px solid var(--line);margin:22px 0}
 footer{color:var(--sub);font-size:12px;text-align:center;margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
 </style>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ezra Zhao 内容枢纽">
+<meta property="og:title" content="从 CUDA Tile 到 Dynamo：英伟达推理软件栈在补哪一课 · Ezra 内容中央枢纽">
+<meta property="og:description" content="硬件这两年讲得够多了：NVL72、NVLink、FP4。但真把推理服务跑上生产的人都知道，最后决定每兆瓦能出多少 token 的，往往是软件栈。看 NVIDIA 最近一年的官方发布，软件侧有两步棋很值得拆：一是 CUDA 13.1 把编程模型从「线程」抬到「数据块」（CUDA Tile），二是 Dy…">
+<meta property="og:url" content="https://ezrazhao.com/articles/tech-nvidia/2026-11-10-cuda-stack-dynamo-inference.html">
+<meta property="og:image" content="https://ezrazhao.com/assets/og-card.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "从 CUDA Tile 到 Dynamo：英伟达推理软件栈在补哪一课",
+  "description": "硬件这两年讲得够多了：NVL72、NVLink、FP4。但真把推理服务跑上生产的人都知道，最后决定每兆瓦能出多少 token 的，往往是软件栈。看 NVIDIA 最近一年的官方发布，软件侧有两步棋很值得拆：一是 CUDA 13.1 把编程模型从「线程」抬到「数据块」（CUDA Tile），二是 Dy…",
+  "author": {
+    "@type": "Person",
+    "@id": "https://ezrazhao.com/#person",
+    "name": "Guangyi Zhao"
+  },
+  "publisher": {
+    "@id": "https://ezrazhao.com/#org"
+  },
+  "mainEntityOfPage": "https://ezrazhao.com/articles/tech-nvidia/2026-11-10-cuda-stack-dynamo-inference.html",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-11-10"
+}
+</script>
 </head>
 <body>
 <div class="wrap">
