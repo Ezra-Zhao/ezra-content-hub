@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 15:06:42 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:23:40 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,22 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜12月1日：制造业55.4稳在高位，职位空缺773.9万超预期</title>
+      <description>&gt; 全国定版出来了：ISM制造业指数11月55.4（前值55.5），新订单56.9、就业54.2为2022年8月以来最高；劳工统计局职位空缺10月773.9万个，高于预期与前值752.3万个。增长与用工都没降温，但投入价格指数70.2仍在高位。截面：金融压力指数-0.0697、30年期房贷利率7.21%，地产许可仍在榜尾。就业定调看周五非农。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。</description>
+      <pubDate>Tue, 01 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-01</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-01/audio.mp3" length="721206" type="audio/mpeg"/>
+      <itunes:duration>1:30</itunes:duration>
+    </item>
+    <item>
+      <title>美国百指日报·晚间速报｜11月30日：芝加哥PMI升到57.4超预期，达拉斯联储降到6.8，纳指涨1.45%</title>
+      <description>&gt; 就业周开场，地区制造业一强一弱：芝加哥采购经理人指数11月57.4，高于预期55.0与10月55.3；达拉斯联储制造业一般活动指数11月6.8，低于预期10.2与10月13.4，生产指数降到4.4、新订单转负。今日收盘：道指涨0.10%报50823.73点、标普500涨0.65%报7344.73点、纳指涨1.45%报24479.21点；但11月全月标普跌3.1%、纳指跌3.8%，今日上涨属月末修复。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。</description>
+      <pubDate>Mon, 30 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-11-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-11-30/audio.mp3" length="864566" type="audio/mpeg"/>
+      <itunes:duration>1:48</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜11月29日：周日无新数据，感恩节周普涨收官确认，下周就业周看非农</title>
       <description>&gt; 11月29日星期日，周末休市、无重要经济数据发布。周五短日收盘定版：道指涨1.18%报50774.94点；标普500涨1.60%报7297.49点；纳指涨2.31%报24129.50点；整周标普涨5.6%、道指涨5.5%、纳指涨6.7%，上周深跌基本收复，但短日交投清淡、涨幅含金量打折。截面未变：金融压力指数由-0.8658回升至-0.0697仍居异常榜首，金融环境明显收紧；CCC级利差14.17、高收益债整体利差3.77；地产榜尾：营建许可1297千套跌7.22%、成屋销售375万套跌5.54%；30年期房贷利率7.21%。下周就业周：周二职位空缺与ISM制造业、周三ADP、周四初请与ISM服务业、周五11月非农——12月8-9日议息会议前最后一份就业数据。主播整理：Guangyi Zhao。配音：CosyVoice克隆声线（Ezra本人声线，机B克隆顶上；ElevenLabs额度耗尽期降级链）。</description>
