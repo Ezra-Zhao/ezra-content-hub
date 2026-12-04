@@ -6801,6 +6801,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-04",
+     "title": "硅谷科技日报｜12月4日：百万上下文开源模型，普通电脑能跑",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月4日，星期五。头条：百万上下文的开源大模型发布，普通电脑也能跑。",
+     "audio": "content/silicon-valley/2026-12-04/audio.mp3",
+     "page": "content/silicon-valley/2026-12-04/index.md",
+     "duration_sec": 111,
+     "duration": "1:51",
+     "video_url": "https://www.youtube.com/watch?v=OjrM5qrdIWI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=OjrM5qrdIWI"
+     }
+    },
+    {
      "date": "2026-12-03",
      "title": "硅谷科技日报｜12月3日：常开智能体下放，20美元就能用",
      "scripture": "",
@@ -7921,7 +7937,7 @@
      }
     }
    ],
-   "count": 70,
+   "count": 71,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
