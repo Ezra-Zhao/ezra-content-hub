@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>瓦器分享：Guangyi Zhao 的讲道节目——圣经原文解经、逐节讲解与生活应用，把宝贝放在瓦器里，显明莫大的能力是出于神。关键词：讲道、解经、圣经讲解、查经。全部节目：https://ezrazhao.com/ 同组节目：《每日灵修》早晚双版也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 07:16:56 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:52:26 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>瓦器分享：Guangyi Zhao 的讲道节目——圣经原文解经、逐节讲解与生活应用，把宝贝放在瓦器里，显明莫大的能力是出于神。关键词：讲道、解经、圣经讲解、查经。全部节目：https://ezrazhao.com/ 同组节目：《每日灵修》早晚双版也在本枢纽更新。</itunes:summary>
     <itunes:keywords>讲道,解经,圣经讲解,查经,基督教,信仰生活</itunes:keywords>
@@ -68,6 +68,14 @@
       <guid isPermaLink="false">sermons-2026-10-15</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/sermons/2026-10-15/audio.mp3" length="4831853" type="audio/mpeg"/>
       <itunes:duration>5:02</itunes:duration>
+    </item>
+    <item>
+      <title>罪蹲在门前</title>
+      <description>罪出了园门，就进了家门；神却在动手之前警告、在流血之后追问、在审判之时立记号——这一章从头到尾，是一个父亲不肯放手的样子：罪蹲在门前，你却要制伏它。 经文：创世记 4:1-16（和合本）</description>
+      <pubDate>Thu, 15 Oct 2026 08:00:00 -0700</pubDate>
+      <guid isPermaLink="false">sermons-2026-10-15-2</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/sermons/2026-10-15-2/audio.mp3" length="28519906" type="audio/mpeg"/>
+      <itunes:duration>29:42</itunes:duration>
     </item>
     <item>
       <title>赶出之前先穿衣</title>

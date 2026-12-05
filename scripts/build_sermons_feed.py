@@ -45,7 +45,11 @@ def parse_episode(date):
         desc_parts.append(theme.group(1).strip())
     if scr:
         desc_parts.append("经文：" + scr.group(1).strip())
-    pub = datetime.strptime(date, "%Y-%m-%d").replace(hour=8, tzinfo=PDT)
+    # Directory may carry a suffix for a second episode sharing one
+    # manuscript date (e.g. 2026-10-15-2); pubDate uses the date prefix,
+    # guid/enclosure keep the full directory name so they stay unique.
+    date_part = re.match(r"\d{4}-\d{2}-\d{2}", date).group(0)
+    pub = datetime.strptime(date_part, "%Y-%m-%d").replace(hour=8, tzinfo=PDT)
     return {
         "title": title,
         "desc": " ".join(desc_parts) or title,
