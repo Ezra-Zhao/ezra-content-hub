@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "programs": [
   {
    "id": "devotion-am",
@@ -2783,6 +2783,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-05",
+     "title": "新闻矩阵｜12月5日早间版：西方齐声请俄定谈判日期，克里维里赫遭双重打击，英伟达暴跌近百分之八",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月5日早间版：西方齐声请俄定谈判日期，克里维里赫遭双重打击，英伟达暴跌近百分之八",
+     "audio": "content/news-am/2026-12-05/audio.mp3",
+     "page": "content/news-am/2026-12-05/index.md",
+     "duration_sec": 273,
+     "duration": "4:33",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-04",
      "title": "新闻矩阵｜12月4日早间版：俄再袭基辅八人死亡，乌军击中俄火药厂，黄仁勋作证后英伟达盘前跌近百分之五",
      "scripture": "",
@@ -3279,7 +3295,7 @@
      }
     }
    ],
-   "count": 31,
+   "count": 32,
    "related": [
     "fred-am",
     "fred-pm",

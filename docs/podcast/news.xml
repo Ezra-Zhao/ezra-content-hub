@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 21:45:51 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:47:51 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>新闻矩阵｜12月5日早间版：西方齐声请俄定谈判日期，克里维里赫遭双重打击，英伟达暴跌近百分之八</title>
+      <description>新闻矩阵｜12月5日早间版：西方齐声请俄定谈判日期，克里维里赫遭双重打击，英伟达暴跌近百分之八</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-am-2026-12-05</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-am/2026-12-05/audio.mp3" length="4371060" type="audio/mpeg"/>
+      <itunes:duration>4:33</itunes:duration>
+    </item>
     <item>
       <title>新闻矩阵｜12月4日晚间版：十一月就业意外减少六千美股收跌，英伟达重挫近百分之八，基辅晚间再遭导弹袭击二人死亡</title>
       <description>新闻矩阵｜12月4日晚间版：十一月就业意外减少六千美股收跌，英伟达重挫近百分之八，基辅晚间再遭导弹袭击二人死亡</description>
