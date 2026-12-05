@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 08:50:31 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:54:19 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《美国百指日报》2026-12-05｜周六无新数据：非农熄火后股市齐跌，下周议息定方向｜12月5日</title>
+      <description>非农减少6000人、前值再下修，就业降温坐实，周五三大指数齐跌；但信心初值升到55.7、金融压力仍在零轴以下——真正的方向等下周议息会议。</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-am-2026-12-05</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-am/2026-12-05/audio.mp3" length="2704004" type="audio/mpeg"/>
+      <itunes:duration>5:38</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜12月4日：非农减少6000人，信心却升到55.7，股市收盘齐跌</title>
       <description>&gt; 就业熄火、信心回暖：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%；密歇根大学12月消费者信心初值55.7升到十个月最高，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映今日非农。收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。</description>
