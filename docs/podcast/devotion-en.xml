@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 13:07:55 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:55:41 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -21,6 +21,30 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Sleep in Peace | Psalm 127:2: He gives sleep to his loved ones</title>
+      <description>It is vain for you to rise up early, to stay up late, eating the bread of toil; for he gives sleep to his loved ones — sleep is trust: He keeps watch. Scripture: Psalm 127:2 (WEB)</description>
+      <pubDate>Sat, 05 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-en-2026-12-05</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-05/audio.mp3" length="927887" type="audio/mpeg"/>
+      <itunes:duration>1:55</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Cast Your Burden on the Lord | Psalm 55:22: He will sustain you</title>
+      <description>Cast your burden on Yahweh, and he will sustain you. He will never allow the righteous to be moved — move the weight from your shoulders into His hands. Scripture: Psalm 55:22 (WEB)</description>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-05</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-05/audio.mp3" length="1091100" type="audio/mpeg"/>
+      <itunes:duration>2:16</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Rest for the Weary | Matthew 11:28: Come to me, and I will give you rest</title>
+      <description>Come to me, all you who labor and are heavily burdened, and I will give you rest — rest is not earned; it is the gift He promises to everyone who comes to Him. Scripture: Matthew 11:28 (WEB)</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-en-2026-12-05</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-05/audio.mp3" length="1351489" type="audio/mpeg"/>
+      <itunes:duration>2:48</itunes:duration>
+    </item>
     <item>
       <title>[PM] I Shall Lack Nothing | Psalm 23:1: Yahweh Is My Shepherd — Hand Him Tomorrow and Sleep in Peace</title>
       <description>&quot;Yahweh is my shepherd; I shall lack nothing&quot; — David&#x27;s confidence was not pastures that are always plentiful, but a Shepherd who is never absent; hand tomorrow to Him tonight and sleep in peace. Scripture: Psalm 23:1 (WEB)</description>
