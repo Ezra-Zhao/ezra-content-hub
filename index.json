@@ -8945,7 +8945,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 16,
+   "count": 17,
    "related": [
     "news-am",
     "news-pm",
@@ -8956,6 +8956,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-04",
+     "title": "《弹古论今》12月4日｜最后一道门关上：哈桑案与秋审勾决",
+     "scripture": "",
+     "theme": "最高法院拒绝暂缓，哈桑周六胡德堡枪决，美军六十五年首例死刑执行。对照清秋审勾决与杨乃武平反：复核是分流机器。本期认账两条程序型预判，四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-12-04/audio.mp3",
+     "page": "content/history-rhymes/2026-12-04/index.md",
+     "duration_sec": 458,
+     "duration": "7:38",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-11-24",
      "title": "《弹古论今》11月24日｜打到利比亚的无人艇：对照围魏救赵",
