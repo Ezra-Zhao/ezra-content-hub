@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 19:27:49 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:46:28 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报·晚间版｜12月4日：狼疮新药一年打两次，麻疹死亡口径对不上</title>
+      <description>本期：Gazyva治系统性红斑狼疮给药细节落地（303人、每剂1000毫克、第一年四次后每年两次、第2周B细胞清除98.5%）；Velexbru完全缓解率45%；麻疹各州死亡口径至少16例对联邦12例，12月7日投票定统一标准；迷幻蘑菇成分大鼠实验仅动物证据。</description>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-04-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-04-pm/audio.mp3" length="706369" type="audio/mpeg"/>
+      <itunes:duration>1:28</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报｜12月4日：红斑狼疮有了新打法，一款抗体药扩大获批</title>
       <description>本期：FDA 12月4日批准抗体药Gazyva（obinutuzumab）扩大用于中重度系统性红斑狼疮，三期ALLEGORY约300人、52周综合应答76.7%对53.5%、激素减量维持80.0%对54.1%。快讯：《科学报告》12月3日荟萃分析（17项随机试验、60岁以上），抗阻训练同时增肌减脂时代谢与炎症改善更大，但证据确定性很低。疫情跟踪：CDC 12月4日更新，截至12月3日全美2026年确认麻疹6943例、95%与暴发相关、CDC确认死亡12例，约为2025年全年2289例的三倍多。</description>

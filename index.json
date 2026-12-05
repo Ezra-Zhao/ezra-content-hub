@@ -5819,6 +5819,22 @@
      }
     },
     {
+     "date": "2026-12-04",
+     "title": "长寿前沿日报·晚间版｜12月4日：狼疮新药一年打两次，麻疹死亡口径对不上",
+     "scripture": "",
+     "theme": "本期：Gazyva治系统性红斑狼疮给药细节落地（303人、每剂1000毫克、第一年四次后每年两次、第2周B细胞清除98.5%）；Velexbru完全缓解率45%；麻疹各州死亡口径至少16例对联邦12例，12月7日投票定统一标准；迷幻蘑菇成分大鼠实验仅动物证据。",
+     "audio": "content/longevity/2026-12-04-pm/audio.mp3",
+     "page": "content/longevity/2026-12-04-pm/index.md",
+     "duration_sec": 88,
+     "duration": "1:28",
+     "video_url": "https://www.youtube.com/watch?v=P_Xi7usNxUI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=P_Xi7usNxUI"
+     }
+    },
+    {
      "date": "2026-11-27",
      "title": "长寿前沿日报｜11月27日：皮肤感染抗生素，一针剂型获批",
      "scripture": "",
@@ -6827,7 +6843,7 @@
      }
     }
    ],
-   "count": 64,
+   "count": 65,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -6850,22 +6866,6 @@
    "episodes": [
     {
      "date": "2026-12-04",
-     "title": "硅谷科技日报·晚间版｜12月4日：OpenAI收入不及内部目标，医疗开源模型上线",
-     "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月4日，星期五。头条：OpenAI收入不及内部目标，医疗开源模型上线。",
-     "audio": "content/silicon-valley/2026-12-04-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-04-pm/index.md",
-     "duration_sec": 112,
-     "duration": "1:52",
-     "video_url": "https://www.youtube.com/watch?v=t_2TpS3Mkrw",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=t_2TpS3Mkrw"
-     }
-    },
-    {
-     "date": "2026-12-04",
      "title": "硅谷科技日报｜12月4日：百万上下文开源模型，普通电脑能跑",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月4日，星期五。头条：百万上下文的开源大模型发布，普通电脑也能跑。",
@@ -6878,6 +6878,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=OjrM5qrdIWI"
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "title": "硅谷科技日报·晚间版｜12月4日：OpenAI收入不及内部目标，医疗开源模型上线",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月4日，星期五。头条：OpenAI收入不及内部目标，医疗开源模型上线。",
+     "audio": "content/silicon-valley/2026-12-04-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-04-pm/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=t_2TpS3Mkrw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=t_2TpS3Mkrw"
      }
     },
     {

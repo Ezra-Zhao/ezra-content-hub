@@ -5819,6 +5819,22 @@
      }
     },
     {
+     "date": "2026-12-04",
+     "title": "长寿前沿日报·晚间版｜12月4日：狼疮新药一年打两次，麻疹死亡口径对不上",
+     "scripture": "",
+     "theme": "本期：Gazyva治系统性红斑狼疮给药细节落地（303人、每剂1000毫克、第一年四次后每年两次、第2周B细胞清除98.5%）；Velexbru完全缓解率45%；麻疹各州死亡口径至少16例对联邦12例，12月7日投票定统一标准；迷幻蘑菇成分大鼠实验仅动物证据。",
+     "audio": "content/longevity/2026-12-04-pm/audio.mp3",
+     "page": "content/longevity/2026-12-04-pm/index.md",
+     "duration_sec": 88,
+     "duration": "1:28",
+     "video_url": "https://www.youtube.com/watch?v=P_Xi7usNxUI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=P_Xi7usNxUI"
+     }
+    },
+    {
      "date": "2026-11-27",
      "title": "长寿前沿日报｜11月27日：皮肤感染抗生素，一针剂型获批",
      "scripture": "",
@@ -6827,7 +6843,7 @@
      }
     }
    ],
-   "count": 64,
+   "count": 65,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -6862,6 +6878,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=OjrM5qrdIWI"
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "title": "硅谷科技日报·晚间版｜12月4日：OpenAI收入不及内部目标，医疗开源模型上线",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月4日，星期五。头条：OpenAI收入不及内部目标，医疗开源模型上线。",
+     "audio": "content/silicon-valley/2026-12-04-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-04-pm/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=t_2TpS3Mkrw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=t_2TpS3Mkrw"
      }
     },
     {
@@ -7985,7 +8017,7 @@
      }
     }
    ],
-   "count": 71,
+   "count": 72,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -8589,6 +8621,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-04",
+     "title": "湾区福利速报｜2026年12月4日：2个新机会：圣心节日食物盒日期定了",
+     "scripture": "",
+     "theme": "【主打】圣心社区服务12月节日食物盒12月17、18、21日发放——会员带卡到场、不用登记；另有Vine教会免费冬日乐园（12月12日，先登记）与Medicare报名12月7日截止提醒",
+     "audio": "content/bay-area-benefits/2026-12-04/audio.mp3",
+     "page": "content/bay-area-benefits/2026-12-04/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=z6bRQtGy64g",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=z6bRQtGy64g"
+     }
+    },
+    {
      "date": "2026-12-03",
      "title": "湾区福利速报｜2026年12月3日：6个新机会：本周日两家大馆对所有人免费",
      "scripture": "",
@@ -8861,7 +8909,7 @@
      }
     }
    ],
-   "count": 17,
+   "count": 18,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"
@@ -9198,6 +9246,16 @@
      "page": "content/audiobook-john/2026-11-22-ch05/index.md",
      "duration_sec": 1046,
      "duration": "17:26"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "第6篇：吃饱了，为什么还是空",
+     "scripture": "约翰福音 6:1-40",
+     "theme": "五饼二鱼吃饱了五千人，第二天众人又追过海来找耶稣——祂说，你们找我，是因吃饼得饱；我就是生命的粮，到我这里来的，必定不饿。",
+     "audio": "content/audiobook-john/2026-12-04-ch06/audio.mp3",
+     "page": "content/audiobook-john/2026-12-04-ch06/index.md",
+     "duration_sec": 1229,
+     "duration": "20:29"
     }
    ],
    "count": 5
