@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-05",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5119,7 +5119,7 @@
      }
     }
    ],
-   "count": 40,
+   "count": 41,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -5140,6 +5140,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-04",
+     "title": "美国百指日报·晚间速报｜12月4日：非农减少6000人，信心却升到55.7，股市收盘齐跌",
+     "scripture": "",
+     "theme": "> 就业熄火、信心回暖：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%；密歇根大学12月消费者信心初值55.7升到十个月最高，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映今日非农。收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。",
+     "audio": "content/fred-pm/2026-12-04/audio.mp3",
+     "page": "content/fred-pm/2026-12-04/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=SKDY3tZd2ss",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=SKDY3tZd2ss"
+     }
+    },
     {
      "date": "2026-12-01",
      "title": "美国百指日报·晚间速报｜12月1日：制造业55.4稳在高位，职位空缺773.9万超预期",
@@ -5827,22 +5843,6 @@
       "x": "",
       "youtube": ""
      }
-    },
-    {
-     "date": "2026-12-04",
-     "title": "美国百指日报·晚间速报｜12月4日：非农减少6000人，信心却升到55.7，股市收盘齐跌",
-     "scripture": "",
-     "theme": "> 就业熄火、信心回暖：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%；密歇根大学12月消费者信心初值55.7升到十个月最高，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映今日非农。收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。",
-     "audio": "content/fred-pm/2026-12-04/audio.mp3",
-     "page": "content/fred-pm/2026-12-04/index.md",
-     "duration_sec": 109,
-     "duration": "1:49",
-     "video_url": "https://www.youtube.com/watch?v=SKDY3tZd2ss",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=SKDY3tZd2ss"
-     }
     }
    ],
    "count": 44,
@@ -5866,6 +5866,22 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "长寿前沿日报｜12月5日：地舒单抗有了生物类似药，骨病治疗多了同类选择",
+     "scripture": "",
+     "theme": "本期：FDA批准瑞迪博士实验室两款地舒单抗生物类似药SYBDENSI（60毫克/1毫升，对标Prolia）与FIDONCY（120毫克/1.7毫升，对标Xgeva），Alvotech研发生产、瑞迪博士美国独家销售，明示为生物类似药、非新药，价格未公布。快讯：《Muscles》12月3日研究（NHANES 1696人、60–85岁、平均随访11.8年），肌肉质量最高组心血管死亡风险低54%、全因低44%，观察性不等于因果。谨慎看待：堪培拉大学团队分析100名营养网红1000条帖，78.5%被判为错误信息，仅24人有可核实资质、76人推销保健品。",
+     "audio": "content/longevity/2026-12-05/audio.mp3",
+     "page": "content/longevity/2026-12-05/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=ghkYG9Lfprg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ghkYG9Lfprg"
+     }
+    },
     {
      "date": "2026-12-04",
      "title": "长寿前沿日报｜12月4日：红斑狼疮有了新打法，一款抗体药扩大获批",
@@ -6907,7 +6923,7 @@
      }
     }
    ],
-   "count": 65,
+   "count": 66,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
