@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "programs": [
   {
    "id": "devotion-am",
@@ -6897,6 +6897,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-05",
+     "title": "硅谷科技日报｜12月5日：编程智能体拿下30亿美元，估值冲上780亿",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月5日，星期六。头条：编程智能体公司一轮拿下30亿美元，估值冲上780亿。",
+     "audio": "content/silicon-valley/2026-12-05/audio.mp3",
+     "page": "content/silicon-valley/2026-12-05/index.md",
+     "duration_sec": 111,
+     "duration": "1:51",
+     "video_url": "https://www.youtube.com/watch?v=0BFZD1-SCok",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=0BFZD1-SCok"
+     }
+    },
+    {
      "date": "2026-12-04",
      "title": "硅谷科技日报｜12月4日：百万上下文开源模型，普通电脑能跑",
      "scripture": "",
@@ -8049,7 +8065,7 @@
      }
     }
    ],
-   "count": 72,
+   "count": 73,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
