@@ -9089,7 +9089,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 17,
+   "count": 18,
    "related": [
     "news-am",
     "news-pm",
@@ -9100,6 +9100,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "《弹古论今》12月5日｜行刑队的十四个人：哈桑伏法与诸葛亮斩马谡",
+     "scripture": "",
+     "theme": "哈桑胡德堡伏法，美军六十五年首例死刑执行。对照马谡下狱物故与诸葛亮自贬三等：军法对内砍自己人，才立得住。昨日预判应验对账，四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-12-05/audio.mp3",
+     "page": "content/history-rhymes/2026-12-05/index.md",
+     "duration_sec": 822,
+     "duration": "13:42",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-04",
      "title": "《弹古论今》12月4日｜最后一道门关上：哈桑案与秋审勾决",
