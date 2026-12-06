@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-05",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -2768,180 +2768,8 @@
    "slot": "讲书",
    "desc": "讲书节目：五大领域轮值选书，十几分钟讲清一本书的主线与取舍。",
    "category": "读书",
-   "episodes": [
-    {
-     "date": "2026-12-02",
-     "title": "同样的东西凭什么贵五倍｜《个人MBA》价值要装进十二种形态里卖",
-     "theme": "乔希·考夫曼《The Personal MBA》（《个人MBA》）解读续集：价值造出来还不够，得装进别人愿意付钱的形态里——本集讲清产品、服务、订阅、租赁、代理、保险等十二种价值形态的组合玩法，以及感知价值、打包拆包、原型与最小可售版本为什么决定一门小生意卖得贵不贵、转得快不快。",
-     "audio": "content/jiangshu/ep004/audio.mp3",
-     "page": "content/jiangshu/ep004/index.md",
-     "duration_sec": 264,
-     "duration": "4:24"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "普通人怎么挣钱｜《个人MBA》创业失败多半不是不努力，是市场压根不存在",
-     "theme": "乔希·考夫曼《The Personal MBA》（《个人MBA》）解读：绝大多数创业失败，根本不是技术不行，也不是不够努力，而是这个市场压根不存在。本集讲清价值创造这一步——先确认有人真的需要、愿意付钱，再谈自己能卖什么；并预告下一集的十二种价值形态。",
-     "audio": "content/jiangshu/ep001/audio.mp3",
-     "page": "content/jiangshu/ep001/index.md",
-     "duration_sec": 536,
-     "duration": "8:56"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "把复杂讲清楚｜《Transformer》拆掉行李箱，AI 为什么突然能读懂长文章",
-     "theme": "2017 年之前的人工智能靠「传话」读文章：把读到的内容压缩塞进固定大小的行李箱，文章一长，最先塞进去的就被挤没了。Transformer 把行李箱拆了——每个词直接回头看原文。本集用自写演示代码的实测数字讲清注意力机制与四块积木（注意力层、前馈层、归一化、残差连接），以及朴素的「猜下一个词」如何猜出推理的样子。",
-     "audio": "content/jiangshu/ep002/audio.mp3",
-     "page": "content/jiangshu/ep002/index.md",
-     "duration_sec": 317,
-     "duration": "5:17"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "钱从哪里来｜《国富论》工资高低不看谁更富，看哪里长得快",
-     "theme": "亚当·斯密《国富论》第一卷第八章「论劳动工资」选读（公版经典）：两个地方，一个已经富得流油，另一个还在起步、到处缺人——打工的去哪儿工资高？斯密给的答案正好与直觉相反。本集讲清工资由增长速度而非存量财富决定，以及这条 1776 年的规律对今天选城市、选行业的启发。",
-     "audio": "content/jiangshu/ep003/audio.mp3",
-     "page": "content/jiangshu/ep003/index.md",
-     "duration_sec": 340,
-     "duration": "5:40"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Why Most Startups Fail | The Personal MBA by Josh Kaufman: the market you're chasing may not exist",
-     "theme": "Josh Kaufman's The Personal MBA: most startups don't die from weak technology or lazy founders — they die because the market they were chasing simply never existed. This episode covers step one, value creation: first make sure someone truly needs what you offer and is willing to pay, and only then think about what you can sell. Next episode: the twelve forms of value.",
-     "audio": "content/jiangshu-en/ep001/audio.mp3",
-     "page": "content/jiangshu-en/ep001/index.md",
-     "duration_sec": 554,
-     "duration": "9:14"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Why AI Suddenly Reads Long Documents | Transformer: the story starts with a suitcase",
-     "theme": "Before 2017, AI read text like a game of telephone: it compressed everything it had read into a fixed-size 'suitcase,' and in long texts the beginning got crushed out. The Transformer tore the suitcase apart — every word looks straight back at the original text. This episode explains the attention mechanism and its four building blocks — the attention layer, the feed-forward layer, normalization and residual connections — and how a simple 'guess the next word' ends up looking like reasoning.",
-     "audio": "content/jiangshu-en/ep002/audio.mp3",
-     "page": "content/jiangshu-en/ep002/index.md",
-     "duration_sec": 329,
-     "duration": "5:29"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Where Wages Are Higher — Not Where It's Richer, but Where It Grows Faster | Adam Smith, The Wealth of Nations: what decides your pay",
-     "theme": "Adam Smith, The Wealth of Nations, Book I, Chapter VIII 'Of the Wages of Labour' (a public-domain classic): two places — one already rich beyond measure, the other just starting out and short of hands everywhere. Where does a worker earn more? Smith's answer runs against intuition. This episode explains why wages are decided by the speed of growth, not the stock of wealth, and what that 1776 law tells us today about choosing a city and an industry.",
-     "audio": "content/jiangshu-en/ep003/audio.mp3",
-     "page": "content/jiangshu-en/ep003/index.md",
-     "duration_sec": 348,
-     "duration": "5:48"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por qué fracasan la mayoría de los negocios | «The Personal MBA» de Josh Kaufman: el mercado que persigues simplemente no existe",
-     "theme": "Josh Kaufman, «The Personal MBA»: la mayoría de los negocios no muere por una tecnología débil ni por fundadores perezosos, sino porque el mercado que perseguían simplemente no existía. En este episodio, el primer paso: la creación de valor — primero comprueba que alguien necesita de verdad lo que ofreces y está dispuesto a pagar, y solo después piensa en qué puedes vender tú. En el próximo episodio: las doce formas de valor.",
-     "audio": "content/jiangshu-es/ep001/audio.mp3",
-     "page": "content/jiangshu-es/ep001/index.md",
-     "duration_sec": 537,
-     "duration": "8:57"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por qué la IA de pronto lee documentos largos | Transformer: la historia empieza con una maleta",
-     "theme": "Antes de 2017, la IA leía textos como en el juego del teléfono descompuesto: comprimía todo lo leído en una «maleta» de tamaño fijo, y en los textos largos lo primero que entraba acababa expulsado. El Transformer rompió la maleta: cada palabra mira directamente al texto original. Este episodio explica el mecanismo de atención y sus cuatro piezas —capa de atención, capa feed-forward, normalización y conexiones residuales— y cómo un simple «adivina la siguiente palabra» termina pareciendo razonamiento.",
-     "audio": "content/jiangshu-es/ep002/audio.mp3",
-     "page": "content/jiangshu-es/ep002/index.md",
-     "duration_sec": 338,
-     "duration": "5:38"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Dónde se paga más: no donde hay más riqueza, sino donde se crece más rápido | «La riqueza de las naciones» de Adam Smith: qué decide tu salario",
-     "theme": "Adam Smith, «La riqueza de las naciones», libro I, capítulo VIII «De los salarios del trabajo» (clásico de dominio público): dos lugares — uno ya rico sin medida, el otro apenas empezando y con falta de manos en todas partes. ¿Dónde gana más un trabajador? La respuesta de Smith es contraria a la intuición. En este episodio: por qué el salario lo decide la velocidad del crecimiento y no la cantidad de riqueza acumulada, y qué nos dice hoy esa ley de 1776 sobre elegir ciudad e industria.",
-     "audio": "content/jiangshu-es/ep003/audio.mp3",
-     "page": "content/jiangshu-es/ep003/index.md",
-     "duration_sec": 400,
-     "duration": "6:40"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Vì sao phần lớn startup thất bại | «The Personal MBA» của Josh Kaufman: thị trường bạn theo đuổi đơn giản là không tồn tại",
-     "theme": "Josh Kaufman, «The Personal MBA»: phần lớn startup không chết vì công nghệ yếu hay người sáng lập lười biếng — chúng chết vì thị trường họ theo đuổi đơn giản là không tồn tại. Tập này nói về bước đầu tiên, tạo ra giá trị: trước hết hãy chắc chắn có người thật sự cần thứ bạn làm và sẵn lòng trả tiền, rồi mới nghĩ đến việc bạn có thể bán gì. Tập sau: mười hai hình thái của giá trị.",
-     "audio": "content/jiangshu-vi/ep001/audio.mp3",
-     "page": "content/jiangshu-vi/ep001/index.md",
-     "duration_sec": 511,
-     "duration": "8:31"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Vì sao AI bỗng đọc được tài liệu dài | Transformer: câu chuyện bắt đầu từ một chiếc vali",
-     "theme": "Trước năm 2017, AI đọc văn bản như trò tam sao thất bản: nén mọi thứ đã đọc vào một «chiếc vali» kích thước cố định, tài liệu càng dài thì phần đầu càng bị đẩy ra ngoài. Transformer đã xé bỏ chiếc vali — mỗi từ nhìn thẳng về văn bản gốc. Tập này giải thích cơ chế chú ý (attention) cùng bốn khối ghép — lớp chú ý, lớp feed-forward, chuẩn hóa và kết nối residual — và cách trò «đoán từ tiếp theo» đơn giản lại tạo ra dáng vẻ của suy luận.",
-     "audio": "content/jiangshu-vi/ep002/audio.mp3",
-     "page": "content/jiangshu-vi/ep002/index.md",
-     "duration_sec": 310,
-     "duration": "5:10"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Nơi nào trả lương cao hơn — không phải nơi giàu nhất, mà là nơi tăng trưởng nhanh nhất | «Của Cải Của Các Quốc Gia» của Adam Smith: điều gì quyết định tiền lương",
-     "theme": "Adam Smith, «Của Cải Của Các Quốc Gia», quyển I, chương VIII «Về tiền lương của lao động» (tác phẩm kinh điển thuộc phạm vi công cộng): hai nơi — một nơi đã giàu không kể xiết, nơi còn lại mới bắt đầu và đang thiếu người khắp nơi. Người lao động sẽ kiếm được nhiều hơn ở đâu? Câu trả lời của Smith ngược hẳn với trực giác. Tập này giải thích vì sao tiền lương được quyết định bởi tốc độ tăng trưởng chứ không phải lượng của cải tích lũy, và quy luật năm 1776 ấy nói gì với chúng ta hôm nay khi chọn thành phố và ngành nghề.",
-     "audio": "content/jiangshu-vi/ep003/audio.mp3",
-     "page": "content/jiangshu-vi/ep003/index.md",
-     "duration_sec": 366,
-     "duration": "6:06"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por que a maioria das startups fracassa | «The Personal MBA» de Josh Kaufman: o mercado que você persegue simplesmente não existe",
-     "theme": "Josh Kaufman, «The Personal MBA»: a maioria das startups não morre por tecnologia fraca nem por fundadores preguiçosos — morre porque o mercado que perseguiam simplesmente não existia. Neste episódio, o primeiro passo: a criação de valor — primeiro confirme que alguém realmente precisa do que você oferece e está disposto a pagar, e só depois pense no que você pode vender. No próximo episódio: as doze formas de valor.",
-     "audio": "content/jiangshu-pt/ep001/audio.mp3",
-     "page": "content/jiangshu-pt/ep001/index.md",
-     "duration_sec": 525,
-     "duration": "8:45"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por que a IA de repente lê documentos longos | Transformer: a história começa com uma mala",
-     "theme": "Antes de 2017, a IA lia textos como no jogo do telefone sem fio: comprimia tudo o que tinha lido numa «mala» de tamanho fixo, e nos textos longos o começo acabava esmagado para fora. O Transformer despedaçou a mala: cada palavra olha diretamente para o texto original. Este episódio explica o mecanismo de atenção e seus quatro blocos — camada de atenção, camada de avanço, normalização e conexões residuais — e como um simples «adivinhe a próxima palavra» acaba parecendo raciocínio.",
-     "audio": "content/jiangshu-pt/ep002/audio.mp3",
-     "page": "content/jiangshu-pt/ep002/index.md",
-     "duration_sec": 311,
-     "duration": "5:11"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Onde se paga mais — não onde há mais riqueza, mas onde se cresce mais rápido | «A Riqueza das Nações» de Adam Smith: o que decide o seu salário",
-     "theme": "Adam Smith, «A Riqueza das Nações», livro I, capítulo VIII «Dos salários do trabalho» (clássico de domínio público): dois lugares — um já rico sem medida, o outro apenas começando e com falta de mão de obra em toda parte. Onde um trabalhador ganha mais? A resposta de Smith é contrária à intuição. Neste episódio: por que o salário é decidido pela velocidade do crescimento, e não pelo estoque de riqueza, e o que essa lei de 1776 nos diz hoje sobre escolher cidade e setor.",
-     "audio": "content/jiangshu-pt/ep003/audio.mp3",
-     "page": "content/jiangshu-pt/ep003/index.md",
-     "duration_sec": 392,
-     "duration": "6:32"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Почему стартапы терпят неудачу | «Личный MBA» Джоша Кауфмана: рынка, за которым вы гонитесь, просто не существует",
-     "theme": "Джош Кауфман, «The Personal MBA» («Личный MBA»): большинство стартапов гибнет вовсе не из-за слабой технологии и не из-за лени основателей, а потому, что рынка, за которым они гонятся, просто не существует. В этом выпуске — первый шаг, создание ценности: сначала убедитесь, что кому-то это действительно нужно и он готов платить, и только потом думайте, что именно вы можете продать. В следующем выпуске — двенадцать форм ценности.",
-     "audio": "content/jiangshu-ru/ep001/audio.mp3",
-     "page": "content/jiangshu-ru/ep001/index.md",
-     "duration_sec": 439,
-     "duration": "7:19"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Почему ИИ вдруг научился читать длинные тексты | Transformer: история, которая началась с чемодана",
-     "theme": "До 2017 года ИИ читал тексты, как в игре в испорченный телефон: сжимал всё прочитанное в «чемодан» фиксированного размера, и в длинных текстах начало вытеснялось первым. Transformer разорвал чемодан: каждое слово смотрит прямо в исходный текст. В этом выпуске — механизм внимания и его четыре блока (слой внимания, feed-forward, нормализация и остаточные связи), а также то, как простое «угадай следующее слово» начинает выглядеть как рассуждение.",
-     "audio": "content/jiangshu-ru/ep002/audio.mp3",
-     "page": "content/jiangshu-ru/ep002/index.md",
-     "duration_sec": 255,
-     "duration": "4:15"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Где платят больше — не где богаче, а где быстрее растут | «Богатство народов» Адама Смита: что определяет зарплату",
-     "theme": "Адам Смит, «Богатство народов», книга I, глава VIII «О заработной плате» (классика общественного достояния): два места — одно уже богато без меры, другое только поднимается и повсюду не хватает рук. Где работнику заплатят больше? Ответ Смита противоположен интуиции. В этом выпуске — почему зарплату определяет скорость роста, а не запас богатства, и что эта закономерность 1776 года говорит нам сегодня о выборе города и отрасли.",
-     "audio": "content/jiangshu-ru/ep003/audio.mp3",
-     "page": "content/jiangshu-ru/ep003/index.md",
-     "duration_sec": 324,
-     "duration": "5:24"
-    }
-   ],
-   "count": 19,
+   "episodes": [],
+   "count": 0,
    "related": [
     "sermons",
     "devotion-am"
@@ -4635,6 +4463,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-05",
+     "title": "《美国百指日报》2026-12-05｜周六无新数据：非农熄火后股市齐跌，下周议息定方向",
+     "scripture": "",
+     "theme": "非农减少6000人、前值再下修，就业降温坐实，周五三大指数齐跌；但信心初值升到55.7、金融压力仍在零轴以下——真正的方向等下周议息会议。",
+     "audio": "content/fred-am/2026-12-05/audio.mp3",
+     "page": "content/fred-am/2026-12-05/index.md",
+     "duration_sec": 338,
+     "duration": "5:38",
+     "video_url": "https://www.youtube.com/watch?v=_4bozJJl_SE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=_4bozJJl_SE"
+     }
+    },
+    {
      "date": "2026-12-04",
      "title": "《美国百指日报》2026-12-04｜11月非农意外减少6000人，前两月还下修7.8万",
      "scripture": "",
@@ -5275,7 +5119,7 @@
      }
     }
    ],
-   "count": 40,
+   "count": 41,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -5296,6 +5140,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-04",
+     "title": "美国百指日报·晚间速报｜12月4日：非农减少6000人，信心却升到55.7，股市收盘齐跌",
+     "scripture": "",
+     "theme": "> 就业熄火、信心回暖：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%；密歇根大学12月消费者信心初值55.7升到十个月最高，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映今日非农。收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。",
+     "audio": "content/fred-pm/2026-12-04/audio.mp3",
+     "page": "content/fred-pm/2026-12-04/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=SKDY3tZd2ss",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=SKDY3tZd2ss"
+     }
+    },
     {
      "date": "2026-12-01",
      "title": "美国百指日报·晚间速报｜12月1日：制造业55.4稳在高位，职位空缺773.9万超预期",
@@ -5985,7 +5845,7 @@
      }
     }
    ],
-   "count": 43,
+   "count": 44,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6006,6 +5866,38 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "长寿前沿日报｜12月5日：地舒单抗有了生物类似药，骨病治疗多了同类选择",
+     "scripture": "",
+     "theme": "本期：FDA批准瑞迪博士实验室两款地舒单抗生物类似药SYBDENSI（60毫克/1毫升，对标Prolia）与FIDONCY（120毫克/1.7毫升，对标Xgeva），Alvotech研发生产、瑞迪博士美国独家销售，明示为生物类似药、非新药，价格未公布。快讯：《Muscles》12月3日研究（NHANES 1696人、60–85岁、平均随访11.8年），肌肉质量最高组心血管死亡风险低54%、全因低44%，观察性不等于因果。谨慎看待：堪培拉大学团队分析100名营养网红1000条帖，78.5%被判为错误信息，仅24人有可核实资质、76人推销保健品。",
+     "audio": "content/longevity/2026-12-05/audio.mp3",
+     "page": "content/longevity/2026-12-05/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=ghkYG9Lfprg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ghkYG9Lfprg"
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "title": "长寿前沿日报·晚间版｜12月5日：类似药补上协议细节，肠道饮食与衰弱相关",
+     "scripture": "",
+     "theme": "本期：地舒单抗生物类似药SYBDENSI与FIDONCY补上协议细节（通用名后缀bcfi、2024年5月已签许可供货协议、代号AVT03、未公布上市日期与价格）；FDA受理帕博利珠单抗dMMR子宫内膜癌补充申请（PDUFA 2027年7月18日，受理不等于批准）；《转化医学杂志》6104名65岁以上老人研究，肠道菌群友好型饮食最高组衰弱风险低32%，观察性不等于因果；表观遗传时钟对干预反应不一致、不能当疗效证据。",
+     "audio": "content/longevity/2026-12-05-pm/audio.mp3",
+     "page": "content/longevity/2026-12-05-pm/index.md",
+     "duration_sec": 101,
+     "duration": "1:41",
+     "video_url": "https://www.youtube.com/watch?v=qEtUZK0lXmc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=qEtUZK0lXmc"
+     }
+    },
     {
      "date": "2026-12-04",
      "title": "长寿前沿日报｜12月4日：红斑狼疮有了新打法，一款抗体药扩大获批",
@@ -7047,7 +6939,7 @@
      }
     }
    ],
-   "count": 65,
+   "count": 67,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -7068,6 +6960,38 @@
    "desc": "硅谷科技动态速报：AI 与科技公司最新进展。",
    "category": "科技",
    "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "硅谷科技日报｜12月5日：编程智能体拿下30亿美元，估值冲上780亿",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月5日，星期六。头条：编程智能体公司一轮拿下30亿美元，估值冲上780亿。",
+     "audio": "content/silicon-valley/2026-12-05/audio.mp3",
+     "page": "content/silicon-valley/2026-12-05/index.md",
+     "duration_sec": 111,
+     "duration": "1:51",
+     "video_url": "https://www.youtube.com/watch?v=0BFZD1-SCok",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=0BFZD1-SCok"
+     }
+    },
+    {
+     "date": "2026-12-05",
+     "title": "硅谷科技日报·晚间版｜12月5日：两家大厂认领加密弱点，迁移提前到明年上半年",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月5日，星期六。头条：两家大厂认领加密弱点，迁移提前到明年上半年。",
+     "audio": "content/silicon-valley/2026-12-05-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-05-pm/index.md",
+     "duration_sec": 110,
+     "duration": "1:50",
+     "video_url": "https://www.youtube.com/watch?v=3nu1oVoAP0A",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=3nu1oVoAP0A"
+     }
+    },
     {
      "date": "2026-12-04",
      "title": "硅谷科技日报｜12月4日：百万上下文开源模型，普通电脑能跑",
@@ -8221,7 +8145,7 @@
      }
     }
    ],
-   "count": 72,
+   "count": 74,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -8242,6 +8166,22 @@
    "desc": "移民政策速报：美国移民政策与法规变化解读。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "移民政策速报｜2026年12月5日：I-829投资移民申请表换新版，1月4日起只收新版",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月五日，星期六。本期主打：投资移民解除条件申请表换了新版，明年一月四日起只收新版。",
+     "audio": "content/immigration/2026-12-05/audio.mp3",
+     "page": "content/immigration/2026-12-05/index.md",
+     "duration_sec": 99,
+     "duration": "1:39",
+     "video_url": "https://www.youtube.com/watch?v=02BNYQnEtro",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=02BNYQnEtro"
+     }
+    },
     {
      "date": "2026-12-04",
      "title": "移民政策速报｜2026年12月4日：十一种表格邮寄地址已变更，旧址宽限至1月4日",
@@ -8803,7 +8743,7 @@
      }
     }
    ],
-   "count": 35,
+   "count": 36,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
@@ -9133,7 +9073,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 16,
+   "count": 17,
    "related": [
     "news-am",
     "news-pm",
@@ -9144,6 +9084,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-04",
+     "title": "《弹古论今》12月4日｜最后一道门关上：哈桑案与秋审勾决",
+     "scripture": "",
+     "theme": "最高法院拒绝暂缓，哈桑周六胡德堡枪决，美军六十五年首例死刑执行。对照清秋审勾决与杨乃武平反：复核是分流机器。本期认账两条程序型预判，四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-12-04/audio.mp3",
+     "page": "content/history-rhymes/2026-12-04/index.md",
+     "duration_sec": 458,
+     "duration": "7:38",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-11-24",
      "title": "《弹古论今》11月24日｜打到利比亚的无人艇：对照围魏救赵",
@@ -9463,53 +9419,6 @@
     }
    ],
    "count": 5
-  },
-  {
-   "id": "yishixianfeng",
-   "name": "以史先锋｜历史考据与超常说法检验",
-   "slot": "考据",
-   "desc": "流传甚广的历史事件与超常说法，先过科学的检验，再过圣经的标准，两头都验一验。",
-   "category": "历史",
-   "episodes": [
-    {
-     "date": "2026-11-03",
-     "title": "预言准就一定出于神吗｜腓立比使女句句说对却被赶走，实验室查「预知未来」查到了哪一步",
-     "scripture": "",
-     "theme": "使徒行传 16 章，腓立比有个使女身有占卜的灵，天天跟在保罗后面喊「这些人是至高神的仆人」——句句说对，保罗却奉耶稣基督的名把那灵赶了出去。本集先看实验室那头：2011 年康奈尔大学心理学家本姆（Daryl Bem）在顶级期刊发表九个「预知未来」实验、八个显著，2012 年两组人照原方案复现，四千多人合并结果为零，这件事后来成了心理学复现危机的导火索。再回到圣经申命记的次序：查来源的 13 章排在查准确的 18 章前面——来源不对，内容再对也不行；最后加一轨看果子。准，只是入场券的复印件；来源、内容、果子三轨全过，才算验明正身。",
-     "audio": "content/yishixianfeng/2026-11-03-ep02/audio.mp3",
-     "page": "content/yishixianfeng/2026-11-03-ep02/index.md",
-     "duration_sec": 210,
-     "duration": "3:30",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-03",
-     "title": "灵魂出体是真的吗｜罗伯特·门罗飘出身体四十年，实验室验到了哪一步",
-     "scripture": "",
-     "theme": "1958 年，美国广播人罗伯特·门罗开始经历「灵魂出体」，1971 年写成《灵魂出体之旅》，这个说法就此传开。本集先看实验室二十多年的检验：2002 年《自然》杂志的病例显示，电极刺激大脑角回就能造出出体感——「感觉从哪儿来」有了答案；但意识能不能离开大脑独立存在，科学没证实、也没证伪。最后回到圣经哥林多后书 12 章，看保罗说自己「被提到第三层天」时，为什么连说两次「我不知道」。",
-     "audio": "content/yishixianfeng/2026-11-03/audio.mp3",
-     "page": "content/yishixianfeng/2026-11-03/index.md",
-     "duration_sec": 193,
-     "duration": "3:13",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    }
-   ],
-   "count": 2,
-   "related": [
-    "sermons",
-    "book-talk",
-    "history-rhymes"
-   ]
   }
  ],
  "articles": [
