@@ -9459,8 +9459,24 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 39,
+   "count": 41,
    "items": [
+    {
+     "date": "2026-12-06",
+     "title": "BART今天跨湾隧道单线，全线30分钟一班，红绿线停运",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-06-bart-tube-single-track.md",
+     "page": "articles/baylocal/2026-12-06-bart-tube-single-track.html"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "洪水提示再延长到下周四，今天早上8:25高潮7.1英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-05-coastal-flood-thursday.md",
+     "page": "articles/baylocal/2026-12-05-coastal-flood-thursday.html"
+    },
     {
      "date": "2026-12-04",
      "title": "洪水提示延长到下周三，今天早上7:50高潮6.9英尺",
