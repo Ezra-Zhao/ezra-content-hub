@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-05",
  "programs": [
   {
    "id": "devotion-am",
@@ -3315,6 +3315,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-05",
+     "title": "新闻矩阵｜12月5日晚间版：乌克兰全境至少十二人死亡卡尼夫大坝受袭，胡德堡枪手哈桑被枪决",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月5日晚间版：乌克兰全境至少十二人死亡卡尼夫大坝受袭，胡德堡枪手哈桑被枪决",
+     "audio": "content/news-pm/2026-12-05/audio.mp3",
+     "page": "content/news-pm/2026-12-05/index.md",
+     "duration_sec": 282,
+     "duration": "4:42",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-04",
      "title": "新闻矩阵｜12月4日晚间版：十一月就业意外减少六千美股收跌，英伟达重挫近百分之八，基辅晚间再遭导弹袭击二人死亡",
      "scripture": "",
@@ -3795,7 +3811,7 @@
      }
     }
    ],
-   "count": 30,
+   "count": 31,
    "related": [
     "fred-am",
     "fred-pm",
