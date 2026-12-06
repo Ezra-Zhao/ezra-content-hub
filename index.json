@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "programs": [
   {
    "id": "devotion-am",
@@ -6993,6 +6993,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-06",
+     "title": "硅谷科技日报｜12月6日：边缘应用能搬回自己机房了",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月6日，星期日。头条：边缘应用能搬回自己机房组集群了。",
+     "audio": "content/silicon-valley/2026-12-06/audio.mp3",
+     "page": "content/silicon-valley/2026-12-06/index.md",
+     "duration_sec": 130,
+     "duration": "2:10",
+     "video_url": "https://www.youtube.com/watch?v=GPhi0yRpiCA",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=GPhi0yRpiCA"
+     }
+    },
+    {
      "date": "2026-12-05",
      "title": "硅谷科技日报｜12月5日：编程智能体拿下30亿美元，估值冲上780亿",
      "scripture": "",
@@ -8177,7 +8193,7 @@
      }
     }
    ],
-   "count": 74,
+   "count": 75,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
