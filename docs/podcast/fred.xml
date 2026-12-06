@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 21:48:51 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:50:58 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《美国百指日报》2026-12-06｜周日无新数据：就业降温已坐实，议息周前先看风险清单｜12月6日</title>
+      <description>就业降温已经坐实，但金融压力仍在零轴以下、初请仍在低位，市场没有按衰退交易——下周议息会议怎么表述这组背离，才是定音锤。</description>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-am-2026-12-06</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-am/2026-12-06/audio.mp3" length="2657820" type="audio/mpeg"/>
+      <itunes:duration>5:32</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜12月5日：周六无新数据，议息周在即，就业降温待美联储定调</title>
       <description>&gt; 周六无新数据，方向在下周：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%，就业降温信号明确；密歇根大学12月消费者信心初值55.7，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映非农。周五收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议（9日14:00 ET决定）与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。</description>

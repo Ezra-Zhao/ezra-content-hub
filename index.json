@@ -2783,6 +2783,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-06",
+     "title": "新闻矩阵｜12月6日早间版：谈判声明删去美国署名，鲁比奥警告战争外溢，哈尔科夫再遭袭至少六人死亡",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月6日早间版：谈判声明删去美国署名，鲁比奥警告战争外溢，哈尔科夫再遭袭至少六人死亡",
+     "audio": "content/news-am/2026-12-06/audio.mp3",
+     "page": "content/news-am/2026-12-06/index.md",
+     "duration_sec": 252,
+     "duration": "4:12",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-05",
      "title": "新闻矩阵｜12月5日早间版：西方齐声请俄定谈判日期，克里维里赫遭双重打击，英伟达暴跌近百分之八",
      "scripture": "",
@@ -3295,7 +3311,7 @@
      }
     }
    ],
-   "count": 32,
+   "count": 33,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4478,6 +4494,22 @@
    "desc": "美国百指日报早版：100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-06",
+     "title": "《美国百指日报》2026-12-06｜周日无新数据：就业降温已坐实，议息周前先看风险清单",
+     "scripture": "",
+     "theme": "就业降温已经坐实，但金融压力仍在零轴以下、初请仍在低位，市场没有按衰退交易——下周议息会议怎么表述这组背离，才是定音锤。",
+     "audio": "content/fred-am/2026-12-06/audio.mp3",
+     "page": "content/fred-am/2026-12-06/index.md",
+     "duration_sec": 332,
+     "duration": "5:32",
+     "video_url": "https://www.youtube.com/watch?v=o_V4uRBy8nQ",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=o_V4uRBy8nQ"
+     }
+    },
     {
      "date": "2026-12-05",
      "title": "《美国百指日报》2026-12-05｜周六无新数据：非农熄火后股市齐跌，下周议息定方向",

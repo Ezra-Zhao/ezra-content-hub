@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "programs": [
   {
    "id": "devotion-am",
@@ -2783,6 +2783,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-06",
+     "title": "新闻矩阵｜12月6日早间版：谈判声明删去美国署名，鲁比奥警告战争外溢，哈尔科夫再遭袭至少六人死亡",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月6日早间版：谈判声明删去美国署名，鲁比奥警告战争外溢，哈尔科夫再遭袭至少六人死亡",
+     "audio": "content/news-am/2026-12-06/audio.mp3",
+     "page": "content/news-am/2026-12-06/index.md",
+     "duration_sec": 252,
+     "duration": "4:12",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-05",
      "title": "新闻矩阵｜12月5日早间版：西方齐声请俄定谈判日期，克里维里赫遭双重打击，英伟达暴跌近百分之八",
      "scripture": "",
@@ -3295,7 +3311,7 @@
      }
     }
    ],
-   "count": 32,
+   "count": 33,
    "related": [
     "fred-am",
     "fred-pm",
