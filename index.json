@@ -9249,7 +9249,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 18,
+   "count": 19,
    "related": [
     "news-am",
     "news-pm",
@@ -9260,6 +9260,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-06",
+     "title": "《弹古论今》12月6日｜打下自家飞机的那一发：霍尔木兹误击与淝水之战",
+     "scripture": "",
+     "theme": "美军F-16被自家飞机误击坠落霍尔木兹，飞行员生还。对照淝水之战朱序一呼、九十万军自相践踏：垮的都是识别链。组阁预判认账，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-06/audio.mp3",
+     "page": "content/history-rhymes/2026-12-06/index.md",
+     "duration_sec": 716,
+     "duration": "11:56",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-05",
      "title": "《弹古论今》12月5日｜行刑队的十四个人：哈桑伏法与诸葛亮斩马谡",
