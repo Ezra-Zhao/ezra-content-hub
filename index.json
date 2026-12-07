@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "programs": [
   {
    "id": "devotion-am",
@@ -2783,6 +2783,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-07",
+     "title": "新闻矩阵｜12月7日早间版：美军确认F-16系友军误击，中国太空武器试验引关注，参院今晚表决乌克兰支持法案",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月7日早间版：美军确认F-16系友军误击，中国太空武器试验引关注，参院今晚表决乌克兰支持法案",
+     "audio": "content/news-am/2026-12-07/audio.mp3",
+     "page": "content/news-am/2026-12-07/index.md",
+     "duration_sec": 318,
+     "duration": "5:18",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-06",
      "title": "新闻矩阵｜12月6日早间版：谈判声明删去美国署名，鲁比奥警告战争外溢，哈尔科夫再遭袭至少六人死亡",
      "scripture": "",
@@ -3311,7 +3327,7 @@
      }
     }
    ],
-   "count": 33,
+   "count": 34,
    "related": [
     "fred-am",
     "fred-pm",
