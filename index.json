@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-07",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -4537,7 +4537,7 @@
      }
     }
    ],
-   "count": 39,
+   "count": 40,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -5247,7 +5247,7 @@
      }
     }
    ],
-   "count": 42,
+   "count": 43,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6005,7 +6005,7 @@
      }
     }
    ],
-   "count": 45,
+   "count": 46,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6030,7 +6030,7 @@
      "date": "2026-12-07",
      "title": "长寿前沿日报｜12月7日：关节炎常用药多了两个同类选择",
      "scripture": "",
-     "theme": "本期：FDA于12月4日批准两款戈利木单抗生物类似药（皮下注射款GOMOSDI成人适应症4项：类风湿关节炎、银屑病关节炎、强直性脊柱炎、溃疡性结肠炎；输液款GOMOSDI VICI用于类风湿关节炎），Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布，且生产工艺专利初步禁令使上市时间不确定（该批准昨晚版已先报规格要点，本期为日间版完整跟进并补禁令新信息）。快讯：《细胞死亡与分化》小鼠研究，骨钙素激活海马SIRT1重启自噬表观遗传程序、挽救衰老小鼠认知，仅动物证据。轮换位：《老年科学》WHI观察性分析，两组各2931人、中位随访15.4与15.9年，心理社会负担与死亡风险的关联可能经社会支持与健康行为中介，观察性、不等于因果。",
+     "theme": "本期：FDA于12月4日批准两款戈利木单抗生物类似药（皮下注射款GOMOSDI成人适应症4项：类风湿关节炎、银屑病关节炎、强直性脊柱炎、溃疡性结肠炎；输液款GOMOSDI VICI用于类风湿关节炎），Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布，且生产工艺专利初步禁令使上市时间不确定（注：该批准昨晚版已先报规格要点，本期为日间版完整跟进并补禁令新信息）。快讯：《细胞死亡与分化》小鼠研究，骨钙素激活海马SIRT1重启自噬表观遗传程序、挽救衰老小鼠认知，仅动物证据。轮换位：《老年科学》WHI观察性分析，两组各2931人、中位随访15.4与15.9年，心理社会负担与死亡风险的关联可能经社会支持与健康行为中介，观察性、不等于因果。",
      "audio": "content/longevity/2026-12-07/audio.mp3",
      "page": "content/longevity/2026-12-07/index.md",
      "duration_sec": 123,
@@ -7179,7 +7179,7 @@
      }
     }
    ],
-   "count": 71,
+   "count": 72,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8433,7 +8433,7 @@
      }
     }
    ],
-   "count": 76,
+   "count": 77,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -8454,6 +8454,22 @@
    "desc": "移民政策速报：美国移民政策与法规变化解读。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-07",
+     "title": "移民政策速报｜2026年12月7日：ESTA有效期变更今后只在国土安全部网站公布",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月七日，星期一。本期主打：旅行授权有效期变更，今后只在国土安全部网站公布。",
+     "audio": "content/immigration/2026-12-07/audio.mp3",
+     "page": "content/immigration/2026-12-07/index.md",
+     "duration_sec": 90,
+     "duration": "1:30",
+     "video_url": "https://www.youtube.com/watch?v=3FyOlTQIEGE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=3FyOlTQIEGE"
+     }
+    },
     {
      "date": "2026-12-06",
      "title": "移民政策速报｜2026年12月6日：上诉委员会新先例，认定自身有权审理宪法问题",
@@ -9047,7 +9063,7 @@
      }
     }
    ],
-   "count": 37,
+   "count": 38,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
