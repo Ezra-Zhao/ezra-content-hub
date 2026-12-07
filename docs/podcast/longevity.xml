@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 08:49:27 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:15:49 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月7日：关节炎常用药多了两个同类选择</title>
+      <description>本期：FDA于12月4日批准两款戈利木单抗生物类似药（皮下注射款GOMOSDI成人适应症4项：类风湿关节炎、银屑病关节炎、强直性脊柱炎、溃疡性结肠炎；输液款GOMOSDI VICI用于类风湿关节炎），Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布，且生产工艺专利初步禁令使上市时间不确定（注：该批准昨晚版已先报规格要点，本期为日间版完整跟进并补禁令新信息）。快讯：《细胞死亡与分化》小鼠研究，骨钙素激活海马SIRT1重启自噬表观遗传程序、挽救衰老小鼠认知，仅动物证据。轮换位：《老年科学》WHI观察性分析，两组各2931人、中位随访15.4与15.9年，心理社会负担与死亡风险的关联可能经社会支持与健康行为中介，观察性、不等于因果。</description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-07/audio.mp3" length="985356" type="audio/mpeg"/>
+      <itunes:duration>2:03</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月6日：眼底药同批还有关节炎类似药，流感一周近翻倍</title>
       <description>本期：与日间版眼底药同批获批的戈利木单抗生物类似药补齐规格与适应症（皮下50与100毫克、4项成人适应症，合作扩至9个项目、在美获批类似药增至5款，企业未公布价格、未称可互换）；CDC流感周更新，30个州流感样病例高或很高（前一周17个州）、本季估计至少640万人发病、85000人住院、4800人死亡，均为估计值；《自然·衰老》耶鲁研究，42名受试者2年少吃约11%到14%后补体C3下降，小鼠阻断它炎症减轻，未证明延寿或人体疗效。</description>
