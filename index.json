@@ -3897,6 +3897,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-02",
+     "title": "美股盘后小结 12月2日：板块轮动资金撤出芯片股+医疗金融领涨",
+     "scripture": "",
+     "theme": "美股盘后小结，12月2日，星期三。板块轮动日，资金撤出芯片股，道琼斯指数上涨，纳斯达克回调，医疗与金融领涨。",
+     "audio": "content/stocks-pm/2026-12-02/audio.mp3",
+     "page": "content/stocks-pm/2026-12-02/index.md",
+     "duration_sec": 77,
+     "duration": "1:17",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-01",
      "title": "美股盘后小结 12月1日：三大指数全线上涨+鲁布里克超预期却大跌",
      "scripture": "",
@@ -4521,7 +4537,7 @@
      }
     }
    ],
-   "count": 38,
+   "count": 39,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
