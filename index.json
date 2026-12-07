@@ -7137,6 +7137,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-07",
+     "title": "硅谷科技日报｜12月7日：一小时录音，六秒转成文字",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月7日，星期一。头条：一小时录音，六秒转成文字。",
+     "audio": "content/silicon-valley/2026-12-07/audio.mp3",
+     "page": "content/silicon-valley/2026-12-07/index.md",
+     "duration_sec": 120,
+     "duration": "2:00",
+     "video_url": "https://www.youtube.com/watch?v=wQvqnHfqWTQ",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=wQvqnHfqWTQ"
+     }
+    },
+    {
      "date": "2026-12-06",
      "title": "硅谷科技日报｜12月6日：边缘应用能搬回自己机房了",
      "scripture": "",
