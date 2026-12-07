@@ -44,5 +44,13 @@
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/yishixianfeng/2026-11-03-ep03/audio.mp3" length="1583038" type="audio/mpeg"/>
       <itunes:duration>3:18</itunes:duration>
     </item>
+    <item>
+      <title>双耳节拍真能调频大脑吗｜22 项研究汇总效应 0.45，脑波同步 14 项研究证据不一致</title>
+      <description>双耳节拍最早是门罗研究院的核心产品 Hemi-Sync，配着灵魂出体课程一起卖。本集先讲已经证实的机制：左右耳各听一个频率略差的音，脑干算出一个声波里不存在的节拍。再看正反证据：2019 年荟萃分析汇总 22 项研究、35 个效应量，对记忆、注意力、焦虑和疼痛感知的总体效应为中等大小 0.45；但 2023 年《PLOS ONE》系统综述查 14 项脑电研究，5 项支持脑波同步、8 项矛盾、1 项混合，结论是证据不一致——好像有点用是真的，脑波被调频没坐实。最后回到帖撒罗尼迦前书 5 章 21 节：凡事察验，善美的要持守；节拍能进耳朵，进不了天堂，声音可以用，门不能乱认。</description>
+      <pubDate>Tue, 03 Nov 2026 20:00:00 -0800</pubDate>
+      <guid isPermaLink="false">yishixianfeng-2026-11-03-ep04</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/yishixianfeng/2026-11-03-ep04/audio.mp3" length="1487085" type="audio/mpeg"/>
+      <itunes:duration>3:06</itunes:duration>
+    </item>
   </channel>
 </rss>
