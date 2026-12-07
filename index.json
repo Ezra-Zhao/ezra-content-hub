@@ -3881,6 +3881,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-01",
+     "title": "美股盘后小结 12月1日：三大指数全线上涨+鲁布里克超预期却大跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月1日，星期二。三大指数全线上涨，芯片股领涨，纳斯达克涨幅超过百分之一，油价大涨，黄金走弱。",
+     "audio": "content/stocks-pm/2026-12-01/audio.mp3",
+     "page": "content/stocks-pm/2026-12-01/index.md",
+     "duration_sec": 69,
+     "duration": "1:09",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-30",
      "title": "美股盘后小结 11月30日：三大指数续涨月末收高+存储全线爆发",
      "scripture": "",
