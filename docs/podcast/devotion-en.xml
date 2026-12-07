@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 11:50:55 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:21:31 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -21,6 +21,30 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Perfect Peace | Isaiah 26:3: You will keep whoever&#x27;s mind is steadfast in perfect peace</title>
+      <description>You will keep whoever&#x27;s mind is steadfast in perfect peace, because he trusts in you — peace is not earned but kept by God for the one whose heart rests firmly on Him. Scripture: Isaiah 26:3 (WEB)</description>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-en-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-07/audio.mp3" length="1696958" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Establish the Work of Our Hands | Psalm 90:17: Let the favor of the Lord our God be on us</title>
+      <description>Let the favor of the Lord our God be on us. Establish the work of our hands for us — work lasts not by rushing, but when God Himself establishes it: first His favor on us, then the work of our hands. Scripture: Psalm 90:17 (WEB)</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-07/audio.mp3" length="2376559" type="audio/mpeg"/>
+      <itunes:duration>2:28</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Be Strong and Courageous | Joshua 1:9: Haven&#x27;t I commanded you? Be strong and courageous</title>
+      <description>Haven&#x27;t I commanded you? Be strong and courageous. Don&#x27;t be afraid. Don&#x27;t be dismayed, for Yahweh your God is with you wherever you go — courage is not the absence of fear, but walking forward because God is with you wherever you go. Scripture: Joshua 1:9 (WEB)</description>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-en-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-07/audio.mp3" length="2284608" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+    </item>
     <item>
       <title>[PM] Sleep in Peace | Psalm 4:8: In peace I will lay myself down and sleep</title>
       <description>In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety — hand the night shift to God: He does not slumber, so you can sleep. Scripture: Psalm 4:8 (WEB)</description>
