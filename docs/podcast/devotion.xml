@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 10:44:36 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:41:04 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[NOON] 新一周开工得力｜诗篇90:17：愿你坚立我们手所做的工｜午间灵修</title>
+      <description>诗篇90:17：愿你坚立我们手所做的工——周一中午新一周开工，先求神的荣美归于身上、求他坚立手所做的工，再稳稳做完手边这一件，不靠慌乱赶工；讲解与祷告均为原创。 经文：诗篇 90:17（和合本）</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-07/audio.mp3" length="1276047" type="audio/mpeg"/>
+      <itunes:duration>2:39</itunes:duration>
+    </item>
     <item>
       <title>[PM] 安然睡觉｜诗篇4:8：独有耶和华使我安然居住｜睡前灵修</title>
       <description>诗篇4:8：我必安然躺下睡觉——把夜班交给看守的神，在祂的看守里安然睡去，讲解与祷告均为原创。 经文：诗篇 4:8（和合本）</description>
