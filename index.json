@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-06",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5167,7 +5167,7 @@
      }
     }
    ],
-   "count": 41,
+   "count": 42,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -5188,6 +5188,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "美国百指日报·晚间速报｜12月5日：周六无新数据，议息周在即，就业降温待美联储定调",
+     "scripture": "",
+     "theme": "> 周六无新数据，方向在下周：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%，就业降温信号明确；密歇根大学12月消费者信心初值55.7，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映非农。周五收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议（9日14:00 ET决定）与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。",
+     "audio": "content/fred-pm/2026-12-05/audio.mp3",
+     "page": "content/fred-pm/2026-12-05/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=O9MkYLTb9S4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=O9MkYLTb9S4"
+     }
+    },
     {
      "date": "2026-12-04",
      "title": "美国百指日报·晚间速报｜12月4日：非农减少6000人，信心却升到55.7，股市收盘齐跌",
@@ -5891,22 +5907,6 @@
       "x": "",
       "youtube": ""
      }
-    },
-    {
-     "date": "2026-12-05",
-     "title": "美国百指日报·晚间速报｜12月5日：周六无新数据，议息周在即，就业降温待美联储定调",
-     "scripture": "",
-     "theme": "> 周六无新数据，方向在下周：11月非农减少6000人（预期约9万人），前两月合计下修7.8万，失业率4.0%但参与率降到61.8%，就业降温信号明确；密歇根大学12月消费者信心初值55.7，一年通胀预期降到3.5%，但本轮访谈12月1日已结束、未反映非农。周五收盘道指跌0.77%、标普跌1.47%、纳指跌2.37%。下周看12月8日至9日议息会议（9日14:00 ET决定）与12月10日CPI。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。",
-     "audio": "content/fred-pm/2026-12-05/audio.mp3",
-     "page": "content/fred-pm/2026-12-05/index.md",
-     "duration_sec": 124,
-     "duration": "2:04",
-     "video_url": "https://www.youtube.com/watch?v=O9MkYLTb9S4",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=O9MkYLTb9S4"
-     }
     }
    ],
    "count": 45,
@@ -5944,6 +5944,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=ijMoOA8EH7k"
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": "长寿前沿日报·晚间版｜12月6日：眼底药同批还有关节炎类似药，流感一周近翻倍",
+     "scripture": "",
+     "theme": "本期：与日间版眼底药同批获批的戈利木单抗生物类似药补齐规格与适应症（皮下50与100毫克、4项成人适应症，合作扩至9个项目、在美获批类似药增至5款，企业未公布价格、未称可互换）；CDC流感周更新，30个州流感样病例高或很高（前一周17个州）、本季估计至少640万人发病、85000人住院、4800人死亡，均为估计值；《自然·衰老》耶鲁研究，42名受试者2年少吃约11%到14%后补体C3下降，小鼠阻断它炎症减轻，未证明延寿或人体疗效。",
+     "audio": "content/longevity/2026-12-06-pm/audio.mp3",
+     "page": "content/longevity/2026-12-06-pm/index.md",
+     "duration_sec": 103,
+     "duration": "1:43",
+     "video_url": "https://www.youtube.com/watch?v=9XDJbyH35CU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=9XDJbyH35CU"
      }
     },
     {
@@ -6062,7 +6078,7 @@
      "date": "2026-11-25",
      "title": "长寿前沿日报·晚间版｜11月25日：抗菌糊后续细节落地，麻疹死亡升至9例",
      "scripture": "",
-     "theme": "本期：晚间更新——抗菌糊Bacfenssi支撑试验798人，用药组405人、对照组393人，获突破性疗法、合格传染病产品、快速通道与优先审评四项认定，常见不良反应多为轻度；CDC今天更新麻疹数据，截至11月24日全美确认6039例、47个辖区报告、43起暴发、671例住院，CDC确认死亡升至9例，各州合计至少14例待复核；207人作息节律与表观遗传时钟研究，作息越稳定两项时钟加速读数越低，观察性、不等于因果。",
+     "theme": "本期：晚间更新——抗菌糊Bacfenssi支撑试验798人，用药组405人、对照组393人，获突破性疗法、合格传染病产品、快速通道与优先审评四项认定，常见不良反应多为轻度；CDC今天更新麻疹数据，截至11月24日全美确认6039例、47个辖区报告、43起暴发、671例住院，CDC确认麻疹相关死亡升至9例，各州公开数字合计至少14例、口径仍在复核；207名50岁以上者佩戴7天运动传感器的研究显示，作息节律越稳定，两项表观遗传时钟的加速读数越低，观察性、不等于因果。",
      "audio": "content/longevity/2026-11-25-pm/audio.mp3",
      "page": "content/longevity/2026-11-25-pm/index.md",
      "duration_sec": 94,
@@ -7035,7 +7051,7 @@
      }
     }
    ],
-   "count": 68,
+   "count": 70,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -7058,22 +7074,6 @@
    "episodes": [
     {
      "date": "2026-12-06",
-     "title": "硅谷科技日报·晚间版｜12月6日：模型宣称推翻百年猜想，核查才刚开始",
-     "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月6日，星期日。头条：模型宣称推翻百年猜想，独立核查才刚开始。",
-     "audio": "content/silicon-valley/2026-12-06-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-06-pm/index.md",
-     "duration_sec": 108,
-     "duration": "1:48",
-     "video_url": "https://www.youtube.com/watch?v=Tjuf0yYL3g0",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Tjuf0yYL3g0"
-     }
-    },
-    {
-     "date": "2026-12-06",
      "title": "硅谷科技日报｜12月6日：边缘应用能搬回自己机房了",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月6日，星期日。头条：边缘应用能搬回自己机房组集群了。",
@@ -7086,6 +7086,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=GPhi0yRpiCA"
+     }
+    },
+    {
+     "date": "2026-12-06",
+     "title": "硅谷科技日报·晚间版｜12月6日：模型宣称推翻百年猜想，核查才刚开始",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月6日，星期日。头条：模型宣称推翻百年猜想，独立核查才刚开始。",
+     "audio": "content/silicon-valley/2026-12-06-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-06-pm/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=Tjuf0yYL3g0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Tjuf0yYL3g0"
      }
     },
     {
@@ -8273,7 +8289,7 @@
      }
     }
    ],
-   "count": 75,
+   "count": 76,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -8887,7 +8903,7 @@
      }
     }
    ],
-   "count": 36,
+   "count": 37,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
