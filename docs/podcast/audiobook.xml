@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>《圣经伴读》有声版：赵广义（Guangyi Zhao）本人克隆声线朗读，逐章把伴读讲透。第一册《约翰福音》。关键词：圣经伴读、有声书、约翰福音、查经。全部节目：https://ezrazhao.com/ </description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 08:50:55 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:25:16 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>《圣经伴读》有声版：赵广义（Guangyi Zhao）本人克隆声线朗读，逐章把伴读讲透。第一册《约翰福音》。关键词：圣经伴读、有声书、约翰福音、查经。全部节目：https://ezrazhao.com/ </itunes:summary>
     <itunes:owner>
@@ -20,6 +20,14 @@
       <itunes:category text="Christianity"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>有声伴读·约翰福音 第7篇：心里那口说不出的渴｜12月8日</title>
+      <description>约翰福音第七章：住棚节的末日，耶稣站起来高声说，人若渴了，可以到我这里来喝——粮讲完了讲水，祂不只是解渴，祂是活水的源头。</description>
+      <pubDate>Tue, 08 Dec 2026 20:00:00 -0700</pubDate>
+      <guid isPermaLink="false">audiobook-john-2026-12-08-ch07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/audiobook-john/2026-12-08-ch07/audio.mp3" length="19625317" type="audio/mpeg"/>
+      <itunes:duration>20:27</itunes:duration>
+    </item>
     <item>
       <title>有声伴读·约翰福音 第6篇：吃饱了，为什么还是空｜12月4日</title>
       <description>约翰福音第六章：五饼二鱼吃饱了五千人，第二天众人又追过海来找耶稣——祂说，你们找我，是因吃饼得饱；我就是生命的粮，到我这里来的，必定不饿。</description>
