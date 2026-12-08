@@ -7,7 +7,7 @@
     <language>es</language>
     <description>Devoción Diaria: edición matutina al despertar, edición del mediodía para detenerse y renovar fuerzas, y edición nocturna antes de dormir — meditación y oración sobre el pasaje bíblico del día. Presentado por Guangyi Zhao. Palabras clave: devoción diaria, lectura bíblica, oración, devocional matutino, devocional del mediodía, devocional nocturno. Todos los programas y textos: https://ezra-zhao.github.io/ezra-content-hub/ De la misma familia: Devoción Diaria en chino, inglés, vietnamita e hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 11:50:18 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:12:38 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Devoción Diaria: edición matutina al despertar, edición del mediodía para detenerse y renovar fuerzas, y edición nocturna antes de dormir — meditación y oración sobre el pasaje bíblico del día. Presentado por Guangyi Zhao. Palabras clave: devoción diaria, lectura bíblica, oración, devocional matutino, devocional del mediodía, devocional nocturno. Todos los programas y textos: https://ezra-zhao.github.io/ezra-content-hub/ De la misma familia: Devoción Diaria en chino, inglés, vietnamita e hindi.</itunes:summary>
     <itunes:keywords>devoción diaria,lectura bíblica,oración,escritura,devocional matutino,devocional nocturno,fe cristiana,meditación</itunes:keywords>
@@ -140,6 +140,30 @@
       <guid isPermaLink="false">devotion-am-es-2026-12-04</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-12-04/audio.mp3" length="1303005" type="audio/mpeg"/>
       <itunes:duration>2:43</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] No temas | Salmo 23:1: Jehová es mi pastor; nada me faltará</title>
+      <description>Jehová es mi pastor; nada me faltará — el temor no viene de no tener Pastor, sino de haber olvidado que lo tiene: entregue el mañana en sus manos y duerma en paz. Escritura: Salmo 23:1 (RVR1909)</description>
+      <pubDate>Thu, 26 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-11-26/audio.mp3" length="1803537" type="audio/mpeg"/>
+      <itunes:duration>1:53</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Nueva identidad | Efesios 4:1: Andad como es digno de la vocación con que sois llamados</title>
+      <description>Yo pues, preso en el Señor, os ruego que andéis como es digno de la vocación con que sois llamados — la identidad ya fue dada: primero sentarse y recibir, después andar a su altura en los días comunes. Escritura: Efesios 4:1 (RVR1909)</description>
+      <pubDate>Thu, 26 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-es-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-11-26/audio.mp3" length="2290878" type="audio/mpeg"/>
+      <itunes:duration>2:23</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] Misericordia | 1 Timoteo 1:16: Toda su clemencia para el primero de los pecadores</title>
+      <description>Mas por esto fuí recibido á misericordia, para que Jesucristo mostrase en mí el primero toda su clemencia — si hasta el primero de los pecadores recibió misericordia, suelte esta noche esa cosa antigua y duerma en paz. Escritura: 1 Timoteo 1:16 (RVR1909)</description>
+      <pubDate>Wed, 25 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-11-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-11-25/audio.mp3" length="2008337" type="audio/mpeg"/>
+      <itunes:duration>2:05</itunes:duration>
     </item>
     <item>
       <title>[NOON] Trabajar para el Señor | Colosenses 3:23: Todo lo que hagáis, hacedlo de ánimo, como al Señor</title>
