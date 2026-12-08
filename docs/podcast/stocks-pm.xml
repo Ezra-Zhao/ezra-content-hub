@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每个交易日的美股盘后小结：三大指数、板块轮动与个股要点。主讲 Guangyi Zhao。关键词：美股、盘后总结、三大指数、板块轮动、个股。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 09:45:30 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:55:36 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每个交易日的美股盘后小结：三大指数、板块轮动与个股要点。主讲 Guangyi Zhao。关键词：美股、盘后总结、三大指数、板块轮动、个股。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美股盘后小结 12月8日：指数近乎走平企稳尝试+软件网安领涨</title>
+      <description>美股盘后小结，12月8日。周二指数盘中近乎走平，早盘反弹午后收窄，市场在明日美联储决议前尝试企稳，尚未确认反转。</description>
+      <pubDate>Tue, 08 Dec 2026 22:00:00 -0700</pubDate>
+      <guid isPermaLink="false">stocks-pm-2026-12-08</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/stocks-pm/2026-12-08/audio.mp3" length="597490" type="audio/mpeg"/>
+      <itunes:duration>1:15</itunes:duration>
+    </item>
     <item>
       <title>美股盘后小结 12月7日：指数续跌芯片重挫+特斯拉跌10.37%</title>
       <description>美股盘后小结，12月7日。周一三大指数继续下跌，人工智能与芯片股拖累大盘，市场在本周三美联储决议之前降低风险。</description>
