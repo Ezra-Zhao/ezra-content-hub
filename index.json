@@ -9441,7 +9441,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 19,
+   "count": 20,
    "related": [
     "news-am",
     "news-pm",
@@ -9452,6 +9452,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-07",
+     "title": "《弹古论今》12月7日｜停摆前四天拿军队当筹码：参院推迟表决与泾原兵变",
+     "scripture": "",
+     "theme": "拨款12-11到期两院分裂、参院表决推迟、总统以撤军断援施压。对照泾原兵变一顿馊饭丢长安：战时供给先被自己人动摇。表决预判认账，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-07/audio.mp3",
+     "page": "content/history-rhymes/2026-12-07/index.md",
+     "duration_sec": 742,
+     "duration": "12:22",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-06",
      "title": "《弹古论今》12月6日｜打下自家飞机的那一发：霍尔木兹误击与淝水之战",
