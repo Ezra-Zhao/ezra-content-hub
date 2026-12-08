@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 18:44:33 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:43:51 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>新闻矩阵｜12月7日晚间版：参院推迟停摆表决、特朗普警告撤军断援，美股连跌两日特斯拉跌约一成，曼哈顿滩下午三点七级地震</title>
+      <description>新闻矩阵｜12月7日晚间版：参院推迟停摆表决、特朗普警告撤军断援，美股连跌两日特斯拉跌约一成，曼哈顿滩下午三点七级地震</description>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-pm-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-pm/2026-12-07/audio.mp3" length="3821861" type="audio/mpeg"/>
+      <itunes:duration>3:58</itunes:duration>
+    </item>
     <item>
       <title>新闻矩阵｜12月7日早间版：美军确认F-16系友军误击，中国太空武器试验引关注，参院今晚表决乌克兰支持法案</title>
       <description>新闻矩阵｜12月7日早间版：美军确认F-16系友军误击，中国太空武器试验引关注，参院今晚表决乌克兰支持法案</description>

@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-07",
  "programs": [
   {
    "id": "devotion-am",
@@ -3347,6 +3347,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-07",
+     "title": "新闻矩阵｜12月7日晚间版：参院推迟停摆表决、特朗普警告撤军断援，美股连跌两日特斯拉跌约一成，曼哈顿滩下午三点七级地震",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月7日晚间版：参院推迟停摆表决、特朗普警告撤军断援，美股连跌两日特斯拉跌约一成，曼哈顿滩下午三点七级地震",
+     "audio": "content/news-pm/2026-12-07/audio.mp3",
+     "page": "content/news-pm/2026-12-07/index.md",
+     "duration_sec": 238,
+     "duration": "3:58",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-06",
      "title": "新闻矩阵｜12月6日晚间版：联合国称俄空袭一周致八十五名平民死亡，美军承认误击自家战机，舒默宣布二〇二八年退休",
      "scripture": "",
@@ -3859,7 +3875,7 @@
      }
     }
    ],
-   "count": 32,
+   "count": 33,
    "related": [
     "fred-am",
     "fred-pm",
