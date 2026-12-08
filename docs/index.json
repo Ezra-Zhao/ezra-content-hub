@@ -3929,6 +3929,54 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-07",
+     "title": "美股盘后小结 12月7日：指数续跌芯片重挫+特斯拉跌10.37%",
+     "scripture": "",
+     "theme": "美股盘后小结，12月7日。周一三大指数继续下跌，人工智能与芯片股拖累大盘，市场在本周三美联储决议之前降低风险。",
+     "audio": "content/stocks-pm/2026-12-07/audio.mp3",
+     "page": "content/stocks-pm/2026-12-07/index.md",
+     "duration_sec": 76,
+     "duration": "1:16",
+     "video_url": "https://www.youtube.com/watch?v=Kw15LAOD_7U",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Kw15LAOD_7U"
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "title": "美股盘后小结 12月4日：科技领跌纳指跌百分之二+DocuSign大涨约17%",
+     "scripture": "",
+     "theme": "美股盘后小结，12月4日，星期五。三大指数全线收跌，科技股领跌，防御板块逆势上涨；本周周线仍然收涨。",
+     "audio": "content/stocks-pm/2026-12-04/audio.mp3",
+     "page": "content/stocks-pm/2026-12-04/index.md",
+     "duration_sec": 78,
+     "duration": "1:18",
+     "video_url": "https://www.youtube.com/watch?v=rjz83gkHIeo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=rjz83gkHIeo"
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "title": "美股盘后小结 12月3日：道指七连涨+赛富时超预期却大跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月3日，星期四。最新完整收盘是12月2日，道琼斯指数七连涨，科技股回调；今天，黄金大涨，油价下跌，比特币大跌。",
+     "audio": "content/stocks-pm/2026-12-03/audio.mp3",
+     "page": "content/stocks-pm/2026-12-03/index.md",
+     "duration_sec": 75,
+     "duration": "1:15",
+     "video_url": "https://www.youtube.com/watch?v=Ca7ECmphxOg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Ca7ECmphxOg"
+     }
+    },
+    {
      "date": "2026-12-02",
      "title": "美股盘后小结 12月2日：板块轮动资金撤出芯片股+医疗金融领涨",
      "scripture": "",
@@ -4569,7 +4617,7 @@
      }
     }
    ],
-   "count": 40,
+   "count": 43,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
