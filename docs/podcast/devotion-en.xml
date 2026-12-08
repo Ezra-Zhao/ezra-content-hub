@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 12:21:31 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:50:18 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -21,6 +21,30 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Filled with Hope | Romans 15:13: May the God of hope fill you with all joy and peace</title>
+      <description>Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit — joy and peace are filled into us by God, so sleep with hope tonight. Scripture: Romans 15:13 (WEB)</description>
+      <pubDate>Tue, 08 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-en-2026-12-08</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-08/audio.mp3" length="1011061" type="audio/mpeg"/>
+      <itunes:duration>2:06</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Ask God for Wisdom | James 1:5: He gives liberally and without reproach</title>
+      <description>But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him — before the afternoon&#x27;s decisions, ask first: wisdom comes by asking. Scripture: James 1:5 (WEB)</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-08</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-08/audio.mp3" length="1119312" type="audio/mpeg"/>
+      <itunes:duration>2:20</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Do Not Fear | 2 Timothy 1:7: God didn&#x27;t give us a spirit of fear</title>
+      <description>For God didn&#x27;t give us a spirit of fear, but of power, love, and self-control — fear is not God&#x27;s gift; walk out today with power, love, and a steady mind. Scripture: 2 Timothy 1:7 (WEB)</description>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-en-2026-12-08</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-08/audio.mp3" length="1011688" type="audio/mpeg"/>
+      <itunes:duration>2:06</itunes:duration>
+    </item>
     <item>
       <title>[PM] Perfect Peace | Isaiah 26:3: You will keep whoever&#x27;s mind is steadfast in perfect peace</title>
       <description>You will keep whoever&#x27;s mind is steadfast in perfect peace, because he trusts in you — peace is not earned but kept by God for the one whose heart rests firmly on Him. Scripture: Isaiah 26:3 (WEB)</description>
