@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "programs": [
   {
    "id": "devotion-am",
@@ -7248,6 +7248,22 @@
    "desc": "硅谷科技动态速报：AI 与科技公司最新进展。",
    "category": "科技",
    "episodes": [
+    {
+     "date": "2026-12-08",
+     "title": "硅谷科技日报｜12月8日：学生模型反超老师，还拿下最佳论文",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月8日，星期二。头条：学生模型反超老师，还拿下最佳论文。",
+     "audio": "content/silicon-valley/2026-12-08/audio.mp3",
+     "page": "content/silicon-valley/2026-12-08/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=KWWFoG8UiU4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=KWWFoG8UiU4"
+     }
+    },
     {
      "date": "2026-12-07",
      "title": "硅谷科技日报｜12月7日：一小时录音，六秒转成文字",
