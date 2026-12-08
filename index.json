@@ -2783,6 +2783,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-08",
+     "title": "新闻矩阵｜12月8日早间版：参院推迟拨款表决停摆风险升温，中俄加强战略协调，美联储今起开会市场押注加息",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月8日早间版：参院推迟拨款表决停摆风险升温，中俄加强战略协调，美联储今起开会市场押注加息",
+     "audio": "content/news-am/2026-12-08/audio.mp3",
+     "page": "content/news-am/2026-12-08/index.md",
+     "duration_sec": 278,
+     "duration": "4:38",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-07",
      "title": "新闻矩阵｜12月7日早间版：美军确认F-16系友军误击，中国太空武器试验引关注，参院今晚表决乌克兰支持法案",
      "scripture": "",
@@ -3327,7 +3343,7 @@
      }
     }
    ],
-   "count": 34,
+   "count": 35,
    "related": [
     "fred-am",
     "fred-pm",
