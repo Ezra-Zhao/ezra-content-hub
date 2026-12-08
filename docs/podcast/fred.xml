@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 18:44:32 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:39:05 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜12月7日：消费信贷只增61.5亿不及预期一半，信用卡余额转跌</title>
+      <description>&gt; 10月消费信贷只增61.5亿美元、不及预期142亿美元一半，9月下修到260.9亿，年化增速1.4%；循环信贷减少29亿美元、余额13613亿。就业趋势指数11月109.12反弹，纽约联储一年通胀预期降到3.5%。比特币45904.19美元（12月6日读数）。明日议息会议开始，周三利率决定。主播整理：Guangyi Zhao。配音：ElevenLabs克隆声线（Ezra本人声线）。</description>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-07</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-07/audio.mp3" length="1011479" type="audio/mpeg"/>
+      <itunes:duration>2:06</itunes:duration>
+    </item>
     <item>
       <title>《美国百指日报》2026-12-07｜比特币周末反弹6.6%，议息周开场先看消费信贷｜12月7日</title>
       <description>比特币周末反弹修的是情绪，不是基本面——就业降温与加息预期并存，周三的利率决定与经济预测摘要才是定音锤。</description>
