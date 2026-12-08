@@ -2655,6 +2655,22 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2026-12-08",
+     "title": "不是为现今的机会吗",
+     "scripture": "以斯帖记 4 章（和合本）",
+     "theme": "灭族旨意已发、死期已定，门外的人穿麻衣进不了宫门，门里的人三十日未见王——末底改一句焉知不是为现今的机会，把以斯帖的位置变成一族人的生路；她先请众人同心代求，再说我若死就死吧。",
+     "audio": "content/sermons/2026-12-08/audio.mp3",
+     "page": "content/sermons/2026-12-08/index.md",
+     "duration_sec": 392,
+     "duration": "6:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-14",
      "title": "你往哪里去，我也往那里去",
      "scripture": "路得记 1 章（和合本）",
@@ -2751,7 +2767,7 @@
      }
     }
    ],
-   "count": 6,
+   "count": 7,
    "listen": {
     "pocketcasts": "https://pca.st/80mejg80",
     "castbox": "https://castbox.fm/channel/id7462659"
