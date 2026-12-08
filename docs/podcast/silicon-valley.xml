@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 21:43:51 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:04:15 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月8日：学生模型反超老师，还拿下最佳论文</title>
+      <description>这里是《硅谷科技日报》。今天是2026年12月8日，星期二。头条：学生模型反超老师，还拿下最佳论文。</description>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-08</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-08/audio.mp3" length="977833" type="audio/mpeg"/>
+      <itunes:duration>2:02</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月7日：AI找出的加密弱点，逼全行业提前换锁</title>
       <description>这里是《硅谷科技日报》晚间版。今天是2026年12月7日，星期一。头条：AI找出的加密弱点，逼全行业提前换锁。</description>
