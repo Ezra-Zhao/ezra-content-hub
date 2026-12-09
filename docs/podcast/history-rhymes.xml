@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 15:55:36 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:16:07 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -52,6 +52,14 @@
       <guid isPermaLink="false">history-rhymes-2026-12-04</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-04/audio.mp3" length="3670016" type="audio/mpeg"/>
       <itunes:duration>7:38</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-11-28｜银行倒下，储户无恙：对照一九一六年停兑风潮｜11月28日</title>
+      <description>联合信贷银行周五夜里被联邦监管关掉：总资产五十九亿美元、存款五十四亿美元，存款保险基金预计吞下十八点三亿美元损失，储户自动转入第一公民银行、资金一分不少，二十二家网点周六换牌照常开门。对应的旧剧本是一九一六年停兑风潮：北京政府下令中国银行、交通银行钞票停兑现银，上海分行经理宋汉章、副经理张嘉璈抗令照常兑现，几天稳住人心——银行倒下时储户保不保得住钱，一九一六年靠一家分行的现银和两个人的担当，今天靠存款保险与接管流程。四条可证伪预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Sat, 28 Nov 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-11-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-28/audio.mp3" length="7370754" type="audio/mpeg"/>
+      <itunes:duration>7:40</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-11-24｜打到利比亚的无人艇：对照围魏救赵｜11月24日</title>
