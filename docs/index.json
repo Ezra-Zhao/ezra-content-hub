@@ -3049,22 +3049,6 @@
    "category": "信仰",
    "episodes": [
     {
-     "date": "2026-12-09",
-     "title": "赏赐的是耶和华，收取的也是耶和华",
-     "scripture": "约伯记 1 章（和合本）",
-     "theme": "完全正直的人一天之内失去十个儿女和全部家业，天上的对话却划下界线：撒但可以取去约伯一切所有的，不可伸手加害于他；约伯先撕袍剃头、完完整整地哀悼，然后才伏地敬拜——用撒但预言他弃掉神的同一个词，称颂了耶和华的名。",
-     "audio": "content/sermons/2026-12-09/audio.mp3",
-     "page": "content/sermons/2026-12-09/index.md",
-     "duration_sec": 422,
-     "duration": "7:02",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
      "date": "2026-12-08",
      "title": "不是为现今的机会吗",
      "scripture": "以斯帖记 4 章（和合本）",
@@ -3177,7 +3161,7 @@
      }
     }
    ],
-   "count": 8,
+   "count": 7,
    "listen": {
     "pocketcasts": "https://pca.st/80mejg80",
     "castbox": "https://castbox.fm/channel/id7462659"
@@ -10841,8 +10825,24 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 42,
+   "count": 44,
    "items": [
+    {
+     "date": "2026-12-09",
+     "title": "洪水提示今天下午到期，上午10:38高潮6.8英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-09-coastal-flood-expires.md",
+     "page": "articles/baylocal/2026-12-09-coastal-flood-expires.html"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "洪水提示更新到周三，今天上午10:05高潮6.9英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-08-coastal-flood-wednesday.md",
+     "page": "articles/baylocal/2026-12-08-coastal-flood-wednesday.html"
+    },
     {
      "date": "2026-12-07",
      "title": "洪水提示持续到周四，今天上午9:32高潮7.1英尺",
