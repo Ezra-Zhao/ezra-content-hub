@@ -9915,7 +9915,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 25,
+   "count": 26,
    "related": [
     "news-am",
     "news-pm",
@@ -9926,86 +9926,6 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
-    {
-     "date": "2026-11-30",
-     "title": "《弹古论今》11月30日｜战略油仓放到四十四年最低：对照汉朝的常平仓",
-     "scripture": "",
-     "theme": "战略石油储备降到 1982 年以来最低，借出的油连本带利要收回 216M+ 桶。对照耿寿昌常平仓「贱增价籴、贵减价粜」：储备的价值不在放的那天，在补回来那天。本期四条预判提前对账全中、四条新预判登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-30/audio.mp3",
-     "page": "content/history-rhymes/2026-11-30/index.md",
-     "duration_sec": 752,
-     "duration": "12:32",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-27",
-     "title": "《弹古论今》11月27日｜云端中枢被摸：对照长平之战反间计",
-     "scripture": "",
-     "theme": "黑客摸到美国空军云一号的控制平面，数据偷没偷还不知道，迁移、更新、补丁先全停了。对应长平反间计：秦国一句流言，赵王亲手换掉廉颇——攻中枢的仗，最大的损害常由守方自己的动作完成。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-27/audio.mp3",
-     "page": "content/history-rhymes/2026-11-27/index.md",
-     "duration_sec": 527,
-     "duration": "8:47",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-25",
-     "title": "《弹古论今》11月25日｜关税这道门：对照管仲轻重之术",
-     "scripture": "",
-     "theme": "美国对十四个贸易伙伴提议加征过剩产能关税，中国最高、总额不破休战上限，官员称不预期北京反制、预期更多协议。对应的旧剧本是《管子·轻重戊》轻重之术：管仲高价买绨买鹿，让鲁梁与楚放下农田长出为齐国需求而生的产能，再闭关断通，三年先后请服。开篇对账十一月十三日感恩节预判提前应验（奥黑尔雷达故障三百七十三架次延误）。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-25/audio.mp3",
-     "page": "content/history-rhymes/2026-11-25/index.md",
-     "duration_sec": 450,
-     "duration": "7:30",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-26",
-     "title": "《弹古论今》11月26日｜数字是真是假：对照赵高指鹿为马",
-     "scripture": "",
-     "theme": "第三季度国内生产总值由百分之三点四上修至百分之四点三，特朗普称选前数字是假的并要求调查商务部。对应《史记》指鹿为马：赵高测的不是鹿，是群臣肯不肯跟着说。数字可以按制度修正，怕的是报数变成站队。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-26/audio.mp3",
-     "page": "content/history-rhymes/2026-11-26/index.md",
-     "duration_sec": 494,
-     "duration": "8:14",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-28",
-     "title": "《弹古论今》11月28日｜银行倒下，储户无恙：对照一九一六年停兑风潮",
-     "scripture": "",
-     "theme": "联合信贷银行周五夜被关，储户周六换牌照常取钱、一分不少。对应 1916 年停兑风潮：上海中行靠宋汉章、张嘉璈抗令兑现保住招牌——兜底靠人还是靠制度，是一百年金融史的主线。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-28/audio.mp3",
-     "page": "content/history-rhymes/2026-11-28/index.md",
-     "duration_sec": 460,
-     "duration": "7:40",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
     {
      "date": "2026-12-07",
      "title": "《弹古论今》12月7日｜停摆前四天拿军队当筹码：参院推迟表决与泾原兵变",
@@ -10071,6 +9991,102 @@
      }
     },
     {
+     "date": "2026-12-03",
+     "title": "《弹古论今》12月3日｜过堂三小时：黄仁勋在国会山，对照郭子仪功高何以不震主",
+     "scripture": "",
+     "theme": "黄仁勋参院过堂三小时：承认走私、新设三个合规职位、股价基本没动。对照郭子仪功高何以不震主——不可替代的人过关，靠的是退让与交账。本期对账两条全应验，四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-12-03/audio.mp3",
+     "page": "content/history-rhymes/2026-12-03/index.md",
+     "duration_sec": 838,
+     "duration": "13:58",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "title": "《弹古论今》11月30日｜战略油仓放到四十四年最低：对照汉朝的常平仓",
+     "scripture": "",
+     "theme": "战略石油储备降到 1982 年以来最低，借出的油连本带利要收回 216M+ 桶。对照耿寿昌常平仓「贱增价籴、贵减价粜」：储备的价值不在放的那天，在补回来那天。本期四条预判提前对账全中、四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-30/audio.mp3",
+     "page": "content/history-rhymes/2026-11-30/index.md",
+     "duration_sec": 752,
+     "duration": "12:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-28",
+     "title": "《弹古论今》11月28日｜银行倒下，储户无恙：对照一九一六年停兑风潮",
+     "scripture": "",
+     "theme": "联合信贷银行周五夜被关，储户周六换牌照常取钱、一分不少。对应 1916 年停兑风潮：上海中行靠宋汉章、张嘉璈抗令兑现保住招牌——兜底靠人还是靠制度，是一百年金融史的主线。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-28/audio.mp3",
+     "page": "content/history-rhymes/2026-11-28/index.md",
+     "duration_sec": 460,
+     "duration": "7:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "title": "《弹古论今》11月27日｜云端中枢被摸：对照长平之战反间计",
+     "scripture": "",
+     "theme": "黑客摸到美国空军云一号的控制平面，数据偷没偷还不知道，迁移、更新、补丁先全停了。对应长平反间计：秦国一句流言，赵王亲手换掉廉颇——攻中枢的仗，最大的损害常由守方自己的动作完成。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-27/audio.mp3",
+     "page": "content/history-rhymes/2026-11-27/index.md",
+     "duration_sec": 527,
+     "duration": "8:47",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "title": "《弹古论今》11月26日｜数字是真是假：对照赵高指鹿为马",
+     "scripture": "",
+     "theme": "第三季度国内生产总值由百分之三点四上修至百分之四点三，特朗普称选前数字是假的并要求调查商务部。对应《史记》指鹿为马：赵高测的不是鹿，是群臣肯不肯跟着说。数字可以按制度修正，怕的是报数变成站队。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-26/audio.mp3",
+     "page": "content/history-rhymes/2026-11-26/index.md",
+     "duration_sec": 494,
+     "duration": "8:14",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "title": "《弹古论今》11月25日｜关税这道门：对照管仲轻重之术",
+     "scripture": "",
+     "theme": "美国对十四个贸易伙伴提议加征过剩产能关税，中国最高、总额不破休战上限，官员称不预期北京反制、预期更多协议。对应的旧剧本是《管子·轻重戊》轻重之术：管仲高价买绨买鹿，让鲁梁与楚放下农田长出为齐国需求而生的产能，再闭关断通，三年先后请服。开篇对账十一月十三日感恩节预判提前应验（奥黑尔雷达故障三百七十三架次延误）。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-25/audio.mp3",
+     "page": "content/history-rhymes/2026-11-25/index.md",
+     "duration_sec": 450,
+     "duration": "7:30",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-11-24",
      "title": "《弹古论今》11月24日｜打到利比亚的无人艇：对照围魏救赵",
      "scripture": "",
@@ -10093,6 +10109,38 @@
      "theme": "英伟达董事会十一月二十三日一致表决恢复黄仁勋首席执行官、总裁与董事职务、即刻生效，距十一月十二日辞职只十一天；公司称经政府高层意见确信其不构成国安风险，特朗普称系他说服董事会，股价早盘涨约百分之三十三，此前自高点市值蒸发约二点八万亿美元。对应的旧剧本是明英宗：一四四九年土木堡被俘出局，另立景泰帝、英宗居南宫为太上皇七年，一四五七年夺门之变一步复位、改元天顺。本期开头先认账：十一月十四日四条「不会这么快回来」预判今日全被事实击穿、已提前对账记未应验；四条新预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。",
      "audio": "content/history-rhymes/2026-11-23/audio.mp3",
      "page": "content/history-rhymes/2026-11-23/index.md"
+    },
+    {
+     "date": "2026-11-22",
+     "title": "《弹古论今》11月22日｜保证没落纸，先付款的人吃亏：对照张仪欺楚",
+     "scripture": "",
+     "theme": "美国希望一月初前达成俄乌协议，拿领土换安全保证；库什纳称俄方已接受基于北约第五条的保证构想，俄副外长次日公开拒绝；泽连斯基说至今没看到写在纸上的承诺，保证要永久不能只有两年。对应的旧剧本是战国张仪欺楚：许商於六百里换楚先断齐盟，陈轸警告不听，张仪只认六里，楚军丹阳折损八万丢汉中。本期无到期未对账预判；四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-22/audio.mp3",
+     "page": "content/history-rhymes/2026-11-22/index.md",
+     "duration_sec": 455,
+     "duration": "7:35",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-21",
+     "title": "《弹古论今》2026-11-21｜国会要查账，先过白宫这道闸：对照李林甫的立仗马",
+     "scripture": "",
+     "theme": "特朗普行政令要求联邦承包商接到国会问询须先通报白宫、协调再回复；对照唐朝李林甫立仗马——管住通向皇帝耳朵的通道，谏争路绝。四条可证伪预判登记在案。",
+     "audio": "content/history-rhymes/2026-11-21/audio.mp3",
+     "page": "content/history-rhymes/2026-11-21/index.md",
+     "duration_sec": 452,
+     "duration": "7:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
     },
     {
      "date": "2026-11-20",
@@ -10284,38 +10332,6 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=KfWfJsf-nhg"
-     }
-    },
-    {
-     "date": "2026-11-21",
-     "title": "《弹古论今》2026-11-21｜国会要查账，先过白宫这道闸：对照李林甫的立仗马",
-     "scripture": "",
-     "theme": "特朗普行政令要求联邦承包商接到国会问询须先通报白宫、协调再回复；对照唐朝李林甫立仗马——管住通向皇帝耳朵的通道，谏争路绝。四条可证伪预判登记在案。",
-     "audio": "content/history-rhymes/2026-11-21/audio.mp3",
-     "page": "content/history-rhymes/2026-11-21/index.md",
-     "duration_sec": 452,
-     "duration": "7:32",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-22",
-     "title": "《弹古论今》11月22日｜保证没落纸，先付款的人吃亏：对照张仪欺楚",
-     "scripture": "",
-     "theme": "美国希望一月初前达成俄乌协议，拿领土换安全保证；库什纳称俄方已接受基于北约第五条的保证构想，俄副外长次日公开拒绝；泽连斯基说至今没看到写在纸上的承诺，保证要永久不能只有两年。对应的旧剧本是战国张仪欺楚：许商於六百里换楚先断齐盟，陈轸警告不听，张仪只认六里，楚军丹阳折损八万丢汉中。本期无到期未对账预判；四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-22/audio.mp3",
-     "page": "content/history-rhymes/2026-11-22/index.md",
-     "duration_sec": 455,
-     "duration": "7:35",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
      }
     }
    ]
