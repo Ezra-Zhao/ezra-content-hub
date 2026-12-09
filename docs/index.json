@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "programs": [
   {
    "id": "devotion-am",
@@ -3193,6 +3193,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "新闻矩阵｜12月9日早间版：众院今日表决临时拨款两院文本趋同，利雅得地标遭袭十三人受伤，美联储今日料加息",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月9日早间版：众院今日表决临时拨款两院文本趋同，利雅得地标遭袭十三人受伤，美联储今日料加息",
+     "audio": "content/news-am/2026-12-09/audio.mp3",
+     "page": "content/news-am/2026-12-09/index.md",
+     "duration_sec": 224,
+     "duration": "3:44",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "新闻矩阵｜12月8日早间版：参院推迟拨款表决停摆风险升温，中俄加强战略协调，美联储今起开会市场押注加息",
      "scripture": "",
@@ -3753,7 +3769,7 @@
      }
     }
    ],
-   "count": 35,
+   "count": 36,
    "related": [
     "fred-am",
     "fred-pm",
