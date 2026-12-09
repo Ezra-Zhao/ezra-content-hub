@@ -5807,6 +5807,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-08",
+     "title": "美国百指日报·晚间速报｜12月8日：议息首日股市齐涨，生产率上修4.9%对冲逆差扩大",
+     "scripture": "",
+     "theme": "> 议息会议第一天，10月贸易逆差扩大到1203亿美元、进口创纪录，但三季度生产率上修到4.9%、单位劳动力成本降2.0%，收盘三指数齐涨，方向等明天利率决定与点阵图。",
+     "audio": "content/fred-pm/2026-12-08/audio.mp3",
+     "page": "content/fred-pm/2026-12-08/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "https://www.youtube.com/watch?v=EDdRPmpetgU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=EDdRPmpetgU"
+     }
+    },
+    {
      "date": "2026-12-07",
      "title": "美国百指日报·晚间速报｜12月7日：消费信贷只增61.5亿不及预期一半，信用卡余额转跌",
      "scripture": "",
@@ -6559,7 +6575,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 48,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
