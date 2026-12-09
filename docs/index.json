@@ -10043,7 +10043,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 26,
+   "count": 27,
    "related": [
     "news-am",
     "news-pm",
@@ -10127,6 +10127,22 @@
      "page": "content/history-rhymes/2026-12-03/index.md",
      "duration_sec": 838,
      "duration": "13:58",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-01",
+     "title": "《弹古论今》12月1日｜问案的屋里少了最懂行的一家：对照双屿港与朱纨",
+     "scripture": "",
+     "theme": "黄仁勋闭门访谈，情报委员会被划出名单、部长拒绝作证，路透同日亮出一百三十三亿美元账册。对照双屿港与朱纨：港填平了，先倒下的是查案的人。本期对账一条应验，四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-12-01/audio.mp3",
+     "page": "content/history-rhymes/2026-12-01/index.md",
+     "duration_sec": 823,
+     "duration": "13:43",
      "video_url": "",
      "links": {
       "spotify": "",
