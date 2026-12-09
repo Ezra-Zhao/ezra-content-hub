@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 17:21:15 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:15:07 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -68,6 +68,14 @@
       <guid isPermaLink="false">history-rhymes-2026-11-26</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-26/audio.mp3" length="7910339" type="audio/mpeg"/>
       <itunes:duration>8:14</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-11-25｜关税这道门：对照管仲轻重之术｜11月25日</title>
+      <description>美国贸易代表办公室结束八个月三零一调查后，提议对十四个贸易伙伴加征「过剩产能」关税，中国最高（百分之二十叠加第一任期约百分之二十五，总额不破休战协议上限，休战二零二七年一月十日到期），官员称不预期北京反制、预期更多协议。对应的旧剧本是《管子·轻重戊》的轻重之术：管仲高价买鲁梁的绨、买楚国的鹿，让对方放下农田长出为齐国需求而生的产能，再闭关断通，三年鲁梁与楚先后请服。为单一外部需求长出来的产能，命门不在工厂，在门口。开篇对账：十一月十三日感恩节出行预判提前应验（十一月二十四日奥黑尔地面雷达故障、三百七十三架次延误）。四条可证伪预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Wed, 25 Nov 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-11-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-25/audio.mp3" length="7210257" type="audio/mpeg"/>
+      <itunes:duration>7:30</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-11-24｜打到利比亚的无人艇：对照围魏救赵｜11月24日</title>

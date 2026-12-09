@@ -9585,7 +9585,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 22,
+   "count": 23,
    "related": [
     "news-am",
     "news-pm",
@@ -9685,6 +9685,22 @@
      "page": "content/history-rhymes/2026-11-26/index.md",
      "duration_sec": 494,
      "duration": "8:14",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "title": "《弹古论今》11月25日｜关税这道门：对照管仲轻重之术",
+     "scripture": "",
+     "theme": "美国对十四个贸易伙伴提议加征过剩产能关税，中国最高、总额不破休战上限，官员称不预期北京反制、预期更多协议。对应的旧剧本是《管子·轻重戊》轻重之术：管仲高价买绨买鹿，让鲁梁与楚放下农田长出为齐国需求而生的产能，再闭关断通，三年先后请服。开篇对账十一月十三日感恩节预判提前应验（奥黑尔雷达故障三百七十三架次延误）。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-25/audio.mp3",
+     "page": "content/history-rhymes/2026-11-25/index.md",
+     "duration_sec": 450,
+     "duration": "7:30",
      "video_url": "",
      "links": {
       "spotify": "",
