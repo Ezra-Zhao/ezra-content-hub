@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 10:08:24 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:16:24 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -116,6 +116,14 @@
       <guid isPermaLink="false">fred-pm-2026-12-03</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-03/audio.mp3" length="904272" type="audio/mpeg"/>
       <itunes:duration>1:53</itunes:duration>
+    </item>
+    <item>
+      <title>美国百指日报·晚间速报｜12月2日：ADP新增7.6万低于预期，前值还被下修</title>
+      <description>&gt; 就业定调要等周五：ADP 11月新增7.6万人低于预期、10月前值下修至6.7万人——企业还在招，入职却在放慢。</description>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-02</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-02/audio.mp3" length="829458" type="audio/mpeg"/>
+      <itunes:duration>1:43</itunes:duration>
     </item>
     <item>
       <title>美国百指日报·晚间速报｜12月1日：制造业55.4稳在高位，职位空缺773.9万超预期</title>
