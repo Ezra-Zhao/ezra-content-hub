@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 19:44:39 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:16:00 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《弹古论今》2026-12-08｜加息桌上先吵起来：美联储议息分裂，对照西汉盐铁会议｜12月8日</title>
+      <description>美联储年内最后一次议息（12-08/09）：加息 25 个基点几成定局（期货市场约 95%、路透调查 93 名经济学家一致预期），但桌上公开分裂——沃勒主张至少 +25、必要时 +50，威廉姆斯反对更大幅度，主席沃什拒绝前瞻指引，总统在桌外喊降息。对照公元前 81 年西汉盐铁会议：霍光召贤良文学六十余人与桑弘羊当廷辩论盐铁酒专卖与均输平准存废，结局只罢酒榷与关内铁官、核心专卖大部保留；桑弘羊次年死于政争，其制度延续千年，辩论全文由桓宽编成《盐铁论》留档。两场相隔两千一百年，结构同为：创立者退场后的遗产清算、异议公开留档、当家人不预先表态、争收紧的代价由谁承担。本期开工查账无到期未对账条目；四条新预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-12-08</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-08/audio.mp3" length="5820726" type="audio/mpeg"/>
+      <itunes:duration>12:07</itunes:duration>
+    </item>
     <item>
       <title>《弹古论今》2026-12-07｜停摆前四天拿军队当筹码：参院推迟表决、总统威胁撤军，对照泾原兵变｜12月7日</title>
       <description>联邦拨款 12 月 11 日午夜到期：众议院备瘦身版临时拨款（至明年 3 月 19 日）、参议院走综合大案，周末谈判无果、无文本；原定今晚以《乌克兰支持法案》为载体的参院程序表决被一致同意推迟、无新时间；特朗普威胁停摆即撤走亚欧非美军并停一切外援（含乌克兰），赫格塞思已备好停援备忘录草案。对照公元 783 年泾原兵变：唐德宗削藩用兵四年，泾原五千兵途经长安盼厚赏不得，京兆尹王翃只给粗粝腐臭之饭，士兵以「吾辈将死于敌，而食且不饱」鼓噪攻入长安，拥立朱泚称帝，德宗逃奉天、再逃梁州下罪己诏——省下一顿犒军饭，赔上首都与朝局。两场相隔一千二百多年，动摇的都是同一条供给线：仗还在打，供给先被自己人拿来克扣、或拿来当筹码。本期对账：12-05 日播预判二（参院程序表决如期举行）❌未应验——表决被推迟、无新时间，主句被击穿，本期当众认账、不登记命中存证。四条新预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>

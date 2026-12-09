@@ -9633,7 +9633,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 25,
+   "count": 26,
    "related": [
     "news-am",
     "news-pm",
@@ -9644,6 +9644,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-08",
+     "title": "《弹古论今》12月8日｜加息桌上先吵起来：美联储议息分裂与西汉盐铁会议",
+     "scripture": "",
+     "theme": "美联储议息加息几成定局、委员公开分裂、主席拒绝指引。对照前81年盐铁会议：大辩论只换边缘让步、核心工具保留，异议写进档里对账。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-08/audio.mp3",
+     "page": "content/history-rhymes/2026-12-08/index.md",
+     "duration_sec": 727,
+     "duration": "12:07",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-11-30",
      "title": "《弹古论今》11月30日｜战略油仓放到四十四年最低：对照汉朝的常平仓",
