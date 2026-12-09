@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 17:16:07 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:21:15 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -60,6 +60,14 @@
       <guid isPermaLink="false">history-rhymes-2026-11-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-28/audio.mp3" length="7370754" type="audio/mpeg"/>
       <itunes:duration>7:40</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-11-26｜数字是真是假：对照赵高指鹿为马｜11月26日</title>
+      <description>美国商务部经济分析局把第三季度国内生产总值增速由初估百分之三点四上修至百分之四点三，特朗普称选前数字是假的、是蓄意错误，要求立即调查。对应的旧剧本是《史记》里的指鹿为马：秦二世三年，赵高牵鹿献帝、口称是马，问群臣是鹿是马，说鹿的被暗中治罪——测的不是鹿，是服从。数字可以按制度修正，怕的是修正被当成罪证、报数变成站队。四条可证伪预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Thu, 26 Nov 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-26/audio.mp3" length="7910339" type="audio/mpeg"/>
+      <itunes:duration>8:14</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-11-24｜打到利比亚的无人艇：对照围魏救赵｜11月24日</title>

@@ -9585,7 +9585,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 21,
+   "count": 22,
    "related": [
     "news-am",
     "news-pm",
@@ -9669,6 +9669,22 @@
      "page": "content/history-rhymes/2026-11-28/index.md",
      "duration_sec": 460,
      "duration": "7:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "title": "《弹古论今》11月26日｜数字是真是假：对照赵高指鹿为马",
+     "scripture": "",
+     "theme": "第三季度国内生产总值由百分之三点四上修至百分之四点三，特朗普称选前数字是假的并要求调查商务部。对应《史记》指鹿为马：赵高测的不是鹿，是群臣肯不肯跟着说。数字可以按制度修正，怕的是报数变成站队。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-26/audio.mp3",
+     "page": "content/history-rhymes/2026-11-26/index.md",
+     "duration_sec": 494,
+     "duration": "8:14",
      "video_url": "",
      "links": {
       "spotify": "",
