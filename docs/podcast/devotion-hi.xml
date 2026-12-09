@@ -7,7 +7,7 @@
     <language>hi</language>
     <description>दैनिक भक्ति: सुबह उठने के बाद और रात को सोने से पहले के संस्करण — दिन के पवित्रशास्त्र पर मनन और प्रार्थना। प्रस्तुतकर्ता: Guangyi Zhao। कीवर्ड: दैनिक भक्ति, बाइबल पाठ, प्रार्थना, सुबह की भक्ति, रात की भक्ति। सभी कार्यक्रम और पाठ: https://ezra-zhao.github.io/ezra-content-hub/ इसी परिवार से: चीनी, अंग्रेज़ी, स्पेनिश और वियतनामी में दैनिक भक्ति।</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 23:24:07 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:01:44 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>दैनिक भक्ति: सुबह उठने के बाद और रात को सोने से पहले के संस्करण — दिन के पवित्रशास्त्र पर मनन और प्रार्थना। प्रस्तुतकर्ता: Guangyi Zhao। कीवर्ड: दैनिक भक्ति, बाइबल पाठ, प्रार्थना, सुबह की भक्ति, रात की भक्ति। सभी कार्यक्रम और पाठ: https://ezra-zhao.github.io/ezra-content-hub/ इसी परिवार से: चीनी, अंग्रेज़ी, स्पेनिश और वियतनामी में दैनिक भक्ति।</itunes:summary>
     <itunes:keywords>दैनिक भक्ति,बाइबल पाठ,प्रार्थना,पवित्रशास्त्र,सुबह की भक्ति,रात की भक्ति,मसीही विश्वास,मनन</itunes:keywords>
@@ -102,12 +102,28 @@
       <itunes:duration>2:43</itunes:duration>
     </item>
     <item>
+      <title>[PM] रात को भी उसका गीत मेरे साथ रहेगा</title>
+      <description>मन उदास हो और आंसू ही भोजन बनें, तब भी याद रखिए: दिन को यहोवा अपनी करूणा प्रगट करता है, और रात को उसका गीत हमारे साथ रहता है। पवित्रशास्त्र: भजन संहिता 42:8 (HHBD)</description>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-12-03</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-12-03/audio.mp3" length="1790163" type="audio/mpeg"/>
+      <itunes:duration>1:52</itunes:duration>
+    </item>
+    <item>
       <title>[AM] यह वह दिन है जो यहोवा ने बनाया है</title>
       <description>आज का दिन परमेश्वर ने बनाया है: ध्यान से, आनन्द से, ऐसा दिन समझकर जीइए जो उसने स्वयं आपके हाथ में सौंपा है। पवित्रशास्त्र: भजन संहिता 118:24 (HHBD)</description>
       <pubDate>Thu, 03 Dec 2026 07:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-am-hi-2026-12-03</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-12-03/audio.mp3" length="1978244" type="audio/mpeg"/>
       <itunes:duration>2:04</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] यहोवा सारी विपत्ति से तेरी रक्षा करेगा</title>
+      <description>रास्ते के लोगों का गीत: कदम कितनी दूर जाएंगे यह हमारे वश में नहीं, पर जो सारी विपत्ति से रक्षा करता है, वह तेरे प्राण की रक्षा करेगा — निश्चिन्त होकर सोइए। पवित्रशास्त्र: भजन संहिता 121:7-8 (HHBD)</description>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-12-02</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-12-02/audio.mp3" length="2012935" type="audio/mpeg"/>
+      <itunes:duration>2:06</itunes:duration>
     </item>
     <item>
       <title>[AM] उसकी दया अमर है, प्रति भोर वह नई होती है</title>
