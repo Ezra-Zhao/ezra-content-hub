@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 18:16:06 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:17:00 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -52,6 +52,14 @@
       <guid isPermaLink="false">history-rhymes-2026-12-04</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-04/audio.mp3" length="3670016" type="audio/mpeg"/>
       <itunes:duration>7:38</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-11-30｜战略油仓放到四十四年最低：对照汉朝的常平仓｜11月30日</title>
+      <description>美国战略石油储备上周降到二亿七千零五十万桶、一九八二年八月以来最低：今年三月还有四亿一千五百四十万桶，八个月间借出一亿七千二百万桶压油价，官方称连本带利收回二亿一千六百万桶以上。对照西汉常平仓：汉宣帝五凤四年耿寿昌奏设，谷贱时增价而籴以利农、谷贵时减价而粜，民便之；东汉刘般独持反对，谓其有名利民之名、内实侵刻百姓。储备的价值不在放的那天见分晓，在补回来那天才见分晓。本期另有四条预判提前对账全中（11-29 哈桑案三条＋11-18 霍尔木兹一条），已回写台账并登记命中存证。四条新预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Mon, 30 Nov 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-11-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-30/audio.mp3" length="12044373" type="audio/mpeg"/>
+      <itunes:duration>12:32</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-11-28｜银行倒下，储户无恙：对照一九一六年停兑风潮｜11月28日</title>
