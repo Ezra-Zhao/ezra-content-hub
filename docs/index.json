@@ -10043,7 +10043,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 27,
+   "count": 28,
    "related": [
     "news-am",
     "news-pm",
@@ -10127,6 +10127,22 @@
      "page": "content/history-rhymes/2026-12-03/index.md",
      "duration_sec": 838,
      "duration": "13:58",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "title": "《弹古论今》12月2日｜一千一百七十五个名字，只圈出一百一十七个：对照唐蕃归俘与绍兴归人",
+     "scripture": "",
+     "theme": "一千一百七十五个名字只圈出一百一十七个，换俘卡在名单核验。对照唐蕃分批归俘攒出清水划界、绍兴和议归太后扣钦宗：看换俘不看宣布，看交割。本期四条预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-12-02/audio.mp3",
+     "page": "content/history-rhymes/2026-12-02/index.md",
+     "duration_sec": 716,
+     "duration": "11:56",
      "video_url": "",
      "links": {
       "spotify": "",
