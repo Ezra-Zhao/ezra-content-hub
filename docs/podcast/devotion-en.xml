@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 18:07:53 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:13:59 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -124,6 +124,14 @@
       <guid isPermaLink="false">devotion-pm-en-2026-12-04</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-04/audio.mp3" length="2045536" type="audio/mpeg"/>
       <itunes:duration>2:08</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Commit Your Way | Psalm 37:5: Commit your way to Yahweh, trust also in him</title>
+      <description>Commit your way to Yahweh; trust also in him, and he will do this — to commit is to place the matter together with its outcome in His hands: do your part carefully, and stop carrying the ending yourself. Scripture: Psalm 37:5 (WEB)</description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-04</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-04/audio.mp3" length="2404145" type="audio/mpeg"/>
+      <itunes:duration>2:30</itunes:duration>
     </item>
     <item>
       <title>[AM] Anxious for Nothing | Philippians 4:6: In nothing be anxious, but in everything by prayer</title>
