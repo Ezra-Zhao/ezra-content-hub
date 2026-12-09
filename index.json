@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-08",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -3945,6 +3945,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-08",
+     "title": "美股盘后小结 12月8日：指数近乎走平企稳尝试+软件网安领涨",
+     "scripture": "",
+     "theme": "美股盘后小结，12月8日。周二指数盘中近乎走平，早盘反弹午后收窄，市场在明日美联储决议前尝试企稳，尚未确认反转。",
+     "audio": "content/stocks-pm/2026-12-08/audio.mp3",
+     "page": "content/stocks-pm/2026-12-08/index.md",
+     "duration_sec": 75,
+     "duration": "1:15",
+     "video_url": "https://www.youtube.com/watch?v=yKJiUWJd-Ac",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=yKJiUWJd-Ac"
+     }
+    },
+    {
      "date": "2026-12-07",
      "title": "美股盘后小结 12月7日：指数续跌芯片重挫+特斯拉跌10.37%",
      "scripture": "",
@@ -4633,7 +4649,7 @@
      }
     }
    ],
-   "count": 43,
+   "count": 44,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -4654,6 +4670,22 @@
    "desc": "美国百指日报早版：100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-08",
+     "title": "《美国百指日报》2026-12-08｜贸易逆差扩大到1203亿美元，生产率上修到4.9%给议息添变量",
+     "scripture": "",
+     "theme": "进口创纪录与生产率上修同日出现——这一轮美国增长贵在设备、省在人力，明天美联储的点阵图决定市场先信哪一边。",
+     "audio": "content/fred-am/2026-12-08/audio.mp3",
+     "page": "content/fred-am/2026-12-08/index.md",
+     "duration_sec": 408,
+     "duration": "6:48",
+     "video_url": "https://www.youtube.com/watch?v=c1FZMDhFWl0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=c1FZMDhFWl0"
+     }
+    },
     {
      "date": "2026-12-07",
      "title": "《美国百指日报》2026-12-07｜比特币周末反弹6.6%，议息周开场先看消费信贷",
@@ -5341,25 +5373,9 @@
       "x": "",
       "youtube": ""
      }
-    },
-    {
-     "date": "2026-12-08",
-     "title": "《美国百指日报》2026-12-08｜贸易逆差扩大到1203亿美元，生产率上修到4.9%给议息添变量",
-     "scripture": "",
-     "theme": "进口创纪录与生产率上修同日出现——这一轮美国增长贵在设备、省在人力，明天美联储的点阵图决定市场先信哪一边。",
-     "audio": "content/fred-am/2026-12-08/audio.mp3",
-     "page": "content/fred-am/2026-12-08/index.md",
-     "duration_sec": 408,
-     "duration": "6:48",
-     "video_url": "https://www.youtube.com/watch?v=c1FZMDhFWl0",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=c1FZMDhFWl0"
-     }
     }
    ],
-   "count": 43,
+   "count": 44,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6133,7 +6149,7 @@
      }
     }
    ],
-   "count": 46,
+   "count": 47,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6168,6 +6184,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=Q_BAmmLzCfI"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": "长寿前沿日报·晚间版｜12月8日：麻疹死亡，各州报17例联邦口径12例",
+     "scripture": "",
+     "theme": "本期：路透社12月8日汇总五州麻疹相关死亡至少17例（宾夕法尼亚9例、威斯康星4例、纽约2例、弗吉尼亚与印第安纳各1例），CDC截至12月3日联邦口径为6943例确认病例、死亡12例，差额源于统计口径，CSTE本周已定统一死亡定义；昨晚阿托莫西汀液体剂型补正，并非首款同类药且带黑框警告；npj Aging英国生物银行前瞻队列2385人中1294人达到健康老龄，黄斑厚度与可能性正相关，观察性不等于因果。",
+     "audio": "content/longevity/2026-12-08-pm/audio.mp3",
+     "page": "content/longevity/2026-12-08-pm/index.md",
+     "duration_sec": 105,
+     "duration": "1:45",
+     "video_url": "https://www.youtube.com/watch?v=Fgovzw01JrU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Fgovzw01JrU"
      }
     },
     {
@@ -7339,7 +7371,7 @@
      }
     }
    ],
-   "count": 73,
+   "count": 75,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -7362,22 +7394,6 @@
    "episodes": [
     {
      "date": "2026-12-08",
-     "title": "硅谷科技日报·晚间版｜12月8日：换个智能体，上下文跟着走",
-     "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月8日，星期二。头条：换个智能体，上下文跟着走。",
-     "audio": "content/silicon-valley/2026-12-08-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-08-pm/index.md",
-     "duration_sec": 97,
-     "duration": "1:37",
-     "video_url": "https://www.youtube.com/watch?v=ZQkuOpi_wp0",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=ZQkuOpi_wp0"
-     }
-    },
-    {
-     "date": "2026-12-08",
      "title": "硅谷科技日报｜12月8日：学生模型反超老师，还拿下最佳论文",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月8日，星期二。头条：学生模型反超老师，还拿下最佳论文。",
@@ -7390,6 +7406,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=KWWFoG8UiU4"
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "title": "硅谷科技日报·晚间版｜12月8日：换个智能体，上下文跟着走",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月8日，星期二。头条：换个智能体，上下文跟着走。",
+     "audio": "content/silicon-valley/2026-12-08-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-08-pm/index.md",
+     "duration_sec": 97,
+     "duration": "1:37",
+     "video_url": "https://www.youtube.com/watch?v=ZQkuOpi_wp0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ZQkuOpi_wp0"
      }
     },
     {
@@ -8641,7 +8673,7 @@
      }
     }
    ],
-   "count": 78,
+   "count": 80,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
