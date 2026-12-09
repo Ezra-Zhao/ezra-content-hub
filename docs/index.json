@@ -10059,7 +10059,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 28,
+   "count": 29,
    "related": [
     "news-am",
     "news-pm",
@@ -10191,6 +10191,22 @@
      "page": "content/history-rhymes/2026-11-30/index.md",
      "duration_sec": 752,
      "duration": "12:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-29",
+     "title": "《弹古论今》11月29日｜枪决日定在周四，最后一道门明天开审：对照唐太宗的五覆奏",
+     "scripture": "",
+     "theme": "哈桑死刑定于 12 月 3 日枪决，执行前九天他把案子推回联邦法官面前，明天开听证。对照贞观五年唐太宗错杀张蕴古后立下的三覆奏、五覆奏：杀人之前，把确认走够、把时间留足。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-29/audio.mp3",
+     "page": "content/history-rhymes/2026-11-29/index.md",
+     "duration_sec": 647,
+     "duration": "10:47",
      "video_url": "",
      "links": {
       "spotify": "",

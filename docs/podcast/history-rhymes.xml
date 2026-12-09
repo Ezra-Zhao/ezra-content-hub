@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 02:15:30 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:28:33 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -92,6 +92,14 @@
       <guid isPermaLink="false">history-rhymes-2026-11-30</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-30/audio.mp3" length="12044373" type="audio/mpeg"/>
       <itunes:duration>12:32</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-11-29｜枪决日定在周四，最后一道门明天开审：对照唐太宗的五覆奏｜11月29日</title>
+      <description>胡德堡枪击案凶手哈桑的死刑已经总统批准、定于十二月三日下午一时在胡德堡以行刑队枪决，执行前九天他向联邦法院递暂缓申请，法官定于十一月三十日开听证、令本人到庭。对照贞观五年：唐太宗怒斩大理丞张蕴古后悔悟，下诏死刑虽令即决仍须三覆奏、在京五覆奏，并自省「须臾之间三奏便訖，都未得思」——复核的精髓不是次数，是两次确认之间真实的时间，和确认的人敢不敢说不。四条可证伪预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Sun, 29 Nov 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-29/audio.mp3" length="5179368" type="audio/mpeg"/>
+      <itunes:duration>10:47</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-11-28｜银行倒下，储户无恙：对照一九一六年停兑风潮｜11月28日</title>
