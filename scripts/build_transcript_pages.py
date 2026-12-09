@@ -17,6 +17,9 @@
   - 瓦器内的讲道有声化集：讲道有声化/<日期>-<题>/tts.txt
   - 灵修中文：每日灵修/tts-YYYYMMDD/正稿[-睡前]-YYYY-MM-DD.txt；
     缺时回退到 每日灵修/正稿[-睡前]-YYYY-MM-DD.md 的正文段（说明节之后）
+  - 灵修中文午间版：guid devotion-noon-YYYY-MM-DD，稿为
+    每日灵修/tts-YYYYMMDD/正稿-中午-YYYY-MM-DD.txt，
+    缺时回退 每日灵修/正稿-中午-YYYY-MM-DD.md
   - 灵修 EN/ES：tts-YYYYMMDD/正稿-{EN|ES}[-睡前]-YYYY-MM-DD.txt
   - 灵修 HI：播客音频线/每日灵修[-睡前]-HI-EP<YYYYMMDD>.mp3.tts.txt（部分集）；
     缺时回退 tts-YYYYMMDD/正稿-HI-*.txt，再回退 每日灵修/正稿-HI-*.md 正文
@@ -149,18 +152,27 @@ def resolve_waqi(item, ep_map):
     return None, ""
 
 
-def devotion_txt(date, pm, lang=None):
+def devotion_txt(date, pm, lang=None, noon=False):
     ymd = date.replace("-", "")
     if lang in (None, "zh"):
-        name = f"正稿-{'睡前-' if pm else ''}{date}.txt"
+        if noon:
+            name = f"正稿-中午-{date}.txt"
+        else:
+            name = f"正稿-{'睡前-' if pm else ''}{date}.txt"
     else:
-        name = f"正稿-{lang}-{'睡前-' if pm else ''}{date}.txt"  # 实名如 正稿-EN-睡前-2026-11-19.txt
+        if noon:
+            name = f"正稿-{lang}-中午-{date}.txt"
+        else:
+            name = f"正稿-{lang}-{'睡前-' if pm else ''}{date}.txt"  # 实名如 正稿-EN-睡前-2026-11-19.txt
     p = os.path.join(DEVOTION_SRC, f"tts-{ymd}", name)
     return p if os.path.exists(p) else None
 
 
-def devotion_md_body(date, pm):
-    p = os.path.join(DEVOTION_SRC, f"正稿-{'睡前-' if pm else ''}{date}.md")
+def devotion_md_body(date, pm, noon=False):
+    if noon:
+        p = os.path.join(DEVOTION_SRC, f"正稿-中午-{date}.md")
+    else:
+        p = os.path.join(DEVOTION_SRC, f"正稿-{'睡前-' if pm else ''}{date}.md")
     if not os.path.exists(p):
         return None
     txt = open(p, encoding="utf-8").read()
@@ -190,11 +202,13 @@ def devotion_md_body_lang(date, pm, lang):
 
 
 def resolve_devotion(item, lang=None):
-    # 中文 feed guid: devotion-am-YYYY-MM-DD；外语 feed: devotion-am-en-YYYY-MM-DD
-    m = re.match(r"devotion-(am|pm)-(?:[a-z]{2}-)?(\d{4}-\d{2}-\d{2})", item["guid"])
+    # 中文 feed guid: devotion-am-YYYY-MM-DD；中午版 devotion-noon-YYYY-MM-DD；
+    # 外语 feed: devotion-am-en-YYYY-MM-DD
+    m = re.match(r"devotion-(am|noon|pm)-(?:[a-z]{2}-)?(\d{4}-\d{2}-\d{2})", item["guid"])
     if not m:
         return None, ""
     pm = m.group(1) == "pm"
+    noon = m.group(1) == "noon"
     date = m.group(2)
     if lang == "HI":
         ymd = date.replace("-", "")
@@ -203,18 +217,18 @@ def resolve_devotion(item, lang=None):
         if os.path.exists(p):
             return p, "口播稿（tts 旁存）"
     if lang in ("VI", "HI"):
-        p = devotion_txt(date, pm, lang)
+        p = devotion_txt(date, pm, lang, noon=noon)
         if p:
             return p, "口播全文（tts 定版）"
         p2 = devotion_md_body_lang(date, pm, lang)
         if p2:
             return p2, "正稿正文（定版稿）"
         return None, ""
-    p = devotion_txt(date, pm, lang)
+    p = devotion_txt(date, pm, lang, noon=noon)
     if p:
         return p, "口播全文（tts 定版）"
     if lang in (None, "zh"):
-        p2 = devotion_md_body(date, pm)
+        p2 = devotion_md_body(date, pm, noon=noon)
         if p2:
             return p2, "正稿正文（定版稿）"
     return None, ""
@@ -340,7 +354,7 @@ def build(feed_key, limit=None, dry_run=False):
         if series:
             theme = content_theme(series, it["date"])
         elif feed_key.startswith("devotion"):
-            m = re.match(r"(devotion-(?:am|pm))-", it["guid"])
+            m = re.match(r"(devotion-(?:am|noon|pm))-", it["guid"])
             if m:
                 theme = content_theme(m.group(1), it["date"])
         if not dry_run:

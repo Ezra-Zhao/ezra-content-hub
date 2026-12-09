@@ -474,7 +474,7 @@ def ensure_audio(no):
 def card_html_for_guid(guid, date):
     if date < CARD_START:
         return ""
-    if not re.fullmatch(r"devotion-(am|pm)-\d{4}-\d{2}-\d{2}", guid or ""):
+    if not re.fullmatch(r"devotion-(am|noon|pm)-\d{4}-\d{2}-\d{2}", guid or ""):
         return ""
     entry = pick_for_date(date)
     if not entry:
