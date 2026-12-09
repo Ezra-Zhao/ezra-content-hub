@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 18:15:07 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:16:06 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -60,6 +60,14 @@
       <guid isPermaLink="false">history-rhymes-2026-11-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-28/audio.mp3" length="7370754" type="audio/mpeg"/>
       <itunes:duration>7:40</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-11-27｜云端中枢被摸：对照长平之战反间计｜11月27日</title>
+      <description>黑客利用软件漏洞摸到美国空军旗舰云平台「云一号」的控制平面，入侵者是谁、数据有没有被偷都还不知道，已经落地的损害是迁移暂停、更新冻结、补丁打不上、权限收回。对应的旧剧本是长平之战反间计：秦国一句流言，赵王亲手换掉坚壁清野的廉颇，换上只读过兵书的赵括，四十万赵军覆没——攻中枢的仗，最大的损害常由守方自己的动作完成。四条可证伪预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。</description>
+      <pubDate>Fri, 27 Nov 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-11-27/audio.mp3" length="8436968" type="audio/mpeg"/>
+      <itunes:duration>8:47</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-11-26｜数字是真是假：对照赵高指鹿为马｜11月26日</title>

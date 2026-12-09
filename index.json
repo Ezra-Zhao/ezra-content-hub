@@ -9585,7 +9585,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 23,
+   "count": 24,
    "related": [
     "news-am",
     "news-pm",
@@ -9669,6 +9669,22 @@
      "page": "content/history-rhymes/2026-11-28/index.md",
      "duration_sec": 460,
      "duration": "7:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "title": "《弹古论今》11月27日｜云端中枢被摸：对照长平之战反间计",
+     "scripture": "",
+     "theme": "黑客摸到美国空军云一号的控制平面，数据偷没偷还不知道，迁移、更新、补丁先全停了。对应长平反间计：秦国一句流言，赵王亲手换掉廉颇——攻中枢的仗，最大的损害常由守方自己的动作完成。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-27/audio.mp3",
+     "page": "content/history-rhymes/2026-11-27/index.md",
+     "duration_sec": 527,
+     "duration": "8:47",
      "video_url": "",
      "links": {
       "spotify": "",
