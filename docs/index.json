@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-09",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -475,22 +475,6 @@
    "category": "信仰",
    "episodes": [
     {
-     "date": "2026-12-01",
-     "title": "A New Thing",
-     "scripture": "Isaiah 43:19 (WEB)",
-     "theme": "Behold, I will do a new thing — God does not wait for circumstances to improve first; He makes a way in the wilderness and rivers in the desert, so do not pass a final verdict on this year yet.",
-     "audio": "content/devotion-am-en/2026-12-01/audio.mp3",
-     "page": "content/devotion-am-en/2026-12-01/index.md",
-     "duration_sec": 157,
-     "duration": "2:37",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
      "date": "2026-10-27",
      "title": "Thoughts of Peace",
      "scripture": "Jeremiah 29:11 (WEB)",
@@ -619,7 +603,7 @@
      }
     }
    ],
-   "count": 9,
+   "count": 8,
    "listen": {
     "pocketcasts": "https://pca.st/o3rbpr1h",
     "castbox": "https://castbox.fm/channel/id7462672"
@@ -639,54 +623,6 @@
    "desc": "Daily Devotion, morning edition in Spanish: one verse, a short reflection, and a prayer to start the day. First translation, pending native-speaker proofreading. 初译待母语校对。",
    "category": "信仰",
    "episodes": [
-    {
-     "date": "2026-12-03",
-     "title": "Este es el día que hizo Jehová",
-     "scripture": "Salmos 118:24 (RVR1909)",
-     "theme": "Este es el día que hizo Jehová: nos gozaremos y alegraremos en él — hoy no es un día más que hay que aguantar: es un día que él mismo puso en tus manos; cuénta una cosa pequeña por la que dar gracias, y recíbelo con gozo.",
-     "audio": "content/devotion-am-es/2026-12-03/audio.mp3",
-     "page": "content/devotion-am-es/2026-12-03/index.md",
-     "duration_sec": 131,
-     "duration": "2:11",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Nuevas son cada mañana",
-     "scripture": "Lamentaciones 3:22-23 (RVR1909)",
-     "theme": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad — la misericordia de ayer fue para ayer; hoy él ya preparó la porción de hoy: empieza de nuevo sin cargar el fracaso de ayer.",
-     "audio": "content/devotion-am-es/2026-12-02/audio.mp3",
-     "page": "content/devotion-am-es/2026-12-02/index.md",
-     "duration_sec": 143,
-     "duration": "2:23",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Yo hago cosa nueva",
-     "scripture": "Isaías 43:19 (RVR1909)",
-     "theme": "He aquí que yo hago cosa nueva: presto saldrá á luz; otra vez pondré camino en el desierto, y ríos en la soledad — no des un veredicto a este año todavía: entrégale a Dios lo que más parece un desierto, y da el pasito que sí puedes dar.",
-     "audio": "content/devotion-am-es/2026-12-01/audio.mp3",
-     "page": "content/devotion-am-es/2026-12-01/index.md",
-     "duration_sec": 149,
-     "duration": "2:29",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
     {
      "date": "2026-10-27",
      "title": "Pensamientos de paz",
@@ -1877,22 +1813,6 @@
    "category": "信仰",
    "episodes": [
     {
-     "date": "2026-12-01",
-     "title": "Wait in Silence",
-     "scripture": "Psalm 62:5 (WEB)",
-     "theme": "My soul, wait in silence for God alone, for my expectation is from him — hope is not saved up by ourselves; it is received from God, so hand over the noisiest thing in your heart tonight.",
-     "audio": "content/devotion-pm-en/2026-12-01/audio.mp3",
-     "page": "content/devotion-pm-en/2026-12-01/index.md",
-     "duration_sec": 131,
-     "duration": "2:11",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
      "date": "2026-10-23",
      "title": "My Peace I Give to You",
      "scripture": "John 14:27 (WEB)",
@@ -2005,7 +1925,7 @@
      }
     }
    ],
-   "count": 8,
+   "count": 7,
    "listen": {
     "pocketcasts": "https://pca.st/o3rbpr1h",
     "castbox": "https://castbox.fm/channel/id7462672"
@@ -2025,54 +1945,6 @@
    "desc": "Daily Devotion, bedtime edition in Spanish: a verse of rest, a short reflection, and an evening prayer. First translation, pending native-speaker proofreading. 初译待母语校对。",
    "category": "信仰",
    "episodes": [
-    {
-     "date": "2026-12-03",
-     "title": "De noche su cántico estará conmigo",
-     "scripture": "Salmos 42:8 (RVR1909)",
-     "theme": "De día mandará Jehová su misericordia, y de noche su cántico estará conmigo, y mi oración al Dios de mi vida — el día tiene la gracia del día, y la noche tiene la gracia de la noche: duerme dentro de su cántico; no estás solo.",
-     "audio": "content/devotion-pm-es/2026-12-03/audio.mp3",
-     "page": "content/devotion-pm-es/2026-12-03/index.md",
-     "duration_sec": 117,
-     "duration": "1:57",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Guardará tu salida y tu entrada",
-     "scripture": "Salmos 121:7-8 (RVR1909)",
-     "theme": "Jehová guardará tu salida y tu entrada, desde ahora y para siempre — nosotros dormimos, pero su guarda no duerme: entrégale el camino andado hoy y el mañana que aún no termina de andar, y duerme en paz.",
-     "audio": "content/devotion-pm-es/2026-12-02/audio.mp3",
-     "page": "content/devotion-pm-es/2026-12-02/index.md",
-     "duration_sec": 123,
-     "duration": "2:03",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Reposa solamente en Dios",
-     "scripture": "Salmos 62:5 (RVR1909)",
-     "theme": "Alma mía, en Dios solamente reposa; porque de él es mi esperanza — esta noche aconseja a tu corazón como David: entrega lo que más ruido hace en tu corazón, y duerme en quietud; él no duerme en toda la noche.",
-     "audio": "content/devotion-pm-es/2026-12-01/audio.mp3",
-     "page": "content/devotion-pm-es/2026-12-01/index.md",
-     "duration_sec": 127,
-     "duration": "2:07",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
     {
      "date": "2026-10-23",
      "title": "La paz os dejo",
@@ -5097,6 +4969,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "《美国百指日报》2026-12-09｜议息决定今日揭晓：市场定价加息到4.00%至4.25%，点阵图才是真悬念",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-09｜议息决定今日揭晓：市场定价加息到4.00%至4.25%，点阵图才是真悬念",
+     "audio": "content/fred-am/2026-12-09/audio.mp3",
+     "page": "content/fred-am/2026-12-09/index.md",
+     "duration_sec": 382,
+     "duration": "6:22",
+     "video_url": "https://www.youtube.com/watch?v=z0apKxRtEHk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=z0apKxRtEHk"
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "《美国百指日报》2026-12-08｜贸易逆差扩大到1203亿美元，生产率上修到4.9%给议息添变量",
      "scripture": "",
@@ -5801,7 +5689,7 @@
      }
     }
    ],
-   "count": 44,
+   "count": 45,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7835,6 +7723,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "硅谷科技日报｜12月9日：改一张图，只动你要改的那一处",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月9日，星期三。头条：改一张图，只动你要改的那一处。",
+     "audio": "content/silicon-valley/2026-12-09/audio.mp3",
+     "page": "content/silicon-valley/2026-12-09/index.md",
+     "duration_sec": 115,
+     "duration": "1:55",
+     "video_url": "https://www.youtube.com/watch?v=CaOrfVgrWV4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=CaOrfVgrWV4"
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "硅谷科技日报｜12月8日：学生模型反超老师，还拿下最佳论文",
      "scripture": "",
@@ -9115,7 +9019,7 @@
      }
     }
    ],
-   "count": 80,
+   "count": 81,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10075,7 +9979,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 29,
+   "count": 27,
    "related": [
     "news-am",
     "news-pm",
@@ -10086,6 +9990,118 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-08",
+     "title": "《弹古论今》12月8日｜加息桌上先吵起来：美联储议息分裂与西汉盐铁会议",
+     "scripture": "",
+     "theme": "美联储议息加息几成定局、委员公开分裂、主席拒绝指引。对照前81年盐铁会议：大辩论只换边缘让步、核心工具保留，异议写进档里对账。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-08/audio.mp3",
+     "page": "content/history-rhymes/2026-12-08/index.md",
+     "duration_sec": 727,
+     "duration": "12:07",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "title": "《弹古论今》11月30日｜战略油仓放到四十四年最低：对照汉朝的常平仓",
+     "scripture": "",
+     "theme": "战略石油储备降到 1982 年以来最低，借出的油连本带利要收回 216M+ 桶。对照耿寿昌常平仓「贱增价籴、贵减价粜」：储备的价值不在放的那天，在补回来那天。本期四条预判提前对账全中、四条新预判登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-30/audio.mp3",
+     "page": "content/history-rhymes/2026-11-30/index.md",
+     "duration_sec": 752,
+     "duration": "12:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-29",
+     "title": "《弹古论今》11月29日｜枪决日定在周四，最后一道门明天开审：对照唐太宗的五覆奏",
+     "scripture": "",
+     "theme": "哈桑死刑定于 12 月 3 日枪决，执行前九天他把案子推回联邦法官面前，明天开听证。对照贞观五年唐太宗错杀张蕴古后立下的三覆奏、五覆奏：杀人之前，把确认走够、把时间留足。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-29/audio.mp3",
+     "page": "content/history-rhymes/2026-11-29/index.md",
+     "duration_sec": 647,
+     "duration": "10:47",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "title": "《弹古论今》11月27日｜云端中枢被摸：对照长平之战反间计",
+     "scripture": "",
+     "theme": "黑客摸到美国空军云一号的控制平面，数据偷没偷还不知道，迁移、更新、补丁先全停了。对应长平反间计：秦国一句流言，赵王亲手换掉廉颇——攻中枢的仗，最大的损害常由守方自己的动作完成。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-27/audio.mp3",
+     "page": "content/history-rhymes/2026-11-27/index.md",
+     "duration_sec": 527,
+     "duration": "8:47",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "title": "《弹古论今》11月25日｜关税这道门：对照管仲轻重之术",
+     "scripture": "",
+     "theme": "美国对十四个贸易伙伴提议加征过剩产能关税，中国最高、总额不破休战上限，官员称不预期北京反制、预期更多协议。对应的旧剧本是《管子·轻重戊》轻重之术：管仲高价买绨买鹿，让鲁梁与楚放下农田长出为齐国需求而生的产能，再闭关断通，三年先后请服。开篇对账十一月十三日感恩节预判提前应验（奥黑尔雷达故障三百七十三架次延误）。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-25/audio.mp3",
+     "page": "content/history-rhymes/2026-11-25/index.md",
+     "duration_sec": 450,
+     "duration": "7:30",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "title": "《弹古论今》11月26日｜数字是真是假：对照赵高指鹿为马",
+     "scripture": "",
+     "theme": "第三季度国内生产总值由百分之三点四上修至百分之四点三，特朗普称选前数字是假的并要求调查商务部。对应《史记》指鹿为马：赵高测的不是鹿，是群臣肯不肯跟着说。数字可以按制度修正，怕的是报数变成站队。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-26/audio.mp3",
+     "page": "content/history-rhymes/2026-11-26/index.md",
+     "duration_sec": 494,
+     "duration": "8:14",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-28",
+     "title": "《弹古论今》11月28日｜银行倒下，储户无恙：对照一九一六年停兑风潮",
+     "scripture": "",
+     "theme": "联合信贷银行周五夜被关，储户周六换牌照常取钱、一分不少。对应 1916 年停兑风潮：上海中行靠宋汉章、张嘉璈抗令兑现保住招牌——兜底靠人还是靠制度，是一百年金融史的主线。四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-28/audio.mp3",
+     "page": "content/history-rhymes/2026-11-28/index.md",
+     "duration_sec": 460,
+     "duration": "7:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-07",
      "title": "《弹古论今》12月7日｜停摆前四天拿军队当筹码：参院推迟表决与泾原兵变",
@@ -10151,150 +10167,6 @@
      }
     },
     {
-     "date": "2026-12-03",
-     "title": "《弹古论今》12月3日｜过堂三小时：黄仁勋在国会山，对照郭子仪功高何以不震主",
-     "scripture": "",
-     "theme": "黄仁勋参院过堂三小时：承认走私、新设三个合规职位、股价基本没动。对照郭子仪功高何以不震主——不可替代的人过关，靠的是退让与交账。本期对账两条全应验，四条新预判登记，立此存照。",
-     "audio": "content/history-rhymes/2026-12-03/audio.mp3",
-     "page": "content/history-rhymes/2026-12-03/index.md",
-     "duration_sec": 838,
-     "duration": "13:58",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "《弹古论今》12月2日｜一千一百七十五个名字，只圈出一百一十七个：对照唐蕃归俘与绍兴归人",
-     "scripture": "",
-     "theme": "一千一百七十五个名字只圈出一百一十七个，换俘卡在名单核验。对照唐蕃分批归俘攒出清水划界、绍兴和议归太后扣钦宗：看换俘不看宣布，看交割。本期四条预判登记，立此存照。",
-     "audio": "content/history-rhymes/2026-12-02/audio.mp3",
-     "page": "content/history-rhymes/2026-12-02/index.md",
-     "duration_sec": 716,
-     "duration": "11:56",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-01",
-     "title": "《弹古论今》12月1日｜问案的屋里少了最懂行的一家：对照双屿港与朱纨",
-     "scripture": "",
-     "theme": "黄仁勋闭门访谈，情报委员会被划出名单、部长拒绝作证，路透同日亮出一百三十三亿美元账册。对照双屿港与朱纨：港填平了，先倒下的是查案的人。本期对账一条应验，四条新预判登记，立此存照。",
-     "audio": "content/history-rhymes/2026-12-01/audio.mp3",
-     "page": "content/history-rhymes/2026-12-01/index.md",
-     "duration_sec": 823,
-     "duration": "13:43",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-30",
-     "title": "《弹古论今》11月30日｜战略油仓放到四十四年最低：对照汉朝的常平仓",
-     "scripture": "",
-     "theme": "战略石油储备降到 1982 年以来最低，借出的油连本带利要收回 216M+ 桶。对照耿寿昌常平仓「贱增价籴、贵减价粜」：储备的价值不在放的那天，在补回来那天。本期四条预判提前对账全中、四条新预判登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-30/audio.mp3",
-     "page": "content/history-rhymes/2026-11-30/index.md",
-     "duration_sec": 752,
-     "duration": "12:32",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-29",
-     "title": "《弹古论今》11月29日｜枪决日定在周四，最后一道门明天开审：对照唐太宗的五覆奏",
-     "scripture": "",
-     "theme": "哈桑死刑定于 12 月 3 日枪决，执行前九天他把案子推回联邦法官面前，明天开听证。对照贞观五年唐太宗错杀张蕴古后立下的三覆奏、五覆奏：杀人之前，把确认走够、把时间留足。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-29/audio.mp3",
-     "page": "content/history-rhymes/2026-11-29/index.md",
-     "duration_sec": 647,
-     "duration": "10:47",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-28",
-     "title": "《弹古论今》11月28日｜银行倒下，储户无恙：对照一九一六年停兑风潮",
-     "scripture": "",
-     "theme": "联合信贷银行周五夜被关，储户周六换牌照常取钱、一分不少。对应 1916 年停兑风潮：上海中行靠宋汉章、张嘉璈抗令兑现保住招牌——兜底靠人还是靠制度，是一百年金融史的主线。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-28/audio.mp3",
-     "page": "content/history-rhymes/2026-11-28/index.md",
-     "duration_sec": 460,
-     "duration": "7:40",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-27",
-     "title": "《弹古论今》11月27日｜云端中枢被摸：对照长平之战反间计",
-     "scripture": "",
-     "theme": "黑客摸到美国空军云一号的控制平面，数据偷没偷还不知道，迁移、更新、补丁先全停了。对应长平反间计：秦国一句流言，赵王亲手换掉廉颇——攻中枢的仗，最大的损害常由守方自己的动作完成。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-27/audio.mp3",
-     "page": "content/history-rhymes/2026-11-27/index.md",
-     "duration_sec": 527,
-     "duration": "8:47",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-26",
-     "title": "《弹古论今》11月26日｜数字是真是假：对照赵高指鹿为马",
-     "scripture": "",
-     "theme": "第三季度国内生产总值由百分之三点四上修至百分之四点三，特朗普称选前数字是假的并要求调查商务部。对应《史记》指鹿为马：赵高测的不是鹿，是群臣肯不肯跟着说。数字可以按制度修正，怕的是报数变成站队。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-26/audio.mp3",
-     "page": "content/history-rhymes/2026-11-26/index.md",
-     "duration_sec": 494,
-     "duration": "8:14",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-25",
-     "title": "《弹古论今》11月25日｜关税这道门：对照管仲轻重之术",
-     "scripture": "",
-     "theme": "美国对十四个贸易伙伴提议加征过剩产能关税，中国最高、总额不破休战上限，官员称不预期北京反制、预期更多协议。对应的旧剧本是《管子·轻重戊》轻重之术：管仲高价买绨买鹿，让鲁梁与楚放下农田长出为齐国需求而生的产能，再闭关断通，三年先后请服。开篇对账十一月十三日感恩节预判提前应验（奥黑尔雷达故障三百七十三架次延误）。四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-25/audio.mp3",
-     "page": "content/history-rhymes/2026-11-25/index.md",
-     "duration_sec": 450,
-     "duration": "7:30",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
      "date": "2026-11-24",
      "title": "《弹古论今》11月24日｜打到利比亚的无人艇：对照围魏救赵",
      "scripture": "",
@@ -10317,38 +10189,6 @@
      "theme": "英伟达董事会十一月二十三日一致表决恢复黄仁勋首席执行官、总裁与董事职务、即刻生效，距十一月十二日辞职只十一天；公司称经政府高层意见确信其不构成国安风险，特朗普称系他说服董事会，股价早盘涨约百分之三十三，此前自高点市值蒸发约二点八万亿美元。对应的旧剧本是明英宗：一四四九年土木堡被俘出局，另立景泰帝、英宗居南宫为太上皇七年，一四五七年夺门之变一步复位、改元天顺。本期开头先认账：十一月十四日四条「不会这么快回来」预判今日全被事实击穿、已提前对账记未应验；四条新预判按方法第二版登记（分类、置信、翻车点、双向取样齐备），立此存照。",
      "audio": "content/history-rhymes/2026-11-23/audio.mp3",
      "page": "content/history-rhymes/2026-11-23/index.md"
-    },
-    {
-     "date": "2026-11-22",
-     "title": "《弹古论今》11月22日｜保证没落纸，先付款的人吃亏：对照张仪欺楚",
-     "scripture": "",
-     "theme": "美国希望一月初前达成俄乌协议，拿领土换安全保证；库什纳称俄方已接受基于北约第五条的保证构想，俄副外长次日公开拒绝；泽连斯基说至今没看到写在纸上的承诺，保证要永久不能只有两年。对应的旧剧本是战国张仪欺楚：许商於六百里换楚先断齐盟，陈轸警告不听，张仪只认六里，楚军丹阳折损八万丢汉中。本期无到期未对账预判；四条可证伪预判按方法第二版登记，立此存照。",
-     "audio": "content/history-rhymes/2026-11-22/audio.mp3",
-     "page": "content/history-rhymes/2026-11-22/index.md",
-     "duration_sec": 455,
-     "duration": "7:35",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-21",
-     "title": "《弹古论今》2026-11-21｜国会要查账，先过白宫这道闸：对照李林甫的立仗马",
-     "scripture": "",
-     "theme": "特朗普行政令要求联邦承包商接到国会问询须先通报白宫、协调再回复；对照唐朝李林甫立仗马——管住通向皇帝耳朵的通道，谏争路绝。四条可证伪预判登记在案。",
-     "audio": "content/history-rhymes/2026-11-21/audio.mp3",
-     "page": "content/history-rhymes/2026-11-21/index.md",
-     "duration_sec": 452,
-     "duration": "7:32",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
     },
     {
      "date": "2026-11-20",
@@ -10541,6 +10381,38 @@
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=KfWfJsf-nhg"
      }
+    },
+    {
+     "date": "2026-11-21",
+     "title": "《弹古论今》2026-11-21｜国会要查账，先过白宫这道闸：对照李林甫的立仗马",
+     "scripture": "",
+     "theme": "特朗普行政令要求联邦承包商接到国会问询须先通报白宫、协调再回复；对照唐朝李林甫立仗马——管住通向皇帝耳朵的通道，谏争路绝。四条可证伪预判登记在案。",
+     "audio": "content/history-rhymes/2026-11-21/audio.mp3",
+     "page": "content/history-rhymes/2026-11-21/index.md",
+     "duration_sec": 452,
+     "duration": "7:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-11-22",
+     "title": "《弹古论今》11月22日｜保证没落纸，先付款的人吃亏：对照张仪欺楚",
+     "scripture": "",
+     "theme": "美国希望一月初前达成俄乌协议，拿领土换安全保证；库什纳称俄方已接受基于北约第五条的保证构想，俄副外长次日公开拒绝；泽连斯基说至今没看到写在纸上的承诺，保证要永久不能只有两年。对应的旧剧本是战国张仪欺楚：许商於六百里换楚先断齐盟，陈轸警告不听，张仪只认六里，楚军丹阳折损八万丢汉中。本期无到期未对账预判；四条可证伪预判按方法第二版登记，立此存照。",
+     "audio": "content/history-rhymes/2026-11-22/audio.mp3",
+     "page": "content/history-rhymes/2026-11-22/index.md",
+     "duration_sec": 455,
+     "duration": "7:35",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
     }
    ]
   },
@@ -10701,121 +10573,6 @@
     "sermons",
     "book-talk",
     "history-rhymes"
-   ]
-  },
-  {
-   "id": "devotion-noon-en",
-   "name": "Daily Devotion｜2-Minute Bible & Prayer · 中午（英语版）",
-   "slot": "午间",
-   "desc": "Daily Devotion, midday edition in English: one verse, a short reflection, and a prayer to pause and be renewed. First translation, pending native-speaker proofreading. 初译待母语校对。",
-   "category": "信仰",
-   "episodes": [
-    {
-     "date": "2026-12-01",
-     "title": "The Joy of Yahweh Is Your Strength",
-     "scripture": "Nehemiah 8:10 (WEB)",
-     "theme": "Don't be grieved, for the joy of Yahweh is your strength — joy is not a reward after everything is finished; it is strength received from the Lord first.",
-     "audio": "content/devotion-noon-en/2026-12-01/audio.mp3",
-     "page": "content/devotion-noon-en/2026-12-01/index.md",
-     "duration_sec": 147,
-     "duration": "2:27",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-30",
-     "title": "Draw Near with Boldness",
-     "scripture": "Hebrews 4:16 (WEB)",
-     "theme": "Let us draw near with boldness to the throne of grace, that we may receive mercy and find grace for help in time of need — come first for mercy and grace, then go back to work.",
-     "audio": "content/devotion-noon-en/2026-11-30/audio.mp3",
-     "page": "content/devotion-noon-en/2026-11-30/index.md",
-     "duration_sec": 134,
-     "duration": "2:14",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-29",
-     "title": "Rest for Your Souls",
-     "scripture": "Matthew 11:29 (WEB)",
-     "theme": "Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls — rest is not after the work is finished; rest is in walking with the Lord.",
-     "audio": "content/devotion-noon-en/2026-11-29/audio.mp3",
-     "page": "content/devotion-noon-en/2026-11-29/index.md",
-     "duration_sec": 132,
-     "duration": "2:12",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-28",
-     "title": "Strength in Quietness",
-     "scripture": "Isaiah 30:15 (WEB)",
-     "theme": "You will be saved in returning and rest; your strength will be in quietness and in confidence — rest is not after the work is finished; stop in Him first, and strength comes back.",
-     "audio": "content/devotion-noon-en/2026-11-28/audio.mp3",
-     "page": "content/devotion-noon-en/2026-11-28/index.md",
-     "duration_sec": 132,
-     "duration": "2:12",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-27",
-     "title": "Renewed Strength",
-     "scripture": "Isaiah 40:31 (WEB)",
-     "theme": "Those who wait for Yahweh will renew their strength — strength is exchanged in waiting: stop, look to Him, hand over the old strength, and receive the new.",
-     "audio": "content/devotion-noon-en/2026-11-27/audio.mp3",
-     "page": "content/devotion-noon-en/2026-11-27/index.md",
-     "duration_sec": 128,
-     "duration": "2:08",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-11-26",
-     "title": "Commit First",
-     "scripture": "Proverbs 16:3 (WEB)",
-     "theme": "Commit your deeds to Yahweh, and your plans shall succeed — commit first, then established: hand the matter, together with the anxiety, over to Him first, and the heart loosens before the hands grow steady.",
-     "audio": "content/devotion-noon-en/2026-11-26/audio.mp3",
-     "page": "content/devotion-noon-en/2026-11-26/index.md",
-     "duration_sec": 114,
-     "duration": "1:54",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    }
-   ],
-   "count": 6,
-   "listen": {
-    "pocketcasts": "https://pca.st/o3rbpr1h",
-    "castbox": "https://castbox.fm/channel/id7462672"
-   },
-   "related": [
-    "devotion-am-en",
-    "devotion-pm-en",
-    "devotion-noon"
    ]
   }
  ],

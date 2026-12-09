@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-09",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -4969,6 +4969,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "《美国百指日报》2026-12-09｜议息决定今日揭晓：市场定价加息到4.00%至4.25%，点阵图才是真悬念",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-09｜议息决定今日揭晓：市场定价加息到4.00%至4.25%，点阵图才是真悬念",
+     "audio": "content/fred-am/2026-12-09/audio.mp3",
+     "page": "content/fred-am/2026-12-09/index.md",
+     "duration_sec": 382,
+     "duration": "6:22",
+     "video_url": "https://www.youtube.com/watch?v=z0apKxRtEHk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=z0apKxRtEHk"
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "《美国百指日报》2026-12-08｜贸易逆差扩大到1203亿美元，生产率上修到4.9%给议息添变量",
      "scripture": "",
@@ -5673,7 +5689,7 @@
      }
     }
    ],
-   "count": 44,
+   "count": 45,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
