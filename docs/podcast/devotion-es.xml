@@ -7,7 +7,7 @@
     <language>es</language>
     <description>Devoción Diaria: edición matutina al despertar, edición del mediodía para detenerse y renovar fuerzas, y edición nocturna antes de dormir — meditación y oración sobre el pasaje bíblico del día. Presentado por Guangyi Zhao. Palabras clave: devoción diaria, lectura bíblica, oración, devocional matutino, devocional del mediodía, devocional nocturno. Todos los programas y textos: https://ezra-zhao.github.io/ezra-content-hub/ De la misma familia: Devoción Diaria en chino, inglés, vietnamita e hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 18:32:58 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:32:09 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Devoción Diaria: edición matutina al despertar, edición del mediodía para detenerse y renovar fuerzas, y edición nocturna antes de dormir — meditación y oración sobre el pasaje bíblico del día. Presentado por Guangyi Zhao. Palabras clave: devoción diaria, lectura bíblica, oración, devocional matutino, devocional del mediodía, devocional nocturno. Todos los programas y textos: https://ezra-zhao.github.io/ezra-content-hub/ De la misma familia: Devoción Diaria en chino, inglés, vietnamita e hindi.</itunes:summary>
     <itunes:keywords>devoción diaria,lectura bíblica,oración,escritura,devocional matutino,devocional nocturno,fe cristiana,meditación</itunes:keywords>
@@ -142,12 +142,36 @@
       <itunes:duration>2:43</itunes:duration>
     </item>
     <item>
+      <title>[PM] Duerme en paz | Salmo 4:8: En paz me acostaré, y asimismo dormiré</title>
+      <description>En paz me acostaré, y asimismo dormiré — la paz no depende del ambiente, sino de aquel que te hace estar confiado: entrega el mes y duerme en paz. Escritura: Salmo 4:8 (RVR1909)</description>
+      <pubDate>Mon, 30 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-11-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-11-30/audio.mp3" length="987864" type="audio/mpeg"/>
+      <itunes:duration>2:03</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] Acércate con confianza al trono de la gracia | Hebreos 4:16: Lleguémonos confiadamente al trono de la gracia</title>
       <description>Lleguémonos confiadamente al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro — al mediodía del lunes, acércate primero al trono, y entra en la tarde con fuerzas nuevas. Escritura: Hebreos 4:16 (RVR1909)</description>
       <pubDate>Mon, 30 Nov 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-es-2026-11-30</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-es/2026-11-30/audio.mp3" length="1033422" type="audio/mpeg"/>
       <itunes:duration>2:09</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] No temas | Isaías 41:10: No temas, que yo soy contigo</title>
+      <description>No temas, que yo soy contigo — no esperes a que pase el temor para caminar: sal primero con sus promesas, y su diestra te sostendrá todo el día. Escritura: Isaías 41:10 (RVR1909)</description>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-es-2026-11-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-11-30/audio.mp3" length="1152749" type="audio/mpeg"/>
+      <itunes:duration>2:24</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] Esperanza guardada en los cielos | Colosenses 1:5: La esperanza que os está guardada en los cielos</title>
+      <description>La esperanza que os está guardada en los cielos — lo guardado en los cielos no se pierde ni cambia: cuenta primero lo que no se ha perdido y descansa en esa esperanza. Escritura: Colosenses 1:5 (RVR1909)</description>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-11-29/audio.mp3" length="1045542" type="audio/mpeg"/>
+      <itunes:duration>2:11</itunes:duration>
     </item>
     <item>
       <title>[NOON] Descanso para tu alma al mediodía | Mateo 11:29: Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón</title>
@@ -158,6 +182,22 @@
       <itunes:duration>2:04</itunes:duration>
     </item>
     <item>
+      <title>[AM] Dios es justo | Salmos 97:2: Justicia y juicio son el asiento de su trono</title>
+      <description>Justicia y juicio son el asiento de su trono — el fundamento del trono de Dios no se ha movido: entrega lo injusto, haz tu parte con honestidad y deja el juicio en sus manos. Escritura: Salmos 97:2 (RVR1909)</description>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-es-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-11-29/audio.mp3" length="1124746" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] Dios es perfecto | Salmos 18:30: Dios, perfecto su camino</title>
+      <description>Dios, perfecto su camino — no tienes que completar tú mismo lo que te falta: entrega el día incompleto al Dios perfecto y descansa en su perfección. Escritura: Salmos 18:30 (RVR1909)</description>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-11-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-11-28/audio.mp3" length="1077934" type="audio/mpeg"/>
+      <itunes:duration>2:15</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] Fuerzas en la quietud | Isaías 30:15: En quietud y en confianza será vuestra fortaleza</title>
       <description>En descanso y en reposo seréis salvos; en quietud y en confianza será vuestra fortaleza — al mediodía del fin de semana, recoge tu corazón delante del Señor y recibe fuerzas en el descanso. Escritura: Isaías 30:15 (RVR1909)</description>
       <pubDate>Sat, 28 Nov 2026 12:00:00 -0700</pubDate>
@@ -166,12 +206,36 @@
       <itunes:duration>2:09</itunes:duration>
     </item>
     <item>
+      <title>[AM] Dios es bueno | Nahúm 1:7: Bueno es Jehová para fortaleza en el día de la angustia</title>
+      <description>Bueno es Jehová para fortaleza en el día de la angustia — la fortaleza no está en las circunstancias, sino en su bondad: Él es bueno, y él te conoce. Escritura: Nahúm 1:7 (RVR1909)</description>
+      <pubDate>Sat, 28 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-es-2026-11-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-11-28/audio.mp3" length="1195590" type="audio/mpeg"/>
+      <itunes:duration>2:29</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] Dios es misericordioso | Salmo 103:8: Misericordioso y clemente es Jehová</title>
+      <description>Misericordioso y clemente es Jehová; lento para la ira, y grande en misericordia — su misericordia va primero y nunca cambia: deja la inquietud de hoy y duerme en paz. Escritura: Salmo 103:8 (RVR1909)</description>
+      <pubDate>Fri, 27 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-11-27/audio.mp3" length="1049095" type="audio/mpeg"/>
+      <itunes:duration>2:11</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] Nuevas fuerzas para los cansados | Isaías 40:31: Los que esperan a Jehová tendrán nuevas fuerzas</title>
       <description>Mas los que esperan a Jehová tendrán nuevas fuerzas — al mediodía, detente dos minutos a esperar en él, y entra en la tarde con fuerzas nuevas para terminar la semana. Escritura: Isaías 40:31 (RVR1909)</description>
       <pubDate>Fri, 27 Nov 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-es-2026-11-27</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-es/2026-11-27/audio.mp3" length="958398" type="audio/mpeg"/>
       <itunes:duration>2:00</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Dios es santo | Isaías 6:3: Santo, santo, santo, Jehová de los ejércitos</title>
+      <description>Santo, santo, santo, Jehová de los ejércitos — antes de mirar tus necesidades, levanta la mirada a Dios mismo: Él es santo, y quien lo encuentra primero ve su impureza y después es limpiado. Escritura: Isaías 6:3 (RVR1909)</description>
+      <pubDate>Fri, 27 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-es-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-11-27/audio.mp3" length="1080233" type="audio/mpeg"/>
+      <itunes:duration>2:15</itunes:duration>
     </item>
     <item>
       <title>[PM] No temas | Salmo 23:1: Jehová es mi pastor; nada me faltará</title>
