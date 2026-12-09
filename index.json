@@ -7691,6 +7691,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "硅谷科技日报｜12月9日：改一张图，只动你要改的那一处",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月9日，星期三。头条：改一张图，只动你要改的那一处。",
+     "audio": "content/silicon-valley/2026-12-09/audio.mp3",
+     "page": "content/silicon-valley/2026-12-09/index.md",
+     "duration_sec": 115,
+     "duration": "1:55",
+     "video_url": "https://www.youtube.com/watch?v=CaOrfVgrWV4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=CaOrfVgrWV4"
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "硅谷科技日报｜12月8日：学生模型反超老师，还拿下最佳论文",
      "scripture": "",
@@ -8971,7 +8987,7 @@
      }
     }
    ],
-   "count": 80,
+   "count": 81,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
