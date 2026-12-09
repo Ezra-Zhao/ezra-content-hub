@@ -4243,6 +4243,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "美股盘后小结 12月9日：美联储全票加息+三大指数全线收跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月9日。周三三大指数全线收跌，美联储决议公布后跌幅扩大，记者会后市场进一步走低。",
+     "audio": "content/stocks-pm/2026-12-09/audio.mp3",
+     "page": "content/stocks-pm/2026-12-09/index.md",
+     "duration_sec": 66,
+     "duration": "1:06",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "美股盘后小结 12月8日：指数近乎走平企稳尝试+软件网安领涨",
      "scripture": "",
@@ -4947,7 +4963,7 @@
      }
     }
    ],
-   "count": 44,
+   "count": 45,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
