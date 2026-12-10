@@ -7,7 +7,7 @@
     <language>hi</language>
     <description>दैनिक भक्ति: सुबह उठने के बाद और रात को सोने से पहले के संस्करण — दिन के पवित्रशास्त्र पर मनन और प्रार्थना। प्रस्तुतकर्ता: Guangyi Zhao। कीवर्ड: दैनिक भक्ति, बाइबल पाठ, प्रार्थना, सुबह की भक्ति, रात की भक्ति। सभी कार्यक्रम और पाठ: https://ezra-zhao.github.io/ezra-content-hub/ इसी परिवार से: चीनी, अंग्रेज़ी, स्पेनिश और वियतनामी में दैनिक भक्ति।</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:01:44 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:36:39 +0000</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>दैनिक भक्ति: सुबह उठने के बाद और रात को सोने से पहले के संस्करण — दिन के पवित्रशास्त्र पर मनन और प्रार्थना। प्रस्तुतकर्ता: Guangyi Zhao। कीवर्ड: दैनिक भक्ति, बाइबल पाठ, प्रार्थना, सुबह की भक्ति, रात की भक्ति। सभी कार्यक्रम और पाठ: https://ezra-zhao.github.io/ezra-content-hub/ इसी परिवार से: चीनी, अंग्रेज़ी, स्पेनिश और वियतनामी में दैनिक भक्ति।</itunes:summary>
     <itunes:keywords>दैनिक भक्ति,बाइबल पाठ,प्रार्थना,पवित्रशास्त्र,सुबह की भक्ति,रात की भक्ति,मसीही विश्वास,मनन</itunes:keywords>
@@ -21,6 +21,22 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] तुम्हारा मन व्याकुल न हो, और न डरे</title>
+      <description>रात को दिन की बातें फिर मन में लौट आती हैं: प्रभु यीशु अपनी ही शान्ति छोड़ गए हैं, संसार की दी हुई के समान नहीं — मन व्याकुल न हो, न डरे, शान्ति से सो जाइए। पवित्रशास्त्र: यूहन्ना 14:27 (HHBD)</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-12-09/audio.mp3" length="1984932" type="audio/mpeg"/>
+      <itunes:duration>2:04</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] मेरा अनुग्रह तेरे लिए पर्याप्त है</title>
+      <description>जब सप्ताह आधा बीत जाए और बल आधा रह जाए, तो पहले मज़बूत बनने की प्रतीक्षा न कीजिए: दुर्बलता में ही मसीह की सामर्थ हम पर छाया करती है। पवित्रशास्त्र: 2 कुरिन्थियों 12:9 (HHBD)</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-hi-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-12-09/audio.mp3" length="2231946" type="audio/mpeg"/>
+      <itunes:duration>2:19</itunes:duration>
+    </item>
     <item>
       <title>[PM] आशा का दाता आनन्द और शान्ति से परिपूर्ण करे</title>
       <description>आज रात अनुत्तरित बातें आशा के दाता को सौंप दीजिए: वह आनन्द और शान्ति से परिपूर्ण करता है, और पवित्र आत्मा की सामर्थ से आशा बढ़ती जाती है। पवित्रशास्त्र: रोमियों 15:13 (HHBD)</description>
@@ -164,6 +180,22 @@
       <guid isPermaLink="false">devotion-am-hi-2026-11-30</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-30/audio.mp3" length="2639038" type="audio/mpeg"/>
       <itunes:duration>2:45</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] सबसे बड़ा पापी भी दया पाता है</title>
+      <description>जब अतीत छोड़ा न जाए, तो याद रखिए कि सबसे बड़े पापी पर भी दया हुई है। पवित्रशास्त्र: 1 तीमुथियुस 1:16 (HHBD)</description>
+      <pubDate>Wed, 25 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-11-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-11-25/audio.mp3" length="2208958" type="audio/mpeg"/>
+      <itunes:duration>2:18</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] मन से सत्य की आज्ञा मानना</title>
+      <description>जब विश्वास असंतुलित हो जाए, तो सत्य की ओर लौटकर मन से उस शिक्षा की आज्ञा मानिए जो आपको दी गई है। पवित्रशास्त्र: रोमियों 6:17 (HHBD)</description>
+      <pubDate>Wed, 25 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-hi-2026-11-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-25/audio.mp3" length="2128292" type="audio/mpeg"/>
+      <itunes:duration>2:13</itunes:duration>
     </item>
     <item>
       <title>[PM] पिता के घर में बहुत से स्थान</title>
