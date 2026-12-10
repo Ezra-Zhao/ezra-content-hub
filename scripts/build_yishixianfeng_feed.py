@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the 《以史先锋》 podcast RSS feed.
+"""Build the 《意识前沿》 podcast RSS feed.
 
 Mirrors build_jiangshu_feed.py: episodes are read from
 content/yishixianfeng/<date>/index.md + audio.mp3, enclosures point at
@@ -34,13 +34,13 @@ EMAIL = "ezra777.zhao@gmail.com"
 
 SERIES = "yishixianfeng"
 FNAME = "yishixianfeng.xml"
-TITLE = "以史先锋｜Guangyi Zhao"
-DESC = ("以史先锋：Guangyi Zhao 的考据节目——流传甚广的历史事件与超常说法，"
+TITLE = "意识前沿｜Guangyi Zhao"
+DESC = ("意识前沿：Guangyi Zhao 的考据节目——流传甚广的历史事件与超常说法，"
         "先过科学的检验，再过圣经的标准，两头都验一验：灵魂出体、预知实验、"
         "濒死体验、双耳节拍……哪些站得住，哪些只是传说。"
-        "关键词：历史、考据、科学检验、信仰。全部节目：https://ezrazhao.com/ "
+        "关键词：意识、科学检验、信仰、超常现象。全部节目：https://ezrazhao.com/ "
         "同组节目：《每日灵修》《瓦器分享》《小憩片刻》也在本枢纽更新。")
-KEYWORDS = "历史,考据,科学,信仰,灵魂出体,濒死体验"
+KEYWORDS = "意识,科学,信仰,灵魂出体,濒死体验,超常现象"
 COVER = "cover-yishi.png"
 
 

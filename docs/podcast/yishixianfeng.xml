@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>以史先锋｜Guangyi Zhao</title>
+    <title>意识前沿｜Guangyi Zhao</title>
     <link>https://ezrazhao.com/</link>
     <atom:link href="https://ezrazhao.com/podcast/yishixianfeng.xml" rel="self" type="application/rss+xml"/>
-    <description>以史先锋：Guangyi Zhao 的考据节目——流传甚广的历史事件与超常说法，先过科学的检验，再过圣经的标准，两头都验一验：灵魂出体、预知实验、濒死体验、双耳节拍……哪些站得住，哪些只是传说。关键词：历史、考据、科学检验、信仰。全部节目：https://ezrazhao.com/ 同组节目：《每日灵修》《瓦器分享》《小憩片刻》也在本枢纽更新。</description>
+    <description>意识前沿：Guangyi Zhao 的考据节目——流传甚广的历史事件与超常说法，先过科学的检验，再过圣经的标准，两头都验一验：灵魂出体、预知实验、濒死体验、双耳节拍……哪些站得住，哪些只是传说。关键词：意识、科学检验、信仰、超常现象。全部节目：https://ezrazhao.com/ 同组节目：《每日灵修》《瓦器分享》《小憩片刻》也在本枢纽更新。</description>
     <language>zh-CN</language>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:owner>
@@ -14,11 +14,11 @@
     <itunes:image href="https://ezrazhao.com/podcast/cover-yishi.png"/>
     <image>
       <url>https://ezrazhao.com/podcast/cover-yishi.png</url>
-      <title>以史先锋｜Guangyi Zhao</title>
+      <title>意识前沿｜Guangyi Zhao</title>
       <link>https://ezrazhao.com/</link>
     </image>
     <itunes:category text="History"/>
-    <itunes:keywords>历史,考据,科学,信仰,灵魂出体,濒死体验</itunes:keywords>
+    <itunes:keywords>意识,科学,信仰,灵魂出体,濒死体验,超常现象</itunes:keywords>
     <itunes:explicit>false</itunes:explicit>
     <item>
       <title>灵魂出体是真的吗｜罗伯特·门罗飘出身体四十年，实验室验到了哪一步</title>
