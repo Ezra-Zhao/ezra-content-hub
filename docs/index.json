@@ -4243,6 +4243,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "美股盘后小结 12月9日：美联储全票加息+三大指数全线收跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月9日。周三三大指数全线收跌，美联储决议公布后跌幅扩大，记者会后市场进一步走低。",
+     "audio": "content/stocks-pm/2026-12-09/audio.mp3",
+     "page": "content/stocks-pm/2026-12-09/index.md",
+     "duration_sec": 66,
+     "duration": "1:06",
+     "video_url": "https://www.youtube.com/watch?v=O4JJYd7goq0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=O4JJYd7goq0"
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "美股盘后小结 12月8日：指数近乎走平企稳尝试+软件网安领涨",
      "scripture": "",
@@ -4947,7 +4963,7 @@
      }
     }
    ],
-   "count": 44,
+   "count": 45,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -7787,6 +7803,22 @@
      }
     },
     {
+     "date": "2026-12-09",
+     "title": "硅谷科技日报·晚间版｜12月9日：谷歌的智能体，进了每一间办公室",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月9日，星期三。头条：谷歌的智能体，进了每一间办公室。",
+     "audio": "content/silicon-valley/2026-12-09-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-09-pm/index.md",
+     "duration_sec": 93,
+     "duration": "1:33",
+     "video_url": "https://www.youtube.com/watch?v=U0_9KVmMWc8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=U0_9KVmMWc8"
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "硅谷科技日报｜12月8日：学生模型反超老师，还拿下最佳论文",
      "scripture": "",
@@ -9067,7 +9099,7 @@
      }
     }
    ],
-   "count": 81,
+   "count": 82,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -9102,6 +9134,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=C2SdHHJHyyo"
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "title": "移民政策速报·晚间版｜2026年12月9日：证件没收到或印错，移民局发布补发新指引即日生效",
+     "scripture": "",
+     "theme": "这里是移民政策速报晚间版。今天是二零二六年十二月九日，星期三。本期主打：移民局发布安全证件补发新指引，即日生效。",
+     "audio": "content/immigration/2026-12-09-pm/audio.mp3",
+     "page": "content/immigration/2026-12-09-pm/index.md",
+     "duration_sec": 87,
+     "duration": "1:27",
+     "video_url": "https://www.youtube.com/watch?v=kEhQC_vPTdM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=kEhQC_vPTdM"
      }
     },
     {
@@ -9713,7 +9761,7 @@
      }
     }
    ],
-   "count": 39,
+   "count": 40,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
