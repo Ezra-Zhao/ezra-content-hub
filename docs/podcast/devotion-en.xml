@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:01:44 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:32:22 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -21,6 +21,30 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Do Not Let Your Heart Be Troubled | John 14:27: Peace I leave with you</title>
+      <description>Peace I leave with you; my peace I give to you — not as the world gives; do not let your heart be troubled, neither let it be fearful: sleep tonight in His peace. Scripture: John 14:27 (WEB)</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-en-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-09/audio.mp3" length="2009517" type="audio/mpeg"/>
+      <itunes:duration>2:06</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Strength at Midday | Philippians 4:13: I can do all things through Christ who strengthens me</title>
+      <description>I can do all things through Christ, who strengthens me — the week is half over and the morning&#x27;s strength is spent; Paul learned the secret in chains: strength is not stored up by ourselves, it is given by the Lord. Scripture: Philippians 4:13 (WEB)</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-09/audio.mp3" length="2352813" type="audio/mpeg"/>
+      <itunes:duration>2:27</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] When You Are Weak | 2 Corinthians 12:9: My grace is sufficient for you</title>
+      <description>My grace is sufficient for you, for my power is made perfect in weakness — you do not have to become strong first; right in your weakness, the power of Christ rests on you. Scripture: 2 Corinthians 12:9 (WEB)</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-en-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-09/audio.mp3" length="2250285" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+    </item>
     <item>
       <title>[PM] Filled with Hope | Romans 15:13: May the God of hope fill you with all joy and peace</title>
       <description>Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit — joy and peace are filled into us by God, so sleep with hope tonight. Scripture: Romans 15:13 (WEB)</description>

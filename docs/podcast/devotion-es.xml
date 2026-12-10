@@ -7,7 +7,7 @@
     <language>es</language>
     <description>Devoción Diaria: edición matutina al despertar, edición del mediodía para detenerse y renovar fuerzas, y edición nocturna antes de dormir — meditación y oración sobre el pasaje bíblico del día. Presentado por Guangyi Zhao. Palabras clave: devoción diaria, lectura bíblica, oración, devocional matutino, devocional del mediodía, devocional nocturno. Todos los programas y textos: https://ezra-zhao.github.io/ezra-content-hub/ De la misma familia: Devoción Diaria en chino, inglés, vietnamita e hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:01:44 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:32:23 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Devoción Diaria: edición matutina al despertar, edición del mediodía para detenerse y renovar fuerzas, y edición nocturna antes de dormir — meditación y oración sobre el pasaje bíblico del día. Presentado por Guangyi Zhao. Palabras clave: devoción diaria, lectura bíblica, oración, devocional matutino, devocional del mediodía, devocional nocturno. Todos los programas y textos: https://ezra-zhao.github.io/ezra-content-hub/ De la misma familia: Devoción Diaria en chino, inglés, vietnamita e hindi.</itunes:summary>
     <itunes:keywords>devoción diaria,lectura bíblica,oración,escritura,devocional matutino,devocional nocturno,fe cristiana,meditación</itunes:keywords>
@@ -21,6 +21,30 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] No se turbe vuestro corazón | Juan 14:27: La paz os dejo, mi paz os doy</title>
+      <description>La paz os dejo, mi paz os doy: no como el mundo la da — no se turbe vuestro corazón, ni tenga miedo: duerma esta noche en su paz. Escritura: Juan 14:27 (RVR1909)</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-es-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-es/2026-12-09/audio.mp3" length="1954221" type="audio/mpeg"/>
+      <itunes:duration>2:02</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Fuerzas al mediodía | Filipenses 4:13: Todo lo puedo en Cristo que me fortalece</title>
+      <description>Todo lo puedo en Cristo que me fortalece — la semana va por la mitad y las fuerzas de la mañana están casi gastadas; el secreto de Pablo en prisión: la fuerza no se acumula, la da el Señor. Escritura: Filipenses 4:13 (RVR1909)</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-es-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-es/2026-12-09/audio.mp3" length="2269869" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] En la debilidad | 2 Corintios 12:9: Bástate mi gracia</title>
+      <description>Bástate mi gracia; porque mi potencia en la flaqueza se perfecciona — no hace falta hacerse fuerte primero: en la debilidad, la potencia de Cristo habita en usted. Escritura: 2 Corintios 12:9 (RVR1909)</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-es-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-es/2026-12-09/audio.mp3" length="2275245" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+    </item>
     <item>
       <title>[PM] Esperanza | Romanos 15:13: El Dios de esperanza os llene de todo gozo y paz</title>
       <description>Y el Dios de esperanza os llene de todo gozo y paz creyendo, para que abundéis en esperanza por la virtud del Espíritu Santo — el gozo y la paz los llena Dios: duerma con esperanza esta noche. Escritura: Romanos 15:13 (RVR1909)</description>
