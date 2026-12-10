@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-10",
+     "title": "新闻矩阵｜12月10日早间版：参院转向众院拨款案周五大限逼近，萨那遭百余次空袭，美联储鹰派加息后十一月通胀符合预期",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月10日早间版：参院转向众院拨款案周五大限逼近，萨那遭百余次空袭，美联储鹰派加息后十一月通胀符合预期",
+     "audio": "content/news-am/2026-12-10/audio.mp3",
+     "page": "content/news-am/2026-12-10/index.md",
+     "duration_sec": 237,
+     "duration": "3:57",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-09",
      "title": "新闻矩阵｜12月9日早间版：众院今日表决临时拨款两院文本趋同，利雅得地标遭袭十三人受伤，美联储今日料加息",
      "scripture": "",
@@ -3641,7 +3657,7 @@
      }
     }
    ],
-   "count": 36,
+   "count": 37,
    "related": [
     "fred-am",
     "fred-pm",
