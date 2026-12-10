@@ -6613,6 +6613,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-10",
+     "title": "长寿前沿日报｜12月10日：骨髓瘤双抗药获批提前到更早线，试验里进展风险比0.29",
+     "scripture": "",
+     "theme": "本期：FDA 12月10日批准替妥单抗（Tecvayli）单药扩展用于复发或难治性多发性骨髓瘤更早线（用过一线含免疫调节剂与抗CD38单抗即可），MajesTEC-9随机试验593人中位无进展生存未达到对8.2个月、风险比0.29，总生存风险比0.60；说明书黑框警告细胞因子释放综合征与神经毒性，仅经REMS限制计划供应。快讯：《JAMA网络开放》黎巴嫩横断面研究2542名60岁以上老人，重度食物不安全者总认知分数低0.17个标准差，观察性、不等于因果。轮换位：《PLOS全球公共卫生》加拿大研究21339名45–85岁参与者，多污染物联合暴露较高者第一秒用力呼气量低约0.078升，观察性、不等于因果。",
+     "audio": "content/longevity/2026-12-10/audio.mp3",
+     "page": "content/longevity/2026-12-10/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=R6euWKOau20",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=R6euWKOau20"
+     }
+    },
+    {
      "date": "2026-12-09",
      "title": "长寿前沿日报｜12月9日：老花多焦点隐形眼镜获批，企业称初次验配成功率达98%",
      "scripture": "",
@@ -7845,7 +7861,7 @@
      }
     }
    ],
-   "count": 77,
+   "count": 78,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"

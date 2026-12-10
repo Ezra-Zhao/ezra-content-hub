@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 09:05:24 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:15:11 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月10日：骨髓瘤双抗药获批提前到更早线，试验里进展风险比0.29</title>
+      <description>本期：FDA 12月10日批准替妥单抗（Tecvayli）单药扩展用于复发或难治性多发性骨髓瘤更早线（用过一线含免疫调节剂与抗CD38单抗即可），MajesTEC-9随机试验593人中位无进展生存未达到对8.2个月、风险比0.29，总生存风险比0.60；说明书黑框警告细胞因子释放综合征与神经毒性，仅经REMS限制计划供应。快讯：《JAMA网络开放》黎巴嫩横断面研究2542名60岁以上老人，重度食物不安全者总认知分数低0.17个标准差，观察性、不等于因果。轮换位：《PLOS全球公共卫生》加拿大研究21339名45–85岁参与者，多污染物联合暴露较高者第一秒用力呼气量低约0.078升，观察性、不等于因果。</description>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-10/audio.mp3" length="992462" type="audio/mpeg"/>
+      <itunes:duration>2:04</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月9日：中年高胆固醇男性吃他汀五年，心脏获益三十年</title>
       <description>本期：JAMA发表WOSCOPS三十年随访，6595名高胆固醇男性随机服用普伐他汀或安慰剂约5年，原他汀组心血管死亡风险降低16%、心血管住院更少，非心血管死亡（含癌症）未升高，原试验仅男性、外推需谨慎；美国儿科学会更新建议，6到11个月婴儿在高暴露情形下可提前接种一剂麻疹腮腺炎风疹疫苗（零剂次），满周岁后仍需两剂；Neurology十年队列2197名平均77岁老人，下肢神经检查异常3项或以上者死亡可能性接近两倍，观察性不等于因果。</description>
