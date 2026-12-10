@@ -5727,22 +5727,6 @@
    "category": "时效",
    "episodes": [
     {
-     "date": "2026-12-09",
-     "title": "美国百指日报·晚间速报｜12月9日：美联储加息到4.00%至4.25%，点阵图指向明年再加两次",
-     "scripture": "",
-     "theme": "> 美联储如期加息25个基点到4.00%至4.25%，但点阵图把2027年底利率中值上调到4.6%、指向明年再加两次，收盘近乎持平，市场等明天通胀数据检验这条更紧的路径。",
-     "audio": "content/fred-pm/2026-12-09/audio.mp3",
-     "page": "content/fred-pm/2026-12-09/index.md",
-     "duration_sec": 128,
-     "duration": "2:08",
-     "video_url": "https://www.youtube.com/watch?v=_nmC21LfBKk",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=_nmC21LfBKk"
-     }
-    },
-    {
      "date": "2026-12-08",
      "title": "美国百指日报·晚间速报｜12月8日：议息首日股市齐涨，生产率上修4.9%对冲逆差扩大",
      "scripture": "",
@@ -6543,7 +6527,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 50,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6566,22 +6550,6 @@
    "episodes": [
     {
      "date": "2026-12-09",
-     "title": "长寿前沿日报｜12月9日：老花多焦点隐形眼镜获批，企业称初次验配成功率达98%",
-     "scripture": "",
-     "theme": "本期：FDA批准爱尔康PRECISION1 Multifocal多焦点日抛隐形眼镜用于老花（Alcon公告2026-12-07），企业在档数据称初次验配成功率98%、表面含水超过80%、宣称16小时舒适，但样本量与研究设计未公布，计划2027年第一季度美国上市、价格未公布；过去一年45岁以上球面隐形眼镜处方仅7%转多焦点。快讯：《BMJ全球健康》横断面研究，三国5296名40岁以上成人量表失能22.9%、客观行动障碍27.7%，客观有障碍者仅9.2%使用辅助产品。轮换位：《自然·衰老》亚洲健康老龄观点文章，台湾过去20年整合照护、教育与研究，作者认为老年医学人才队伍是最可立即着手的杠杆，观点综述、非临床试验。",
-     "audio": "content/longevity/2026-12-09/audio.mp3",
-     "page": "content/longevity/2026-12-09/index.md",
-     "duration_sec": 122,
-     "duration": "2:02",
-     "video_url": "https://www.youtube.com/watch?v=WxtJ5FKSu2o",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=WxtJ5FKSu2o"
-     }
-    },
-    {
-     "date": "2026-12-09",
      "title": "长寿前沿日报·晚间版｜12月9日：中年高胆固醇男性吃他汀五年，心脏获益三十年",
      "scripture": "",
      "theme": "本期：JAMA发表WOSCOPS三十年随访，6595名高胆固醇男性随机服用普伐他汀或安慰剂约5年，原他汀组心血管死亡风险降低16%、心血管住院更少，非心血管死亡（含癌症）未升高，原试验仅男性、外推需谨慎；美国儿科学会更新建议，6到11个月婴儿在高暴露情形下可提前接种一剂麻疹腮腺炎风疹疫苗（零剂次），满周岁后仍需两剂；Neurology十年队列2197名平均77岁老人，下肢神经检查异常3项或以上者死亡可能性接近两倍，观察性不等于因果。",
@@ -6594,6 +6562,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=N0LNfjtsBMM"
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "title": "长寿前沿日报｜12月9日：老花多焦点隐形眼镜获批，企业称初次验配成功率达98%",
+     "scripture": "",
+     "theme": "本期：FDA批准爱尔康PRECISION1 Multifocal多焦点日抛隐形眼镜用于老花（Alcon公告2026-12-07），企业在档数据称初次验配成功率98%、表面含水超过80%、宣称16小时舒适，但样本量与研究设计未公布，计划2027年第一季度美国上市、价格未公布；过去一年45岁以上球面隐形眼镜处方仅7%转多焦点。快讯：《BMJ全球健康》横断面研究，三国5296名40岁以上成人量表失能22.9%、客观行动障碍27.7%，客观有障碍者仅9.2%使用辅助产品。轮换位：《自然·衰老》亚洲健康老龄观点文章，台湾过去20年整合照护、教育与研究，作者认为老年医学人才队伍是最可立即着手的杠杆，观点综述、非临床试验。",
+     "audio": "content/longevity/2026-12-09/audio.mp3",
+     "page": "content/longevity/2026-12-09/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=WxtJ5FKSu2o",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=WxtJ5FKSu2o"
      }
     },
     {
@@ -7797,7 +7781,7 @@
      }
     }
    ],
-   "count": 77,
+   "count": 76,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -10123,7 +10107,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 27,
+   "count": 28,
    "related": [
     "news-am",
     "news-pm",
@@ -10134,6 +10118,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-09",
+     "title": "《弹古论今》12月9日｜先认账，再交表：英伟达季度报告与轮台罪己诏",
+     "scripture": "",
+     "theme": "英伟达压线交表、自认高层基调失守、黄仁勋年薪降至1美元。对照左传禹汤罪己与汉武帝轮台诏：认账认到最高层、跟着代价与转向。开工对账四条（部分命中一、应验三），四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-09/audio.mp3",
+     "page": "content/history-rhymes/2026-12-09/index.md",
+     "duration_sec": 891,
+     "duration": "14:51",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-08",
      "title": "《弹古论今》12月8日｜加息桌上先吵起来：美联储议息分裂与西汉盐铁会议",
