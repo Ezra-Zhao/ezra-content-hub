@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-09",
  "programs": [
   {
    "id": "devotion-am",
@@ -4009,6 +4009,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-09",
+     "title": "新闻矩阵｜12月9日晚间版：众院三百四十四票通过拨款参院大包裹被挡，美联储加息二十五基点点阵图转鹰，英伟达盘后补交季报终结五连跌",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月9日晚间版：众院三百四十四票通过拨款参院大包裹被挡，美联储加息二十五基点点阵图转鹰，英伟达盘后补交季报终结五连跌",
+     "audio": "content/news-pm/2026-12-09/audio.mp3",
+     "page": "content/news-pm/2026-12-09/index.md",
+     "duration_sec": 255,
+     "duration": "4:15",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-08",
      "title": "新闻矩阵｜12月8日晚间版：众院窄版拨款与参院大包裹正面碰撞，美股止跌反弹英伟达五连跌，泽连斯基在芬兰获超一亿欧元民防承诺",
      "scripture": "",
@@ -4553,7 +4569,7 @@
      }
     }
    ],
-   "count": 34,
+   "count": 35,
    "related": [
     "fred-am",
     "fred-pm",

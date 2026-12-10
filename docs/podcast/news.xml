@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 20:35:17 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:49:10 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>新闻矩阵｜12月9日晚间版：众院三百四十四票通过拨款参院大包裹被挡，美联储加息二十五基点点阵图转鹰，英伟达盘后补交季报终结五连跌</title>
+      <description>新闻矩阵｜12月9日晚间版：众院三百四十四票通过拨款参院大包裹被挡，美联储加息二十五基点点阵图转鹰，英伟达盘后补交季报终结五连跌</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-pm-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-pm/2026-12-09/audio.mp3" length="4083086" type="audio/mpeg"/>
+      <itunes:duration>4:15</itunes:duration>
+    </item>
     <item>
       <title>新闻矩阵｜12月9日早间版：众院今日表决临时拨款两院文本趋同，利雅得地标遭袭十三人受伤，美联储今日料加息</title>
       <description>新闻矩阵｜12月9日早间版：众院今日表决临时拨款两院文本趋同，利雅得地标遭袭十三人受伤，美联储今日料加息</description>
