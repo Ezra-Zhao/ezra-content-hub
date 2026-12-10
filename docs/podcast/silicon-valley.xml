@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 21:49:10 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:03:12 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月10日：查资料的本子，幻觉少了九成多</title>
+      <description>这里是《硅谷科技日报》。今天是2026年12月10日，星期四。头条：查资料的本子，幻觉少了九成多。</description>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-10/audio.mp3" length="991208" type="audio/mpeg"/>
+      <itunes:duration>2:04</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月9日：谷歌的智能体，进了每一间办公室</title>
       <description>这里是《硅谷科技日报》晚间版。今天是2026年12月9日，星期三。头条：谷歌的智能体，进了每一间办公室。</description>
