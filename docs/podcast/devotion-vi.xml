@@ -7,7 +7,7 @@
     <language>vi</language>
     <description>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:01:44 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:37:53 +0000</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</itunes:summary>
     <itunes:keywords>tĩnh nguyện hằng ngày,đọc kinh thánh,cầu nguyện,kinh thánh,tĩnh nguyện buổi sáng,tĩnh nguyện buổi tối,đức tin cơ đốc,suy ngẫm</itunes:keywords>
@@ -21,6 +21,22 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Lòng Các Ngươi Chớ Hề Bối-Rối, Cũng Đừng Sợ-Hãi</title>
+      <description>Đêm nay những việc ban ngày lại trở lại trong lòng: Chúa Giê-xu để lại sự bình-an của chính Ngài, chẳng phải như thế-gian cho — lòng đừng bối-rối, cũng đừng sợ-hãi, hãy ngủ yên. Kinh Thánh: Giăng 14:27 (Bản Truyền Thống 1925)</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-vi-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-vi/2026-12-09/audio.mp3" length="1918476" type="audio/mpeg"/>
+      <itunes:duration>2:00</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Ân Điển Ta Đủ Cho Ngươi Rồi</title>
+      <description>Khi sức lực đã cạn một nửa, lòng cũng mềm đi trước: đừng đợi mình trở nên mạnh mẽ, vì chính trong sự yếu đuối, sức mạnh của Đấng Christ phủ trên chúng ta. Kinh Thánh: II Cô-rinh-tô 12:9 (Bản Truyền Thống 1925)</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-vi-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-vi/2026-12-09/audio.mp3" length="2190986" type="audio/mpeg"/>
+      <itunes:duration>2:17</itunes:duration>
+    </item>
     <item>
       <title>[PM] Đức Chúa Trời Của Sự Trông-Cậy, Làm Đầy Vui-Vẻ Và Bình-An</title>
       <description>Đêm nay giao việc chưa có đáp án cho Đức Chúa Trời của sự trông-cậy: Ngài làm đầy vui-vẻ và bình-an, nhờ Thánh Linh được dư-dật sự trông-cậy. Kinh Thánh: Rô-ma 15:13 (Bản Truyền Thống 1925)</description>
