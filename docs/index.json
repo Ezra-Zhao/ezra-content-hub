@@ -11100,8 +11100,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 44,
+   "count": 45,
    "items": [
+    {
+     "date": "2026-12-10",
+     "title": "今晨浓雾能见度不足1/4英里，11:14高潮6.7英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-10-fog-flood-morning.md",
+     "page": "articles/baylocal/2026-12-10-fog-flood-morning.html"
+    },
     {
      "date": "2026-12-09",
      "title": "洪水提示今天下午到期，上午10:38高潮6.8英尺",
