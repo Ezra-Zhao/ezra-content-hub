@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 18:45:09 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:47:50 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜12月9日：美联储加息到4.00%至4.25%，点阵图指向明年再加两次</title>
+      <description>&gt; 美联储如期加息25个基点到4.00%至4.25%，但点阵图把2027年底利率中值上调到4.6%、指向明年再加两次，收盘近乎持平，市场等明天通胀数据检验这条更紧的路径。</description>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-09</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-09/audio.mp3" length="1027988" type="audio/mpeg"/>
+      <itunes:duration>2:08</itunes:duration>
+    </item>
     <item>
       <title>《美国百指日报》2026-12-09｜议息决定今日揭晓：市场定价加息到4.00%至4.25%，点阵图才是真悬念｜12月9日</title>
       <description>&gt; 《美国百指日报》2026-12-09｜议息决定今日揭晓：市场定价加息到4.00%至4.25%，点阵图才是真悬念</description>
