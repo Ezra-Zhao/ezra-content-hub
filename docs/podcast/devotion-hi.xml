@@ -7,7 +7,7 @@
     <language>hi</language>
     <description>दैनिक भक्ति: सुबह उठने के बाद और रात को सोने से पहले के संस्करण — दिन के पवित्रशास्त्र पर मनन और प्रार्थना। प्रस्तुतकर्ता: Guangyi Zhao। कीवर्ड: दैनिक भक्ति, बाइबल पाठ, प्रार्थना, सुबह की भक्ति, रात की भक्ति। सभी कार्यक्रम और पाठ: https://ezra-zhao.github.io/ezra-content-hub/ इसी परिवार से: चीनी, अंग्रेज़ी, स्पेनिश और वियतनामी में दैनिक भक्ति।</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 17:36:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:25:05 +0000</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>दैनिक भक्ति: सुबह उठने के बाद और रात को सोने से पहले के संस्करण — दिन के पवित्रशास्त्र पर मनन और प्रार्थना। प्रस्तुतकर्ता: Guangyi Zhao। कीवर्ड: दैनिक भक्ति, बाइबल पाठ, प्रार्थना, सुबह की भक्ति, रात की भक्ति। सभी कार्यक्रम और पाठ: https://ezra-zhao.github.io/ezra-content-hub/ इसी परिवार से: चीनी, अंग्रेज़ी, स्पेनिश और वियतनामी में दैनिक भक्ति।</itunes:summary>
     <itunes:keywords>दैनिक भक्ति,बाइबल पाठ,प्रार्थना,पवित्रशास्त्र,सुबह की भक्ति,रात की भक्ति,मसीही विश्वास,मनन</itunes:keywords>
@@ -180,6 +180,70 @@
       <guid isPermaLink="false">devotion-am-hi-2026-11-30</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-30/audio.mp3" length="2639038" type="audio/mpeg"/>
       <itunes:duration>2:45</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] स्वर्ग में रखी हुई आशा</title>
+      <description>आज रात उस आशा के साथ शान्ति से सोइए जो आपके लिए स्वर्ग में रखी हुई है। पवित्रशास्त्र: कुलुस्सियों 1:5 (HHBD)</description>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-11-29/audio.mp3" length="2111155" type="audio/mpeg"/>
+      <itunes:duration>2:12</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] धर्म और न्याय उसके सिंहासन की नींव है</title>
+      <description>जब अन्याय सामने हो, तो याद रखिए कि धर्म और न्याय परमेश्वर के सिंहासन की नींव है। पवित्रशास्त्र: भजन संहिता 97:2 (HHBD)</description>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-hi-2026-11-29</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-29/audio.mp3" length="2194329" type="audio/mpeg"/>
+      <itunes:duration>2:17</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] उसकी गति खरी है, वह हमारी ढाल है</title>
+      <description>जब अपने अधूरेपन का बोध हो, तो उसी की शरण लीजिए जिसकी गति खरी है और जो भरोसा रखनेवालों की ढाल है। पवित्रशास्त्र: भजन संहिता 18:30 (HHBD)</description>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-11-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-11-28/audio.mp3" length="1908027" type="audio/mpeg"/>
+      <itunes:duration>1:59</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] यहोवा भला है, संकट के दिन में शरणस्थान</title>
+      <description>संकट के दिनों में भी यहोवा भला है और अपने पर भरोसा रखनेवालों के लिए शरणस्थान है। पवित्रशास्त्र: नहूम 1:7 (HHBD)</description>
+      <pubDate>Sat, 28 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-hi-2026-11-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-28/audio.mp3" length="2204778" type="audio/mpeg"/>
+      <itunes:duration>2:18</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] यहोवा दयालु और अनुग्रहकरी है</title>
+      <description>उनकी दया पहले आती है, हमारा पश्चाताप बाद में; आज रात उसी कहे हुए वचन के साथ शान्ति से सोइए। पवित्रशास्त्र: भजन संहिता 103:8 (HHBD)</description>
+      <pubDate>Fri, 27 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-11-27/audio.mp3" length="2022966" type="audio/mpeg"/>
+      <itunes:duration>2:06</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] पवित्र, पवित्र, पवित्र है सेनाओं का यहोवा</title>
+      <description>पहले यह मानिए कि वे पवित्र हैं; फिर आज के कदमों को सही दिशा मिलेगी। पवित्रशास्त्र: यशायाह 6:3 (HHBD)</description>
+      <pubDate>Fri, 27 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-hi-2026-11-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-27/audio.mp3" length="2213555" type="audio/mpeg"/>
+      <itunes:duration>2:18</itunes:duration>
+    </item>
+    <item>
+      <title>[PM] यहोवा मेरा चरवाहा है, मुझे कुछ घटी न होगी</title>
+      <description>जब कमी और अनिश्चितता का डर हो, तो याद रखिए कि आपका एक चरवाहा है और कल को उसी के हाथ में दे दीजिए। पवित्रशास्त्र: भजन संहिता 23:1 (HHBD)</description>
+      <pubDate>Thu, 26 Nov 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-hi-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-hi/2026-11-26/audio.mp3" length="1818166" type="audio/mpeg"/>
+      <itunes:duration>1:54</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] बुलाहट के योग्य चाल चलो</title>
+      <description>नई पहचान दी जा चुकी है; आज की चाल उसी बुलाहट के योग्य हो। पवित्रशास्त्र: इफिसियों 4:1 (HHBD)</description>
+      <pubDate>Thu, 26 Nov 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-hi-2026-11-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-hi/2026-11-26/audio.mp3" length="2127874" type="audio/mpeg"/>
+      <itunes:duration>2:13</itunes:duration>
     </item>
     <item>
       <title>[PM] सबसे बड़ा पापी भी दया पाता है</title>
