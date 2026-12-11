@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 19:47:20 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:34:33 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜12月10日：通胀符合预期股市却跌约3%，核心2.9%与赤字同压市场</title>
+      <description>&gt; 通胀完全符合预期，美股却全线跌约3%：核心通胀同比升到2.9%创5月以来最高，叠加财年前两月赤字5866亿美元同比增28%，市场不愿为更高的利率路径买单。</description>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-10/audio.mp3" length="993507" type="audio/mpeg"/>
+      <itunes:duration>2:04</itunes:duration>
+    </item>
     <item>
       <title>《美国百指日报》2026-12-10｜11月通胀同比3.7%符合预期，汽油大跌压低月率、核心仍黏2.9%｜12月10日</title>
       <description>&gt; 《美国百指日报》2026-12-10｜11月通胀同比3.7%符合预期，汽油大跌压低月率、核心仍黏2.9%</description>
