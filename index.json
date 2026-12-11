@@ -6693,6 +6693,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-11",
+     "title": "长寿前沿日报｜12月11日：骨髓瘤另一款双抗联合获批，进展风险比0.28",
+     "scripture": "",
+     "theme": "本期：FDA 12月10日批准塔奎单抗（Talvey）联合达雷妥尤单抗±泊马度胺用于复发或难治性多发性骨髓瘤更早线，MonumenTAL-3随机试验864人两联合组进展或死亡风险比0.28与0.33、总生存未成熟；说明书黑框警告细胞因子释放综合征与神经毒性，仅经限制性风险管理计划供应。快讯：《JAMA网络开放》Medicare自我对照研究1584636名65岁以上RSV疫苗接种者，接种后21天内26例格林-巴利综合征、每百万次接种约多6.65例，观察性监测。轮换位：《自然医学》世代研究约219000人、约783000次记忆测评，晚出生世代老年记忆更好、下降更慢，观察性分析。",
+     "audio": "content/longevity/2026-12-11/audio.mp3",
+     "page": "content/longevity/2026-12-11/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "https://www.youtube.com/watch?v=yr4IKwViT8g",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=yr4IKwViT8g"
+     }
+    },
+    {
      "date": "2026-12-10",
      "title": "长寿前沿日报｜12月10日：骨髓瘤双抗药获批提前到更早线，试验里进展风险比0.29",
      "scripture": "",
@@ -7957,7 +7973,7 @@
      }
     }
    ],
-   "count": 79,
+   "count": 80,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"

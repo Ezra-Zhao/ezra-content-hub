@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 08:49:55 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:20:12 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月11日：骨髓瘤另一款双抗联合获批，进展风险比0.28</title>
+      <description>本期：FDA 12月10日批准塔奎单抗（Talvey）联合达雷妥尤单抗±泊马度胺用于复发或难治性多发性骨髓瘤更早线，MonumenTAL-3随机试验864人两联合组进展或死亡风险比0.28与0.33、总生存未成熟；说明书黑框警告细胞因子释放综合征与神经毒性，仅经限制性风险管理计划供应。快讯：《JAMA网络开放》Medicare自我对照研究1584636名65岁以上RSV疫苗接种者，接种后21天内26例格林-巴利综合征、每百万次接种约多6.65例，观察性监测。轮换位：《自然医学》世代研究约219000人、约783000次记忆测评，晚出生世代老年记忆更好、下降更慢，观察性分析。</description>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-11</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-11/audio.mp3" length="1051185" type="audio/mpeg"/>
+      <itunes:duration>2:11</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月10日：骨髓瘤双抗药十八个月估计数据落地，无进展生存近七成对不到三成</title>
       <description>本期：替妥单抗MajesTEC-9试验估计18个月无进展生存率69.8%对26.9%、总生存率79.2%对68.6%，审评比目标日期提前1个月、结果已在《新英格兰医学杂志》发表（日间版已报批准本身）；美国儿科学会12月9日指引，6到11个月婴儿前往美国麻疹暴发地区旅行应提供一剂提前的麻疹腮腺炎风疹疫苗、该剂不计入常规程序；州与领地流行病学家委员会12月7日通过首个全国统一麻疹相关死亡定义，各州报告17例死亡、疾控中心列12例，差在定义与复核口径；《自然·衰老》软骨研究为细胞加小鼠临床前证据，未在人体测试治疗。</description>
