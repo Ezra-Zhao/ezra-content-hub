@@ -10299,7 +10299,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 28,
+   "count": 29,
    "related": [
     "news-am",
     "news-pm",
@@ -10310,6 +10310,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-10",
+     "title": "《弹古论今》12月10日｜认了转运，立约自缚：黄仁勋改口与商鞅徙木立信",
+     "scripture": "",
+     "theme": "黄仁勋三度赴会首次承认芯片转运、提出保留所有权的合规新模式，议员斥反情报灾难。对照商鞅徙木立信：先认前账、自缚设计、可验证兑付。开工对账四条全应验，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-10/audio.mp3",
+     "page": "content/history-rhymes/2026-12-10/index.md",
+     "duration_sec": 967,
+     "duration": "16:07",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-09",
      "title": "《弹古论今》12月9日｜先认账，再交表：英伟达季度报告与轮台罪己诏",
