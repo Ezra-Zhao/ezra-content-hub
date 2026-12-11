@@ -17,6 +17,7 @@ Item 规则（与既有 feed 一致）：
 import html
 import os
 import re
+import sys
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 
@@ -31,6 +32,7 @@ FEEDS = {
     "devotion-es.xml": ((("devotion-am-es", 7), ("devotion-noon-es", 12), ("devotion-pm-es", 21)), " Escritura: "),
     "devotion-vi.xml": ((("devotion-am-vi", 7), ("devotion-pm-vi", 21)), " Kinh Thánh: "),
     "devotion-hi.xml": ((("devotion-am-hi", 7), ("devotion-pm-hi", 21)), " पवित्रशास्त्र: "),
+    "devotion-ko.xml": ((("devotion-am-ko", 7), ("devotion-noon-ko", 12), ("devotion-pm-ko", 21)), " 성경: "),
 }
 
 
@@ -60,7 +62,10 @@ def parse_episode(series, date, hour):
 
 
 def main():
+    only = sys.argv[1] if len(sys.argv) > 1 else None
     for fname, (series_list, scripture_word) in FEEDS.items():
+        if only and fname != only:
+            continue
         out = os.path.join(ROOT, "docs", "podcast", fname)
         old = open(out, encoding="utf-8").read()
         head = old.split("    <item>")[0]
