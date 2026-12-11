@@ -4275,6 +4275,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-10",
+     "title": "美股盘后小结 12月10日：鹰派加息次日三大指数全线大跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月10日。周四三大指数全线大跌，标普五百指数跌近百分之三，鹰派加息次日市场大幅走低。",
+     "audio": "content/stocks-pm/2026-12-10/audio.mp3",
+     "page": "content/stocks-pm/2026-12-10/index.md",
+     "duration_sec": 71,
+     "duration": "1:11",
+     "video_url": "https://www.youtube.com/watch?v=sE7fv4KBOKM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=sE7fv4KBOKM"
+     }
+    },
+    {
      "date": "2026-12-09",
      "title": "美股盘后小结 12月9日：美联储全票加息+三大指数全线收跌",
      "scripture": "",
@@ -4995,7 +5011,7 @@
      }
     }
    ],
-   "count": 45,
+   "count": 46,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
