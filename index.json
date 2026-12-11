@@ -4307,6 +4307,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-11",
+     "title": "美股盘后小结 12月11日：超跌反弹纳指领涨+博通大涨领涨半导体",
+     "scripture": "",
+     "theme": "美股盘后小结，12月11日。周五三大指数涨跌不一，纳斯达克领涨，费城半导体大涨，周四暴跌后超跌反弹。",
+     "audio": "content/stocks-pm/2026-12-11/audio.mp3",
+     "page": "content/stocks-pm/2026-12-11/index.md",
+     "duration_sec": 80,
+     "duration": "1:20",
+     "video_url": "https://www.youtube.com/watch?v=PBF_H6b9020",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=PBF_H6b9020"
+     }
+    },
+    {
      "date": "2026-12-10",
      "title": "美股盘后小结 12月10日：鹰派加息次日三大指数全线大跌",
      "scripture": "",
@@ -5043,7 +5059,7 @@
      }
     }
    ],
-   "count": 46,
+   "count": 47,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
