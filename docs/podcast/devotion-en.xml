@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 11:47:56 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:28:00 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -21,6 +21,30 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Satisfied by His Loving Kindness | Psalm 90:14: Satisfy us in the morning with your loving kindness</title>
+      <description>Satisfy us in the morning with your loving kindness — what Moses asked for was not more things, but to be satisfied with God's loving kindness; satisfied with it, we can rejoice and be glad all our days, and sleep in peace tonight. Scripture: Psalm 90:14 (WEB)</description>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-en-2026-12-10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-10/audio.mp3" length="1615533" type="audio/mpeg"/>
+      <itunes:duration>1:41</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Not in Vain | 1 Corinthians 15:58: Your labor is not in vain in the Lord</title>
+      <description>Your labor is not in vain in the Lord — be steadfast and immovable: because Christ has risen and death is swallowed up in victory, whatever you did today in the Lord — the unseen effort, the kindness no one recorded, the prayer in secret — none of it has been lost; He remembers it all. Scripture: 1 Corinthians 15:58 (WEB)</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-10/audio.mp3" length="2026029" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Count Your Days | Psalm 90:12: Teach us to count our days, that we may gain a heart of wisdom</title>
+      <description>Teach us to count our days, that we may gain a heart of wisdom — counting our days does not mean counting them with anxiety; it means counting them awake, putting the most important things first, and asking God for a heart of wisdom. Scripture: Psalm 90:12 (WEB)</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-en-2026-12-10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-10/audio.mp3" length="1690029" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
     <item>
       <title>[PM] Do Not Let Your Heart Be Troubled | John 14:27: Peace I leave with you</title>
       <description>Peace I leave with you; my peace I give to you — not as the world gives; do not let your heart be troubled, neither let it be fearful: sleep tonight in His peace. Scripture: John 14:27 (WEB)</description>
