@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "programs": [
   {
    "id": "devotion-am",
@@ -7946,6 +7946,22 @@
    "desc": "硅谷科技动态速报：AI 与科技公司最新进展。",
    "category": "科技",
    "episodes": [
+    {
+     "date": "2026-12-11",
+     "title": "硅谷科技日报｜12月11日：八小时录音，一口气转成文字",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月11日，星期五。头条：八小时录音，一口气转成文字。",
+     "audio": "content/silicon-valley/2026-12-11/audio.mp3",
+     "page": "content/silicon-valley/2026-12-11/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "https://www.youtube.com/watch?v=t1O6_wDt1e4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=t1O6_wDt1e4"
+     }
+    },
     {
      "date": "2026-12-10",
      "title": "硅谷科技日报｜12月10日：查资料的本子，幻觉少了九成多",
