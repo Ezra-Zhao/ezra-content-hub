@@ -7,7 +7,7 @@
     <language>vi</language>
     <description>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 21:20:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:04:25 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</itunes:summary>
     <itunes:keywords>tĩnh nguyện hằng ngày,đọc kinh thánh,cầu nguyện,kinh thánh,tĩnh nguyện buổi sáng,tĩnh nguyện buổi tối,đức tin cơ đốc,suy ngẫm</itunes:keywords>
@@ -21,6 +21,22 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Ta Sẽ Chẳng Lìa Ngươi Đâu, Chẳng Bỏ Ngươi Đâu</title>
+      <description>Biết đủ không phải vì chúng ta có nhiều, mà vì Đấng không bỏ rơi chúng ta vẫn luôn ở đó: tối nay hãy buông xuống mọi việc chưa xong và yên nghỉ trong lời hứa của Ngài. Kinh Thánh: Hê-bơ-rơ 13:5 (Bản Truyền Thống 1925)</description>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-vi-2026-12-11</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-vi/2026-12-11/audio.mp3" length="1653490" type="audio/mpeg"/>
+      <itunes:duration>1:43</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Đức Giê-hô-va Ở Gần Những Người Có Lòng Đau Thương</title>
+      <description>Nỗi buồn sẽ không lập tức biến mất, nhưng khi biết mình không phải là người bị bỏ rơi — Ngài đang ở gần — thì lòng được vững vàng mà bước vào ngày mới. Kinh Thánh: Thi-thiên 34:18 (Bản Truyền Thống 1925)</description>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-vi-2026-12-11</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-vi/2026-12-11/audio.mp3" length="2134979" type="audio/mpeg"/>
+      <itunes:duration>2:13</itunes:duration>
+    </item>
     <item>
       <title>[PM] Buổi Sáng Được Thỏa Dạ Về Sự Nhân-Từ Chúa</title>
       <description>Cả ngày đuổi theo nhiều thứ mà lòng vẫn đói: sự nhân-từ của Chúa buổi sáng đã có thể làm ta thỏa dạ, tối nay hãy buông xuống mọi điều đã đuổi theo và chưa đuổi kịp, yên nhiên mà ngủ. Kinh Thánh: Thi-thiên 90:14 (Bản Truyền Thống 1925)</description>
