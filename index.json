@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-11",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5065,6 +5065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-11",
+     "title": "《美国百指日报》2026-12-11｜SOFR跳到4.15%是加息传导不是资金荒，逆回购单日增至26.45亿美元",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-11｜SOFR跳到4.15%是加息传导不是资金荒，逆回购单日增至26.45亿美元",
+     "audio": "content/fred-am/2026-12-11/audio.mp3",
+     "page": "content/fred-am/2026-12-11/index.md",
+     "duration_sec": 341,
+     "duration": "5:41",
+     "video_url": "https://www.youtube.com/watch?v=E8rbIFubRzQ",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=E8rbIFubRzQ"
+     }
+    },
+    {
      "date": "2026-12-10",
      "title": "《美国百指日报》2026-12-10｜11月通胀同比3.7%符合预期，汽油大跌压低月率、核心仍黏2.9%",
      "scripture": "",
@@ -5801,7 +5817,7 @@
      }
     }
    ],
-   "count": 46,
+   "count": 47,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -9323,7 +9339,7 @@
      }
     }
    ],
-   "count": 84,
+   "count": 85,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"

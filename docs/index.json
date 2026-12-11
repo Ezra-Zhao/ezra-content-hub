@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-11",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5065,6 +5065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-11",
+     "title": "《美国百指日报》2026-12-11｜SOFR跳到4.15%是加息传导不是资金荒，逆回购单日增至26.45亿美元",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-11｜SOFR跳到4.15%是加息传导不是资金荒，逆回购单日增至26.45亿美元",
+     "audio": "content/fred-am/2026-12-11/audio.mp3",
+     "page": "content/fred-am/2026-12-11/index.md",
+     "duration_sec": 341,
+     "duration": "5:41",
+     "video_url": "https://www.youtube.com/watch?v=E8rbIFubRzQ",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=E8rbIFubRzQ"
+     }
+    },
+    {
      "date": "2026-12-10",
      "title": "《美国百指日报》2026-12-10｜11月通胀同比3.7%符合预期，汽油大跌压低月率、核心仍黏2.9%",
      "scripture": "",
@@ -5801,7 +5817,7 @@
      }
     }
    ],
-   "count": 46,
+   "count": 47,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7963,6 +7979,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-11",
+     "title": "硅谷科技日报｜12月11日：八小时录音，一口气转成文字",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月11日，星期五。头条：八小时录音，一口气转成文字。",
+     "audio": "content/silicon-valley/2026-12-11/audio.mp3",
+     "page": "content/silicon-valley/2026-12-11/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "https://www.youtube.com/watch?v=t1O6_wDt1e4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=t1O6_wDt1e4"
+     }
+    },
+    {
      "date": "2026-12-10",
      "title": "硅谷科技日报｜12月10日：查资料的本子，幻觉少了九成多",
      "scripture": "",
@@ -9307,7 +9339,7 @@
      }
     }
    ],
-   "count": 84,
+   "count": 85,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10331,7 +10363,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 28,
+   "count": 29,
    "related": [
     "news-am",
     "news-pm",
@@ -10342,6 +10374,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-10",
+     "title": "《弹古论今》12月10日｜认了转运，立约自缚：黄仁勋改口与商鞅徙木立信",
+     "scripture": "",
+     "theme": "黄仁勋三度赴会首次承认芯片转运、提出保留所有权的合规新模式，议员斥反情报灾难。对照商鞅徙木立信：先认前账、自缚设计、可验证兑付。开工对账四条全应验，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-10/audio.mp3",
+     "page": "content/history-rhymes/2026-12-10/index.md",
+     "duration_sec": 967,
+     "duration": "16:07",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-09",
      "title": "《弹古论今》12月9日｜先认账，再交表：英伟达季度报告与轮台罪己诏",
