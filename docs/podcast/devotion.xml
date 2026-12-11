@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 01:49:44 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:40:53 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 不被丢弃｜希伯来书13:5：我总不撇下你，也不丢弃你｜睡前灵修</title>
+      <description>希伯来书13:5：人会变、所有的会变，主的应许不变——他总不撇下你，也不丢弃你；以他为足，安心睡去，讲解与祷告均为原创。 经文：希伯来书 13:5（和合本）</description>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-11</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-11/audio.mp3" length="1931433" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 午间重新得力｜以赛亚书40:29：疲乏的，他赐能力｜午间灵修</title>
       <description>以赛亚书40:29：疲乏的，他赐能力；软弱的，他加力量——周五中午一周快走到头，上午已经疲乏；永在的神并不疲乏，也不困倦，他不是挤我们剩下的力气，而是把自己的能力加进来；讲解与祷告均为原创。 经文：以赛亚书 40:29（和合本）</description>
       <pubDate>Fri, 11 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-11</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-11/audio.mp3" length="1109699" type="audio/mpeg"/>
       <itunes:duration>2:19</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 伤心时｜诗篇34:18：耶和华靠近伤心的人，拯救灵性痛悔的人｜晨起读经</title>
+      <description>诗篇34:18：人伤心时常以为神离得远——经上说正相反，耶和华靠近伤心的人、拯救灵性痛悔的人，讲解与祷告均为原创。 经文：诗篇 34:18（和合本）</description>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-11</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-11/audio.mp3" length="2379485" type="audio/mpeg"/>
+      <itunes:duration>2:29</itunes:duration>
     </item>
     <item>
       <title>[PM] 安然安息｜诗篇90:14：求你使我们早早饱得你的慈爱，好叫我们一生一世欢呼喜乐｜睡前灵修</title>
