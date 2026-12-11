@@ -4275,6 +4275,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-10",
+     "title": "美股盘后小结 12月10日：鹰派加息次日三大指数全线大跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月10日。周四三大指数全线大跌，标普五百指数跌近百分之三，鹰派加息次日市场大幅走低。",
+     "audio": "content/stocks-pm/2026-12-10/audio.mp3",
+     "page": "content/stocks-pm/2026-12-10/index.md",
+     "duration_sec": 71,
+     "duration": "1:11",
+     "video_url": "https://www.youtube.com/watch?v=sE7fv4KBOKM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=sE7fv4KBOKM"
+     }
+    },
+    {
      "date": "2026-12-09",
      "title": "美股盘后小结 12月9日：美联储全票加息+三大指数全线收跌",
      "scripture": "",
@@ -4995,7 +5011,7 @@
      }
     }
    ],
-   "count": 45,
+   "count": 46,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -6629,6 +6645,22 @@
      }
     },
     {
+     "date": "2026-12-10",
+     "title": "长寿前沿日报·晚间版｜12月10日：骨髓瘤双抗药十八个月估计数据落地，无进展生存近七成对不到三成",
+     "scripture": "",
+     "theme": "本期：替妥单抗MajesTEC-9试验估计18个月无进展生存率69.8%对26.9%、总生存率79.2%对68.6%，审评比目标日期提前1个月、结果已在《新英格兰医学杂志》发表（日间版已报批准本身）；美国儿科学会12月9日指引，6到11个月婴儿前往美国麻疹暴发地区旅行应提供一剂提前的麻疹腮腺炎风疹疫苗、该剂不计入常规程序；州与领地流行病学家委员会12月7日通过首个全国统一麻疹相关死亡定义，各州报告17例死亡、疾控中心列12例，差在定义与复核口径；《自然·衰老》软骨研究为细胞加小鼠临床前证据，未在人体测试治疗。",
+     "audio": "content/longevity/2026-12-10-pm/audio.mp3",
+     "page": "content/longevity/2026-12-10-pm/index.md",
+     "duration_sec": 101,
+     "duration": "1:41",
+     "video_url": "https://www.youtube.com/watch?v=AIidxFGSZEE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AIidxFGSZEE"
+     }
+    },
+    {
      "date": "2026-12-09",
      "title": "长寿前沿日报｜12月9日：老花多焦点隐形眼镜获批，企业称初次验配成功率达98%",
      "scripture": "",
@@ -7861,7 +7893,7 @@
      }
     }
    ],
-   "count": 78,
+   "count": 79,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -7896,6 +7928,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=OhgDQTqFm1k"
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": "硅谷科技日报·晚间版｜12月10日：一亿五千万条预测，画出细胞的接线图",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月10日，星期四。头条：一亿五千万条预测，画出细胞的接线图。",
+     "audio": "content/silicon-valley/2026-12-10-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-10-pm/index.md",
+     "duration_sec": 101,
+     "duration": "1:41",
+     "video_url": "https://www.youtube.com/watch?v=rQn9RhwAPVU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=rQn9RhwAPVU"
      }
     },
     {
@@ -9211,7 +9259,7 @@
      }
     }
    ],
-   "count": 83,
+   "count": 84,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -9246,6 +9294,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=hP_T2sVtnzo"
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "title": "移民政策速报·晚间版｜2026年12月10日：七国家庭团聚假释项目终止，12月11日生效",
+     "scripture": "",
+     "theme": "这里是移民政策速报晚间版。今天是二零二六年十二月十日，星期四。本期主打：国土安全部终止七国家庭团聚假释项目，十二月十一日生效。",
+     "audio": "content/immigration/2026-12-10-pm/audio.mp3",
+     "page": "content/immigration/2026-12-10-pm/index.md",
+     "duration_sec": 94,
+     "duration": "1:34",
+     "video_url": "https://www.youtube.com/watch?v=_qM7ByDLNP8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=_qM7ByDLNP8"
      }
     },
     {
@@ -9889,7 +9953,7 @@
      }
     }
    ],
-   "count": 41,
+   "count": 42,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
