@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-12",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-12",
+     "title": "新闻矩阵｜12月12日早间版：参院八十二比十四避免停摆，特普通话定新年停火，芯片股领涨反弹",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月12日早间版：参院八十二比十四避免停摆，特普通话定新年停火，芯片股领涨反弹",
+     "audio": "content/news-am/2026-12-12/audio.mp3",
+     "page": "content/news-am/2026-12-12/index.md",
+     "duration_sec": 292,
+     "duration": "4:52",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-11",
      "title": "新闻矩阵｜12月11日早间版：参院今日表决众院拨款案午夜大限在即，基辅市中心汽车爆炸四人死亡，习近平将赴迈阿密出席二十国集团峰会",
      "scripture": "",
@@ -3673,7 +3689,7 @@
      }
     }
    ],
-   "count": 37,
+   "count": 39,
    "related": [
     "fred-am",
     "fred-pm",
