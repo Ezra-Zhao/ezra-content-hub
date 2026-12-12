@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 01:42:56 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:47:14 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 哭泣只住一夜｜诗篇30:5：一宿虽然有哭泣，早晨便必欢呼｜睡前灵修</title>
+      <description>诗篇30:5：他的怒气不过是转眼之间，他的恩典乃是一生之久——哭泣只寄住一宿，早晨便必欢呼，讲解与祷告均为原创。 经文：诗篇 30:5（和合本）</description>
+      <pubDate>Sat, 12 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-12</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-12/audio.mp3" length="2110319" type="audio/mpeg"/>
+      <itunes:duration>2:12</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 忙中安息｜马可福音6:31：你们来，同我去歇一歇｜午间灵修</title>
       <description>马可福音6:31：你们来，同我暗暗地到旷野地方去歇一歇——周六中午一周忙完，门徒忙到连吃饭也没有工夫，主不责备、不加任务，先邀请人同他退到旷野歇一歇；讲解与祷告均为原创。 经文：马可福音 6:31（和合本）</description>
       <pubDate>Sat, 12 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-12</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-12/audio.mp3" length="1202486" type="audio/mpeg"/>
       <itunes:duration>2:30</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不要怕｜以赛亚书43:2：你从水中经过，我必与你同在｜晨起读经</title>
+      <description>以赛亚书43:2：神没有应许不经过水火，却应许经过时与你同在——水必不漫过你，火焰也不着在你身上，讲解与祷告均为原创。 经文：以赛亚书 43:2（和合本）</description>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-12</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-12/audio.mp3" length="2429222" type="audio/mpeg"/>
+      <itunes:duration>2:32</itunes:duration>
     </item>
     <item>
       <title>[PM] 不被丢弃｜希伯来书13:5：我总不撇下你，也不丢弃你｜睡前灵修</title>
