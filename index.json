@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-12",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5113,6 +5113,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-12",
+     "title": "《美国百指日报》2026-12-12｜逆回购跳增只停一天就回落，周五反弹没收回全周跌幅",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-12｜逆回购跳增只停一天就回落，周五反弹没收回全周跌幅",
+     "audio": "content/fred-am/2026-12-12/audio.mp3",
+     "page": "content/fred-am/2026-12-12/index.md",
+     "duration_sec": 357,
+     "duration": "5:57",
+     "video_url": "https://www.youtube.com/watch?v=DkPryyeUEgE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=DkPryyeUEgE"
+     }
+    },
+    {
      "date": "2026-12-11",
      "title": "《美国百指日报》2026-12-11｜SOFR跳到4.15%是加息传导不是资金荒，逆回购单日增至26.45亿美元",
      "scripture": "",
@@ -5865,7 +5881,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 48,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
