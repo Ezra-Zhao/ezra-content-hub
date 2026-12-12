@@ -7,7 +7,7 @@
     <language>vi</language>
     <description>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 12:04:25 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:07:07 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</itunes:summary>
     <itunes:keywords>tĩnh nguyện hằng ngày,đọc kinh thánh,cầu nguyện,kinh thánh,tĩnh nguyện buổi sáng,tĩnh nguyện buổi tối,đức tin cơ đốc,suy ngẫm</itunes:keywords>
@@ -21,6 +21,22 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Sự Khóc-Lóc Đến Trọ Ban Đêm, Buổi Sáng Bèn Có Sự Vui-Mừng</title>
+      <description>Khóc-lóc chỉ là khách trọ một đêm, ơn của Chúa mới là điều ở lại trọn một đời: tối nay hãy giao nước mắt cho Ngài và yên nghỉ chờ buổi sáng. Kinh Thánh: Thi-thiên 30:5 (Bản Truyền Thống 1925)</description>
+      <pubDate>Sat, 12 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-vi-2026-12-12</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-vi/2026-12-12/audio.mp3" length="1808553" type="audio/mpeg"/>
+      <itunes:duration>1:53</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Ta Sẽ Ở Cùng Ngươi Khi Vượt Qua Các Dòng Nước</title>
+      <description>Khó khăn có giới hạn, còn tay của Chúa không có giới hạn: Ngài không hứa ta sẽ không qua nước lửa, Ngài hứa khi đi qua, Ngài ở cùng ta. Kinh Thánh: Ê-sai 43:2 (Bản Truyền Thống 1925)</description>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-vi-2026-12-12</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-vi/2026-12-12/audio.mp3" length="2198927" type="audio/mpeg"/>
+      <itunes:duration>2:17</itunes:duration>
+    </item>
     <item>
       <title>[PM] Ta Sẽ Chẳng Lìa Ngươi Đâu, Chẳng Bỏ Ngươi Đâu</title>
       <description>Biết đủ không phải vì chúng ta có nhiều, mà vì Đấng không bỏ rơi chúng ta vẫn luôn ở đó: tối nay hãy buông xuống mọi việc chưa xong và yên nghỉ trong lời hứa của Ngài. Kinh Thánh: Hê-bơ-rơ 13:5 (Bản Truyền Thống 1925)</description>
