@@ -10443,7 +10443,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 29,
+   "count": 30,
    "related": [
     "news-am",
     "news-pm",
@@ -10454,6 +10454,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-11",
+     "title": "《弹古论今》12月11日｜到期日过关，临时成常：瘦身拨款与厘金七十八年",
+     "scripture": "",
+     "theme": "参院到期日压哨通过瘦身临时拨款、政府供养至明年3月19日，正式拨款法案过半无文本。对照清代厘金：1853年应急试办、值百抽一，议裁数十年未果，1931年靠替代财源才裁撤——临时只被替代杀死。两条预判记信号待对账，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-11/audio.mp3",
+     "page": "content/history-rhymes/2026-12-11/index.md",
+     "duration_sec": 830,
+     "duration": "13:50",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-10",
      "title": "《弹古论今》12月10日｜认了转运，立约自缚：黄仁勋改口与商鞅徙木立信",
