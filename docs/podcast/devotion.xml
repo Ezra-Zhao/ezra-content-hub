@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 10:40:53 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:42:56 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[NOON] 忙中安息｜马可福音6:31：你们来，同我去歇一歇｜午间灵修</title>
+      <description>马可福音6:31：你们来，同我暗暗地到旷野地方去歇一歇——周六中午一周忙完，门徒忙到连吃饭也没有工夫，主不责备、不加任务，先邀请人同他退到旷野歇一歇；讲解与祷告均为原创。 经文：马可福音 6:31（和合本）</description>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-2026-12-12</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-12/audio.mp3" length="1202486" type="audio/mpeg"/>
+      <itunes:duration>2:30</itunes:duration>
+    </item>
     <item>
       <title>[PM] 不被丢弃｜希伯来书13:5：我总不撇下你，也不丢弃你｜睡前灵修</title>
       <description>希伯来书13:5：人会变、所有的会变，主的应许不变——他总不撇下你，也不丢弃你；以他为足，安心睡去，讲解与祷告均为原创。 经文：希伯来书 13:5（和合本）</description>
