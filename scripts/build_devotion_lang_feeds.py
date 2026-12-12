@@ -69,6 +69,9 @@ def main():
         out = os.path.join(ROOT, "docs", "podcast", fname)
         old = open(out, encoding="utf-8").read()
         head = old.split("    <item>")[0]
+        # 防复发（2026-12-12 巡检修复）：无 item 的手建初始 feed 其 head 会带
+        # 尾部 </channel></rss>，直接拼 items 会生成根元素后杂质、XML 不合法。
+        head = re.sub(r"\s*</channel>\s*</rss>\s*$", "\n", head)
         head = re.sub(
             r"<lastBuildDate>.*?</lastBuildDate>",
             "<lastBuildDate>" + format_datetime(datetime.now(PDT)) + "</lastBuildDate>",
