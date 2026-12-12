@@ -11200,8 +11200,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 46,
+   "count": 47,
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "今晚海湾大桥双向各只剩两条车道，持续12小时",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-12-bay-bridge-night-closure.md",
+     "page": "articles/baylocal/2026-12-12-bay-bridge-night-closure.html"
+    },
     {
      "date": "2026-12-11",
      "title": "寒冷天气提示今晚生效，圣何塞连冻两个晚上",
