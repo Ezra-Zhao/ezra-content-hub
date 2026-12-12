@@ -6773,6 +6773,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-12",
+     "title": "长寿前沿日报｜12月12日：口服GLP-1糖尿病药获批，头对头试验糖化降1.9个百分点",
+     "scripture": "",
+     "theme": "本期：FDA 12月11日批准礼来Foundayo（orforglipron）每日一次口服GLP-1用于成人2型糖尿病，ACHIEVE三期项目5项试验6000多人，头对头52周1698人糖化降1.7和1.9个百分点对口服司美格鲁肽1.2和1.5个百分点、体重降8.2%对5.3%（企业公告口径）。快讯：FDA同日批准Kindosys为原发性丙酮酸脱氢酶复合体缺乏症首个治疗，与自然病史匹配对照比3.5年死亡风险约低83%。轮换位：《JAMA网络开放》队列3973名60岁以上老人随访最长约12年，作息紊乱、活动少、睡眠差者失智风险近两倍，观察性研究。",
+     "audio": "content/longevity/2026-12-12/audio.mp3",
+     "page": "content/longevity/2026-12-12/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "https://www.youtube.com/watch?v=mcwLgcvQVDM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=mcwLgcvQVDM"
+     }
+    },
+    {
      "date": "2026-12-11",
      "title": "长寿前沿日报｜12月11日：骨髓瘤另一款双抗联合获批，进展风险比0.28",
      "scripture": "",
@@ -8069,7 +8085,7 @@
      }
     }
    ],
-   "count": 81,
+   "count": 82,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
