@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-13",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5145,6 +5145,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-13",
+     "title": "《美国百指日报》2026-12-13｜衰退概率跳升先看口径，周日截面静待下周二生产者价格",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-13｜衰退概率跳升先看口径，周日截面静待下周二生产者价格",
+     "audio": "content/fred-am/2026-12-13/audio.mp3",
+     "page": "content/fred-am/2026-12-13/index.md",
+     "duration_sec": 351,
+     "duration": "5:51",
+     "video_url": "https://www.youtube.com/watch?v=KYap6rMPI4o",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=KYap6rMPI4o"
+     }
+    },
+    {
      "date": "2026-12-12",
      "title": "《美国百指日报》2026-12-12｜逆回购跳增只停一天就回落，周五反弹没收回全周跌幅",
      "scripture": "",
@@ -5913,7 +5929,7 @@
      }
     }
    ],
-   "count": 48,
+   "count": 49,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
