@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 20:33:04 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:18:22 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月13日：电网堵车，模型毫秒级疏通</title>
+      <description>这里是《硅谷科技日报》。今天是2026年12月13日，星期日。头条：电网堵车，模型毫秒级疏通。</description>
+      <pubDate>Sun, 13 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-13</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-13/audio.mp3" length="992462" type="audio/mpeg"/>
+      <itunes:duration>2:04</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月12日：安全报告给新旗舰定了最高风险档</title>
       <description>昨晚上线的新旗舰，今天的安全报告更值得看：OpenAI把它的网络安全能力定在自家框架最高档，利用已公开浏览器漏洞的内部测试成功率从上一代的60%升到90%，而它抵挡提示注入反而退步了。</description>

@@ -8155,6 +8155,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-13",
+     "title": "硅谷科技日报｜12月13日：电网堵车，模型毫秒级疏通",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月13日，星期日。头条：电网堵车，模型毫秒级疏通。",
+     "audio": "content/silicon-valley/2026-12-13/audio.mp3",
+     "page": "content/silicon-valley/2026-12-13/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=VdWa_FemtLY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=VdWa_FemtLY"
+     }
+    },
+    {
      "date": "2026-12-12",
      "title": "硅谷科技日报｜12月12日：三周找出146个漏洞",
      "scripture": "",
@@ -9563,7 +9579,7 @@
      }
     }
    ],
-   "count": 88,
+   "count": 89,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
