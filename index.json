@@ -8108,6 +8108,22 @@
    "episodes": [
     {
      "date": "2026-12-12",
+     "title": "硅谷科技日报·晚间版｜12月12日：安全报告给新旗舰定了最高风险档",
+     "scripture": "",
+     "theme": "昨晚上线的新旗舰，今天的安全报告更值得看：OpenAI把它的网络安全能力定在自家框架最高档，利用已公开浏览器漏洞的内部测试成功率从上一代的60%升到90%，而它抵挡提示注入反而退步了。",
+     "audio": "content/silicon-valley/2026-12-12-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-12-pm/index.md",
+     "duration_sec": 105,
+     "duration": "1:45",
+     "video_url": "https://www.youtube.com/watch?v=YfkM-aUvw78",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=YfkM-aUvw78"
+     }
+    },
+    {
+     "date": "2026-12-12",
      "title": "硅谷科技日报｜12月12日：三周找出146个漏洞",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月12日，星期六。头条：三周找出146个漏洞。",
