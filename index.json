@@ -5903,6 +5903,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-12",
+     "title": "美国百指日报·晚间速报｜12月12日：周六无新数据休市，逆回购一日回落，全周跌幅待PPI检验",
+     "scripture": "",
+     "theme": "> 周六无新数据、美股休市：隔夜逆回购由2.645降到0.376（十亿美元）一日回落，昨天「走廊重置临时停放」的判断被印证；全周三大指数仍跌2.48%到3.48%，下周二生产者价格是第一份新检验。",
+     "audio": "content/fred-pm/2026-12-12/audio.mp3",
+     "page": "content/fred-pm/2026-12-12/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=T3HJsiy1MhE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=T3HJsiy1MhE"
+     }
+    },
+    {
      "date": "2026-12-11",
      "title": "美国百指日报·晚间速报｜12月11日：信心回升到55.7通胀预期降温，纳指反弹1.09%芯片领涨",
      "scripture": "",
@@ -6751,7 +6767,7 @@
      }
     }
    ],
-   "count": 53,
+   "count": 54,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6774,22 +6790,6 @@
    "episodes": [
     {
      "date": "2026-12-12",
-     "title": "长寿前沿日报·晚间版｜12月12日：麻疹一周涨885例，确诊7828例",
-     "scripture": "",
-     "theme": "本期：疾控中心12月11日仪表盘显示截至12月10日全美2026年确诊麻疹7828例、较上一周多885例（涨幅12.7%）、住院847例约占11%、44起新暴发约96%病例与暴发相关，幼儿园两剂接种率92.4%、约28万名幼儿园儿童处于风险中；礼来口服降糖药Foundayo上市渠道与甲状腺肿瘤黑框警告后续（企业公告口径）；《动脉粥样硬化》遗传学分析408788人，低密度脂蛋白胆固醇与收缩压遗传偏高者全因失智风险比值比1.12与1.14，提示关联、不等于因果。",
-     "audio": "content/longevity/2026-12-12-pm/audio.mp3",
-     "page": "content/longevity/2026-12-12-pm/index.md",
-     "duration_sec": 109,
-     "duration": "1:49",
-     "video_url": "https://www.youtube.com/watch?v=61DDMe-LRck",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=61DDMe-LRck"
-     }
-    },
-    {
-     "date": "2026-12-12",
      "title": "长寿前沿日报｜12月12日：口服GLP-1糖尿病药获批，头对头试验糖化降1.9个百分点",
      "scripture": "",
      "theme": "本期：FDA 12月11日批准礼来Foundayo（orforglipron）每日一次口服GLP-1用于成人2型糖尿病，ACHIEVE三期项目5项试验6000多人，头对头52周1698人糖化降1.7和1.9个百分点对口服司美格鲁肽1.2和1.5个百分点、体重降8.2%对5.3%（企业公告口径）。快讯：FDA同日批准Kindosys为原发性丙酮酸脱氢酶复合体缺乏症首个治疗，与自然病史匹配对照比3.5年死亡风险约低83%。轮换位：《JAMA网络开放》队列3973名60岁以上老人随访最长约12年，作息紊乱、活动少、睡眠差者失智风险近两倍，观察性研究。",
@@ -6802,6 +6802,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=mcwLgcvQVDM"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "title": "长寿前沿日报·晚间版｜12月12日：麻疹一周涨885例，确诊7828例",
+     "scripture": "",
+     "theme": "本期：疾控中心12月11日仪表盘显示截至12月10日全美2026年确诊麻疹7828例、较上一周多885例（涨幅12.7%）、住院847例约占11%、44起新暴发约96%病例与暴发相关，幼儿园两剂接种率92.4%低于95%门槛、约28万名幼儿园儿童处于风险中；礼来口服降糖药Foundayo上市渠道与甲状腺肿瘤黑框警告后续（企业公告口径）；《动脉粥样硬化》遗传学分析408788人，低密度脂蛋白胆固醇与收缩压遗传偏高者全因失智风险比值比1.12与1.14，提示关联、不等于因果。",
+     "audio": "content/longevity/2026-12-12-pm/audio.mp3",
+     "page": "content/longevity/2026-12-12-pm/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=61DDMe-LRck",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=61DDMe-LRck"
      }
     },
     {
@@ -8124,22 +8140,6 @@
    "episodes": [
     {
      "date": "2026-12-12",
-     "title": "硅谷科技日报·晚间版｜12月12日：安全报告给新旗舰定了最高风险档",
-     "scripture": "",
-     "theme": "昨晚上线的新旗舰，今天的安全报告更值得看：OpenAI把它的网络安全能力定在自家框架最高档，利用已公开浏览器漏洞的内部测试成功率从上一代的60%升到90%，而它抵挡提示注入反而退步了。",
-     "audio": "content/silicon-valley/2026-12-12-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-12-pm/index.md",
-     "duration_sec": 105,
-     "duration": "1:45",
-     "video_url": "https://www.youtube.com/watch?v=YfkM-aUvw78",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=YfkM-aUvw78"
-     }
-    },
-    {
-     "date": "2026-12-12",
      "title": "硅谷科技日报｜12月12日：三周找出146个漏洞",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月12日，星期六。头条：三周找出146个漏洞。",
@@ -8152,6 +8152,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=fclTcsP9sXI"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "title": "硅谷科技日报·晚间版｜12月12日：安全报告给新旗舰定了最高风险档",
+     "scripture": "",
+     "theme": "昨晚上线的新旗舰，今天的安全报告更值得看：OpenAI把它的网络安全能力定在自家框架最高档，利用已公开浏览器漏洞的内部测试成功率从上一代的60%升到90%，而它抵挡提示注入反而退步了。",
+     "audio": "content/silicon-valley/2026-12-12-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-12-pm/index.md",
+     "duration_sec": 105,
+     "duration": "1:45",
+     "video_url": "https://www.youtube.com/watch?v=YfkM-aUvw78",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=YfkM-aUvw78"
      }
     },
     {
@@ -9531,7 +9547,7 @@
      }
     }
    ],
-   "count": 87,
+   "count": 88,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10241,7 +10257,7 @@
      }
     }
    ],
-   "count": 42,
+   "count": 43,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
