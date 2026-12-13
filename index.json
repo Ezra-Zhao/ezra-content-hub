@@ -10587,7 +10587,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 30,
+   "count": 31,
    "related": [
     "news-am",
     "news-pm",
@@ -10598,6 +10598,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-12",
+     "title": "《弹古论今》12月12日｜三天又三天：节日停火、等额换俘与一九四六年停战协定",
+     "scripture": "",
+     "theme": "特朗普宣布普京同意两段节日停火、3404人等额换俘定格，同日基辅将军被炸。对照1946年国共停战协定：例外口子架空文本、不到半年全面内战——停火寿命不看宣布声势，看核心争议、例外与监督。三条预判对账应验，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-12/audio.mp3",
+     "page": "content/history-rhymes/2026-12-12/index.md",
+     "duration_sec": 947,
+     "duration": "15:47",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-11",
      "title": "《弹古论今》12月11日｜到期日过关，临时成常：瘦身拨款与厘金七十八年",
