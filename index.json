@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "programs": [
   {
    "id": "devotion-am",
@@ -8250,6 +8250,22 @@
    "desc": "硅谷科技动态速报：AI 与科技公司最新进展。",
    "category": "科技",
    "episodes": [
+    {
+     "date": "2026-12-14",
+     "title": "硅谷科技日报｜12月14日：上市一个月，进纳斯达克100",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月14日，星期一。头条：上市一个月，进纳斯达克100。",
+     "audio": "content/silicon-valley/2026-12-14/audio.mp3",
+     "page": "content/silicon-valley/2026-12-14/index.md",
+     "duration_sec": 119,
+     "duration": "1:59",
+     "video_url": "https://www.youtube.com/watch?v=bTP3NqfVpns",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=bTP3NqfVpns"
+     }
+    },
     {
      "date": "2026-12-13",
      "title": "硅谷科技日报｜12月13日：电网堵车，模型毫秒级疏通",
