@@ -11504,8 +11504,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 48,
+   "count": 49,
    "items": [
+    {
+     "date": "2026-12-14",
+     "title": "圣何塞34台测速摄像头今天起寄警告，超速10英里以上触发",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-14-speed-cameras-warnings-start.md",
+     "page": "articles/baylocal/2026-12-14-speed-cameras-warnings-start.html"
+    },
     {
      "date": "2026-12-13",
      "title": "海湾大桥双向各只剩两条车道，封闭到今天上午11点",
