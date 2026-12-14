@@ -6838,6 +6838,22 @@
    "episodes": [
     {
      "date": "2026-12-13",
+     "title": "长寿前沿日报·晚间版｜12月13日：长效针剂六周打一次获批，同类首款",
+     "scripture": "",
+     "theme": "本期：绿叶制药12月13日宣布，FDA批准ERZOFRI（棕榈酸帕利哌酮）补充申请，新增351毫克、每六周一次维持方案，用于成人精神分裂症与分裂情感性障碍，企业称美国首款且唯一同类六周维持长效针剂；说明书称依据暴露模拟、与每月234毫克相近，带黑框警告；荟萃分析合并9项随机试验中8项、共1675人，生活方式干预对三类表观遗传年龄时钟均无统计显著效果，证据确定性低到极低；《iScience》研究给18月龄小鼠喂酶抑制剂，平均生存28个月对24个月、约多17%，每组26只，仅小鼠证据、人体未测。",
+     "audio": "content/longevity/2026-12-13-pm/audio.mp3",
+     "page": "content/longevity/2026-12-13-pm/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=OchBXFzViuk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=OchBXFzViuk"
+     }
+    },
+    {
+     "date": "2026-12-13",
      "title": "长寿前沿日报｜12月13日：GLP-1药在智力障碍人群中关联更低死亡，风险比0.42与0.22",
      "scripture": "",
      "theme": "本期：《Global Challenges》2026年12月目标试验模拟（TriNetX真实世界数据，PMID 43180812）：智力障碍合并肥胖无2型糖尿病组随访2年全因死亡风险比0.42（95%CI 0.26–0.68）、绝对风险差-1.8%，智力障碍合并2型糖尿病组随访3年风险比0.22（0.13–0.39）、绝对风险差-5.2%；两组视网膜病变风险更高，观察性、不等于因果，仍需前瞻性试验确认。快讯：《European Geriatric Medicine》系统综述纳入10项研究，肌肉质量较差的60岁以上老人跌倒更多，尚不能定论。轮换位：《PNAS》5xFAD模型小鼠外周病毒感染后淀粉样斑块负担下降，仅小鼠证据、不是人体结论。",
@@ -8181,7 +8197,7 @@
      }
     }
    ],
-   "count": 84,
+   "count": 85,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
