@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-14",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5177,6 +5177,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-14",
+     "title": "《美国百指日报》2026-12-14｜今日无大数先看资金面，隔夜融资利率回落静待明日生产者价格",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-14｜今日无大数先看资金面，隔夜融资利率回落静待明日生产者价格",
+     "audio": "content/fred-am/2026-12-14/audio.mp3",
+     "page": "content/fred-am/2026-12-14/index.md",
+     "duration_sec": 364,
+     "duration": "6:04",
+     "video_url": "https://www.youtube.com/watch?v=lZ1Mg9npvdI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=lZ1Mg9npvdI"
+     }
+    },
+    {
      "date": "2026-12-13",
      "title": "《美国百指日报》2026-12-13｜衰退概率跳升先看口径，周日截面静待下周二生产者价格",
      "scripture": "",
@@ -5961,7 +5977,7 @@
      }
     }
    ],
-   "count": 49,
+   "count": 50,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8267,6 +8283,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-14",
+     "title": "硅谷科技日报｜12月14日：上市一个月，进纳斯达克100",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月14日，星期一。头条：上市一个月，进纳斯达克100。",
+     "audio": "content/silicon-valley/2026-12-14/audio.mp3",
+     "page": "content/silicon-valley/2026-12-14/index.md",
+     "duration_sec": 119,
+     "duration": "1:59",
+     "video_url": "https://www.youtube.com/watch?v=bTP3NqfVpns",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=bTP3NqfVpns"
+     }
+    },
+    {
      "date": "2026-12-13",
      "title": "硅谷科技日报｜12月13日：电网堵车，模型毫秒级疏通",
      "scripture": "",
@@ -9707,7 +9739,7 @@
      }
     }
    ],
-   "count": 90,
+   "count": 91,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10763,7 +10795,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 31,
+   "count": 32,
    "related": [
     "news-am",
     "news-pm",
@@ -10774,6 +10806,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-13",
+     "title": "《弹古论今》12月13日｜钱袋子拴枪杆子：否决威胁、拨款限制与泾原兵变",
+     "scripture": "",
+     "theme": "特朗普扬言否决带伊朗动武资金限制的国防授权法案（1.15万亿美元），国会以拨款权拴总司令。对照783年泾原兵变：一顿粗饭断了军心、德宗奔奉天、宦官掌兵百年——军费阀门决定战争边界。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-13/audio.mp3",
+     "page": "content/history-rhymes/2026-12-13/index.md",
+     "duration_sec": 722,
+     "duration": "12:02",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-12",
      "title": "《弹古论今》12月12日｜三天又三天：节日停火、等额换俘与一九四六年停战协定",
