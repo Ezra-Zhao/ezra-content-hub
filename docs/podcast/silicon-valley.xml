@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 14:30:36 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:49:52 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月13日：227位密码学家联名，要求给防御者开门</title>
+      <description>两家大厂收紧用模型研究破密码的口子，227位密码学家联名回敬：只拦防御者，等于把优势让给攻击者——他们要的不是无条件开放，而是一条受严密保障的通道。</description>
+      <pubDate>Sun, 13 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-13-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-13-pm/audio.mp3" length="853072" type="audio/mpeg"/>
+      <itunes:duration>1:47</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报｜12月13日：电网堵车，模型毫秒级疏通</title>
       <description>这里是《硅谷科技日报》。今天是2026年12月13日，星期日。头条：电网堵车，模型毫秒级疏通。</description>

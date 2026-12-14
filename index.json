@@ -8204,6 +8204,22 @@
    "episodes": [
     {
      "date": "2026-12-13",
+     "title": "硅谷科技日报·晚间版｜12月13日：227位密码学家联名，要求给防御者开门",
+     "scripture": "",
+     "theme": "两家大厂收紧用模型研究破密码的口子，227位密码学家联名回敬：只拦防御者，等于把优势让给攻击者——他们要的不是无条件开放，而是一条受严密保障的通道。",
+     "audio": "content/silicon-valley/2026-12-13-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-13-pm/index.md",
+     "duration_sec": 107,
+     "duration": "1:47",
+     "video_url": "https://www.youtube.com/watch?v=tyxF6gyKLbM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=tyxF6gyKLbM"
+     }
+    },
+    {
+     "date": "2026-12-13",
      "title": "硅谷科技日报｜12月13日：电网堵车，模型毫秒级疏通",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月13日，星期日。头条：电网堵车，模型毫秒级疏通。",
