@@ -5951,6 +5951,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-13",
+     "title": "美国百指日报·晚间速报｜12月13日：周日无新数据休市，衰退概率跳升是口径不是警报，明日仍无大数",
+     "scripture": "",
+     "theme": "> 周日无新数据、美股休市：衰退概率由0.18%升到1.18%只是低基数放大、绝对水平仍低且数据滞后于12月新走廊，不是警报；明日周一仍无大数，后天生产者价格是第一份新检验。",
+     "audio": "content/fred-pm/2026-12-13/audio.mp3",
+     "page": "content/fred-pm/2026-12-13/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=Nj_32aFyioM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Nj_32aFyioM"
+     }
+    },
+    {
      "date": "2026-12-12",
      "title": "美国百指日报·晚间速报｜12月12日：周六无新数据休市，逆回购一日回落，全周跌幅待PPI检验",
      "scripture": "",
@@ -6815,7 +6831,7 @@
      }
     }
    ],
-   "count": 54,
+   "count": 55,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6850,6 +6866,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=ywXBVKZJvJY"
+     }
+    },
+    {
+     "date": "2026-12-13",
+     "title": "长寿前沿日报·晚间版｜12月13日：长效针剂六周打一次获批，同类首款",
+     "scripture": "",
+     "theme": "本期：绿叶制药12月13日宣布，FDA批准ERZOFRI（棕榈酸帕利哌酮）补充申请，新增351毫克、每六周一次维持方案，用于成人精神分裂症与分裂情感性障碍，企业称美国首款且唯一同类六周维持长效针剂；说明书称依据暴露模拟、与每月234毫克相近，带黑框警告；荟萃分析合并9项随机试验中8项、共1675人，生活方式干预对三类表观遗传年龄时钟均无统计显著效果，证据确定性低到极低；《iScience》研究给18月龄小鼠喂酶抑制剂，平均生存28个月对24个月、约多17%，每组26只，仅小鼠证据、人体未测。",
+     "audio": "content/longevity/2026-12-13-pm/audio.mp3",
+     "page": "content/longevity/2026-12-13-pm/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=OchBXFzViuk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=OchBXFzViuk"
      }
     },
     {
@@ -8181,7 +8213,7 @@
      }
     }
    ],
-   "count": 84,
+   "count": 85,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8216,6 +8248,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=VdWa_FemtLY"
+     }
+    },
+    {
+     "date": "2026-12-13",
+     "title": "硅谷科技日报·晚间版｜12月13日：227位密码学家联名，要求给防御者开门",
+     "scripture": "",
+     "theme": "两家大厂收紧用模型研究破密码的口子，227位密码学家联名回敬：只拦防御者，等于把优势让给攻击者——他们要的不是无条件开放，而是一条受严密保障的通道。",
+     "audio": "content/silicon-valley/2026-12-13-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-13-pm/index.md",
+     "duration_sec": 107,
+     "duration": "1:47",
+     "video_url": "https://www.youtube.com/watch?v=tyxF6gyKLbM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=tyxF6gyKLbM"
      }
     },
     {
@@ -9627,7 +9675,7 @@
      }
     }
    ],
-   "count": 89,
+   "count": 90,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
