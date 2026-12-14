@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 01:41:05 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:42:21 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 安然入睡｜箴言3:24：你躺下，必不惧怕；你躺卧，睡得香甜｜睡前灵修</title>
+      <description>箴言3:24：周一夜里心停不下来时听这句——专心仰赖耶和华的人，躺下必不惧怕，躺卧睡得香甜，讲解与祷告均为原创。 经文：箴言 3:24（和合本）</description>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-14</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-14/audio.mp3" length="2247410" type="audio/mpeg"/>
+      <itunes:duration>2:20</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 午间重新得力｜以赛亚书41:13：他必搀扶你的右手｜午间灵修</title>
       <description>以赛亚书41:13：神必搀扶你的右手，对你说不要害怕、我必帮助你——周一中午心里发慌时，被扶住的人脚步可以慢、心却可以稳；讲解与祷告均为原创。 经文：以赛亚书 41:13（和合本）</description>
       <pubDate>Mon, 14 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-14</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-14/audio.mp3" length="2365275" type="audio/mpeg"/>
       <itunes:duration>2:28</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不要惧怕｜申命记31:8：耶和华必在你前面行，他必与你同在｜晨起读经</title>
+      <description>申命记31:8：新一周出门前先听这句——耶和华必在你前面行，必与你同在，不撇下也不丢弃你，所以不要惧怕，也不要惊惶，讲解与祷告均为原创。 经文：申命记 31:8（和合本）</description>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-14</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-14/audio.mp3" length="2539146" type="audio/mpeg"/>
+      <itunes:duration>2:39</itunes:duration>
     </item>
     <item>
       <title>[PM] 重新开始｜耶利米哀歌3:22-23：每早晨，这都是新的｜睡前灵修</title>
