@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 08:52:00 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:18:00 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月14日：青少年中重度慢性手湿疹首个专门药膏获批，治疗成功率63%对25%</title>
+      <description>本期：LEO Pharma 12月14日公告，FDA批准delgocitinib（Anzupgo）药膏扩展用于12至17岁中重度慢性手湿疹青少年（外用激素疗效不足或不适宜），DELTA TEEN 16周随机双盲对照试验98人（74对24），第16周治疗成功63%对25%（标签口径）、严重度改善至少90%者72%对38%，用药组不良事件均为轻度或中度、两组无严重不良事件。快讯：《阿尔茨海默病杂志》基于5年血液检查历史用机器学习预测10年失智风险，队列504399人、最佳模型曲线下面积0.88，筛查工具研究、不是诊断结论。轮换位：《肠道微生物》Lamtor5与肠道菌研究，补充特定双歧杆菌或肌苷在小鼠模型中改善肠道干细胞再生，仅小鼠证据、不是人体结论。</description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-14</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-14/audio.mp3" length="936664" type="audio/mpeg"/>
+      <itunes:duration>1:57</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月13日：长效针剂六周打一次获批，同类首款</title>
       <description>本期：绿叶制药12月13日宣布，FDA批准ERZOFRI（棕榈酸帕利哌酮）补充申请，新增351毫克、每六周一次维持方案，用于成人精神分裂症与分裂情感性障碍，企业称美国首款且唯一同类六周维持长效针剂；说明书称依据暴露模拟、与每月234毫克相近，带黑框警告；荟萃分析合并9项随机试验中8项、共1675人，生活方式干预对三类表观遗传年龄时钟均无统计显著效果，证据确定性低到极低；《iScience》研究给18月龄小鼠喂酶抑制剂，平均生存28个月对24个月、约多17%，每组26只，仅小鼠证据、人体未测。</description>
