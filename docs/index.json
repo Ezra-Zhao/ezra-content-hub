@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-14",
+     "title": "新闻矩阵｜12月14日早间版：二十国集团峰会在多拉尔开幕特朗普今签越南贸易协议，甘肃会宁地震至少六十一人死亡，Meta三大平台全球故障",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月14日早间版：二十国集团峰会在多拉尔开幕特朗普今签越南贸易协议，甘肃会宁地震至少六十一人死亡，Meta三大平台全球故障",
+     "audio": "content/news-am/2026-12-14/audio.mp3",
+     "page": "content/news-am/2026-12-14/index.md",
+     "duration_sec": 272,
+     "duration": "4:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-13",
      "title": "新闻矩阵｜12月13日早间版：特朗普签署拨款法停摆解除，习近平启程赴迈阿密出席二十国集团峰会，克里姆林宫确认两段节日停火",
      "scripture": "",
@@ -3705,7 +3721,7 @@
      }
     }
    ],
-   "count": 40,
+   "count": 41,
    "related": [
     "fred-am",
     "fred-pm",
