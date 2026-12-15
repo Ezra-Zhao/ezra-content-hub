@@ -10875,7 +10875,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 32,
+   "count": 33,
    "related": [
     "news-am",
     "news-pm",
@@ -10886,6 +10886,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-14",
+     "title": "《弹古论今》12月14日｜座次即权力：多拉尔合影排位、鸿门宴座次与黄池争长",
+     "scripture": "",
+     "theme": "G20多拉尔开幕：全家福座次、邀请名单与圆桌座次三套文本同日上演，普京视频在场、拉夫罗夫缺席合影、习近平当面反驳关税。对照鸿门宴座次、渑池击缶、黄池争长——座次是权力的草稿，定稿看桌外实力。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-14/audio.mp3",
+     "page": "content/history-rhymes/2026-12-14/index.md",
+     "duration_sec": 793,
+     "duration": "13:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-13",
      "title": "《弹古论今》12月13日｜钱袋子拴枪杆子：否决威胁、拨款限制与泾原兵变",
