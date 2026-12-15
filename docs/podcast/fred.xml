@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 18:47:26 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:31:01 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜12月14日：无大数日股市齐跌逾1%，芯片领跌，资金面仍稳待明日PPI</title>
+      <description>&gt; 无大数日股市齐跌逾1%：三大指数齐跌、芯片领跌，但资金面仍稳在加息后的新走廊里，今天跌的是情绪与板块，不是数据；明日生产者价格是第一份新检验。</description>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-14</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-14/audio.mp3" length="984102" type="audio/mpeg"/>
+      <itunes:duration>2:02</itunes:duration>
+    </item>
     <item>
       <title>《美国百指日报》2026-12-14｜今日无大数先看资金面，隔夜融资利率回落静待明日生产者价格｜12月14日</title>
       <description>&gt; 《美国百指日报》2026-12-14｜今日无大数先看资金面，隔夜融资利率回落静待明日生产者价格</description>

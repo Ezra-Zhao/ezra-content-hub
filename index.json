@@ -5999,6 +5999,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-14",
+     "title": "美国百指日报·晚间速报｜12月14日：无大数日股市齐跌逾1%，芯片领跌，资金面仍稳待明日PPI",
+     "scripture": "",
+     "theme": "> 无大数日股市齐跌逾1%：三大指数齐跌、芯片领跌，但资金面仍稳在加息后的新走廊里，今天跌的是情绪与板块，不是数据；明日生产者价格是第一份新检验。",
+     "audio": "content/fred-pm/2026-12-14/audio.mp3",
+     "page": "content/fred-pm/2026-12-14/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=_bl8_GwWqYk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=_bl8_GwWqYk"
+     }
+    },
+    {
      "date": "2026-12-13",
      "title": "美国百指日报·晚间速报｜12月13日：周日无新数据休市，衰退概率跳升是口径不是警报，明日仍无大数",
      "scripture": "",
@@ -6879,7 +6895,7 @@
      }
     }
    ],
-   "count": 55,
+   "count": 56,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
