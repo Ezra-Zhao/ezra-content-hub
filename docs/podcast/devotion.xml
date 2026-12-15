@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 10:42:21 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:41:58 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[NOON] 午间重新得力｜诗篇121:1-2：我的帮助从造天地的耶和华而来｜午间灵修</title>
+      <description>诗篇121:1-2：我要向山举目，我的帮助从造天地的耶和华而来——周二中午累了、不知道靠什么撑过下午时，先举目仰望那位造天地的神；讲解与祷告均为原创。 经文：诗篇 121:1-2（和合本）</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-2026-12-15</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-15/audio.mp3" length="1205037" type="audio/mpeg"/>
+      <itunes:duration>2:31</itunes:duration>
+    </item>
     <item>
       <title>[PM] 安然入睡｜箴言3:24：你躺下，必不惧怕；你躺卧，睡得香甜｜睡前灵修</title>
       <description>箴言3:24：周一夜里心停不下来时听这句——专心仰赖耶和华的人，躺下必不惧怕，躺卧睡得香甜，讲解与祷告均为原创。 经文：箴言 3:24（和合本）</description>
