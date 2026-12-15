@@ -4403,6 +4403,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-14",
+     "title": "美股盘后小结 12月14日：反弹失败全线收跌+标普失守七千点",
+     "scripture": "",
+     "theme": "美股盘后小结，12月14日。周一三大指数全线收跌，反弹失败开高走低，标普五百自11月20日以来首次收在七千点下方。",
+     "audio": "content/stocks-pm/2026-12-14/audio.mp3",
+     "page": "content/stocks-pm/2026-12-14/index.md",
+     "duration_sec": 69,
+     "duration": "1:09",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-11",
      "title": "美股盘后小结 12月11日：超跌反弹纳指领涨+博通大涨领涨半导体",
      "scripture": "",
@@ -5155,7 +5171,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 48,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
