@@ -8347,6 +8347,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "硅谷科技日报｜12月15日：开口指挥，电脑自己干活",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月15日，星期二。头条：开口指挥，电脑自己干活。",
+     "audio": "content/silicon-valley/2026-12-15/audio.mp3",
+     "page": "content/silicon-valley/2026-12-15/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=QUzpk10G2mE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=QUzpk10G2mE"
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "硅谷科技日报｜12月14日：上市一个月，进纳斯达克100",
      "scripture": "",
@@ -9819,7 +9835,7 @@
      }
     }
    ],
-   "count": 92,
+   "count": 93,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
