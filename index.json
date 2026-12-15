@@ -5209,6 +5209,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "《美国百指日报》2026-12-15｜生产者价格总体降0.1%核心却升0.4%，帝国州指数跳到15.9",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-15｜生产者价格总体降0.1%核心却升0.4%，帝国州指数跳到15.9",
+     "audio": "content/fred-am/2026-12-15/audio.mp3",
+     "page": "content/fred-am/2026-12-15/index.md",
+     "duration_sec": 369,
+     "duration": "6:09",
+     "video_url": "https://www.youtube.com/watch?v=CLNwAZZcbKs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=CLNwAZZcbKs"
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "《美国百指日报》2026-12-14｜今日无大数先看资金面，隔夜融资利率回落静待明日生产者价格",
      "scripture": "",
@@ -6009,7 +6025,7 @@
      }
     }
    ],
-   "count": 50,
+   "count": 51,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"

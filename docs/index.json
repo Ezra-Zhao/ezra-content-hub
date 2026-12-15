@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "新闻矩阵｜12月15日早间版：二十国集团峰会收官特朗普今晚晤习近平，俄乌启动最大规模换俘，甘肃地震六十二人遇难搜救大体完成",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月15日早间版：二十国集团峰会收官特朗普今晚晤习近平，俄乌启动最大规模换俘，甘肃地震六十二人遇难搜救大体完成",
+     "audio": "content/news-am/2026-12-15/audio.mp3",
+     "page": "content/news-am/2026-12-15/index.md",
+     "duration_sec": 257,
+     "duration": "4:17",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "新闻矩阵｜12月14日早间版：二十国集团峰会在多拉尔开幕特朗普今签越南贸易协议，甘肃会宁地震至少六十一人死亡，Meta三大平台全球故障",
      "scripture": "",
@@ -4403,6 +4419,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-14",
+     "title": "美股盘后小结 12月14日：反弹失败全线收跌+标普失守七千点",
+     "scripture": "",
+     "theme": "美股盘后小结，12月14日。周一三大指数全线收跌，反弹失败开高走低，标普五百自11月20日以来首次收在七千点下方。",
+     "audio": "content/stocks-pm/2026-12-14/audio.mp3",
+     "page": "content/stocks-pm/2026-12-14/index.md",
+     "duration_sec": 69,
+     "duration": "1:09",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-11",
      "title": "美股盘后小结 12月11日：超跌反弹纳指领涨+博通大涨领涨半导体",
      "scripture": "",
@@ -5155,7 +5187,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 48,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -5176,6 +5208,22 @@
    "desc": "美国百指日报早版：100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-15",
+     "title": "《美国百指日报》2026-12-15｜生产者价格总体降0.1%核心却升0.4%，帝国州指数跳到15.9",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-15｜生产者价格总体降0.1%核心却升0.4%，帝国州指数跳到15.9",
+     "audio": "content/fred-am/2026-12-15/audio.mp3",
+     "page": "content/fred-am/2026-12-15/index.md",
+     "duration_sec": 369,
+     "duration": "6:09",
+     "video_url": "https://www.youtube.com/watch?v=CLNwAZZcbKs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=CLNwAZZcbKs"
+     }
+    },
     {
      "date": "2026-12-14",
      "title": "《美国百指日报》2026-12-14｜今日无大数先看资金面，隔夜融资利率回落静待明日生产者价格",
@@ -5977,7 +6025,7 @@
      }
     }
    ],
-   "count": 50,
+   "count": 51,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8331,6 +8379,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "硅谷科技日报｜12月15日：开口指挥，电脑自己干活",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月15日，星期二。头条：开口指挥，电脑自己干活。",
+     "audio": "content/silicon-valley/2026-12-15/audio.mp3",
+     "page": "content/silicon-valley/2026-12-15/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=QUzpk10G2mE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=QUzpk10G2mE"
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "硅谷科技日报｜12月14日：上市一个月，进纳斯达克100",
      "scripture": "",
@@ -9803,7 +9867,7 @@
      }
     }
    ],
-   "count": 92,
+   "count": 93,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
