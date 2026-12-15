@@ -6917,6 +6917,22 @@
      }
     },
     {
+     "date": "2026-12-14",
+     "title": "长寿前沿日报·晚间版｜12月14日：线粒体罕见病首个获批药，死亡风险约低83%",
+     "scripture": "",
+     "theme": "本期：Saol公司12月14日宣布，FDA批准Kindosys（二氯乙酸钠）口服液用于成人与儿童原发性丙酮酸脱氢酶复合体缺乏症，企业称首个且唯一获批治疗，美国已知患者约1000人；综合生存分析显示治疗者死亡风险约低83%（置信区间25%到96%），另有34名儿童随机双盲对照试验支持，预计2027年春季上市。快讯：JAMA的WOSCOPS随访6595名男性近30年，中年服他汀约5年者心血管死亡相对低16%、心梗住院相对低20%，但全因死亡无显著差异，随访属事后分析、仅男性。长寿科学：Nature Aging数学模型基于衰老小鼠甲基化数据，提出表观遗传衰老是随机分子事件长期累积的自组织过程，仅理论模型、不是人体证据。",
+     "audio": "content/longevity/2026-12-14-pm/audio.mp3",
+     "page": "content/longevity/2026-12-14-pm/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=4_8JOc1BK4k",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=4_8JOc1BK4k"
+     }
+    },
+    {
      "date": "2026-12-13",
      "title": "长寿前沿日报｜12月13日：GLP-1药在智力障碍人群中关联更低死亡，风险比0.42与0.22",
      "scripture": "",
@@ -8277,7 +8293,7 @@
      }
     }
    ],
-   "count": 85,
+   "count": 87,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8300,22 +8316,6 @@
    "episodes": [
     {
      "date": "2026-12-14",
-     "title": "硅谷科技日报·晚间版｜12月14日：六个模型今天退役，只有一个没接班人",
-     "scripture": "",
-     "theme": "六个模型今天从Copilot退役、五个有接班人，唯独Kimi K3没有——写死它名字的流程今天先停摆；Vite高危漏洞的联邦修复期限也在今天。",
-     "audio": "content/silicon-valley/2026-12-14-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-14-pm/index.md",
-     "duration_sec": 102,
-     "duration": "1:42",
-     "video_url": "https://www.youtube.com/watch?v=GVIdPMiX4Rc",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=GVIdPMiX4Rc"
-     }
-    },
-    {
-     "date": "2026-12-14",
      "title": "硅谷科技日报｜12月14日：上市一个月，进纳斯达克100",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月14日，星期一。头条：上市一个月，进纳斯达克100。",
@@ -8328,6 +8328,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=bTP3NqfVpns"
+     }
+    },
+    {
+     "date": "2026-12-14",
+     "title": "硅谷科技日报·晚间版｜12月14日：六个模型今天退役，只有一个没接班人",
+     "scripture": "",
+     "theme": "六个模型今天从Copilot退役、五个有接班人，唯独Kimi K3没有——写死它名字的流程今天先停摆；Vite高危漏洞的联邦修复期限也在今天，利用已经盯上编程智能体的凭据。",
+     "audio": "content/silicon-valley/2026-12-14-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-14-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=GVIdPMiX4Rc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=GVIdPMiX4Rc"
      }
     },
     {
@@ -9771,7 +9787,7 @@
      }
     }
    ],
-   "count": 91,
+   "count": 92,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10823,7 +10839,7 @@
      }
     }
    ],
-   "count": 18,
+   "count": 19,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"
