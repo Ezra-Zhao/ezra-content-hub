@@ -11051,7 +11051,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 33,
+   "count": 34,
    "related": [
     "news-am",
     "news-pm",
@@ -11062,6 +11062,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-15",
+     "title": "《弹古论今》12月15日｜名单上的人先回家：俄乌最大换俘实交与绍兴和议韦太后南归",
+     "scripture": "",
+     "theme": "俄乌最大换俘第一波每方500人实交、总盘3404人分波交割；对照绍兴和议归俘归柩与钦宗留金——名单决定谁能回家，换俘交割的是人、不是和平本身。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-15/audio.mp3",
+     "page": "content/history-rhymes/2026-12-15/index.md",
+     "duration_sec": 825,
+     "duration": "13:45",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-14",
      "title": "《弹古论今》12月14日｜座次即权力：多拉尔合影排位、鸿门宴座次与黄池争长",
