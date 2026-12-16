@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 10:42:33 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:41:33 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[NOON] 午间重新得力｜以赛亚书58:11：在干旱之地使你心满意足｜午间灵修</title>
+      <description>以赛亚书58:11：耶和华必时常引导你，在干旱之地使你心满意足——周三中午心里发干、下午没有方向时，先领受那位时常引导的神的浇灌；讲解与祷告均为原创。 经文：以赛亚书 58:11（和合本）</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-2026-12-16</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-16/audio.mp3" length="2708419" type="audio/mpeg"/>
+      <itunes:duration>2:49</itunes:duration>
+    </item>
     <item>
       <title>[PM] 安然入睡｜诗篇121:3-4：保护你的必不打盹，也不打盹也不睡觉｜睡前灵修</title>
       <description>诗篇121:3-4：夜里替自己守夜守到睡不着时听这句——他必不叫你的脚摇动，保护你的必不打盹，保护以色列的也不打盹也不睡觉，讲解与祷告均为原创。 经文：诗篇 121:3-4（和合本）</description>
