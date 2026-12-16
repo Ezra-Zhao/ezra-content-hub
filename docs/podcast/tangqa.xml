@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>信仰问题解答：唐崇荣牧师讲道改编，由赵广义编纂播讲——系统神学、护教与信仰疑难逐问解答。署名口径：改编自唐崇荣牧师《信仰问题解答》，核心观点归原作者。文字版：https://github.com/Ezra-Zhao/Sermon-Sharing 全部节目：https://ezrazhao.com/</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 13:40:29 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:56:17 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>信仰问题解答：唐崇荣牧师讲道改编，由赵广义编纂播讲——系统神学、护教与信仰疑难逐问解答。署名口径：改编自唐崇荣牧师《信仰问题解答》，核心观点归原作者。文字版：https://github.com/Ezra-Zhao/Sermon-Sharing 全部节目：https://ezrazhao.com/</itunes:summary>
     <itunes:keywords>信仰问答,系统神学,护教,唐崇荣,讲道,基督教</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>圣经神学与系统神学有什么不同？</title>
+      <description>圣经神学是从圣经里找出对神的知识；把找出的知识同化、有条理、有次序地编排起来，就是系统神学——分别在工序，不在源头：先老老实实从启示里找出来，再编排成整全的系统，编排服侍材料，材料不服侍编排。 经文：提摩太后书 3:16、何西阿书 6:3、哥林多前书 14:40（和合本）</description>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 -0700</pubDate>
+      <guid isPermaLink="false">tangqa-2026-12-16</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/tang-sermons/2026-12-16/audio.mp3" length="4590045" type="audio/mpeg"/>
+      <itunes:duration>9:34</itunes:duration>
+    </item>
     <item>
       <title>特别启示在旧约与新约有什么分别？</title>
       <description>旧约，神间接地透过先知说话，先知把预言讲出来；新约，神借着祂的儿子直接晓谕我们，使徒把耶稣基督的道发挥出来——同一位神、同一道启示，旧约是应许与预言的阶段，新约是成全与见证的阶段，房角石始终是基督。 经文：希伯来书 1:1-2、以弗所书 2:20、彼得后书 1:21（和合本）</description>
