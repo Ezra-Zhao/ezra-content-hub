@@ -6047,6 +6047,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "美国百指日报·晚间速报｜12月14日：无大数日股市齐跌逾1%，芯片领跌，资金面仍稳待明日PPI",
+     "scripture": "",
+     "theme": "> 核心生产者价格升0.4%、帝国州支付价格跳到58：总体价格靠油价降了，核心与工厂压力却在升；股市连续第二天齐跌，道指连跌第五天抹去今年涨幅。",
+     "audio": "content/fred-pm/2026-12-15/audio.mp3",
+     "page": "content/fred-pm/2026-12-15/index.md",
+     "duration_sec": 123,
+     "duration": "2:03",
+     "video_url": "https://www.youtube.com/watch?v=CBGF0kPM8cc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=CBGF0kPM8cc"
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "美国百指日报·晚间速报｜12月14日：无大数日股市齐跌逾1%，芯片领跌，资金面仍稳待明日PPI",
      "scripture": "",
@@ -6943,7 +6959,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -6978,6 +6994,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=s7wC8YuUjSg"
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": "长寿前沿日报·晚间版｜12月15日：多癌血检获批当天降价，上市后还要再验3年",
+     "scripture": "",
+     "theme": "本期：白天已报Galleri多癌血检获批，企业当天把自费价从949美元降到799美元、年底前促销599至699美元，批准附带约35000人随访3年的上市后研究；顾问委员会有效性表决6票对4票，尚无降低癌症死亡证据，只能与常规筛查并用、不替代。快讯：路透社12月15日报纽约州麻疹449例、较上次通报多84例、住院58人，各州死亡合计18例（含俄亥俄州17岁未接种者），联邦口径17例。快讯：诺华Khondaya两项三期试验共779人，重症标准ESSDAI大于13，推荐剂量300毫克每4周皮下注射1次，已在欧洲、中国、日本递交申请。",
+     "audio": "content/longevity/2026-12-15-pm/audio.mp3",
+     "page": "content/longevity/2026-12-15-pm/index.md",
+     "duration_sec": 98,
+     "duration": "1:38",
+     "video_url": "https://www.youtube.com/watch?v=yExnwd7a7Vs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=yExnwd7a7Vs"
      }
     },
     {
@@ -8373,7 +8405,7 @@
      }
     }
    ],
-   "count": 88,
+   "count": 89,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
