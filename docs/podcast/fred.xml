@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 22:15:21 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:04:11 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%｜12月16日</title>
+      <description>&gt; 《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%</description>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-am-2026-12-16</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-am/2026-12-16/audio.mp3" length="3165431" type="audio/mpeg"/>
+      <itunes:duration>6:35</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜12月15日：核心价格升0.4%股市再跌，道指抹去年内涨幅</title>
       <description>&gt; 核心生产者价格升0.4%、帝国州支付价格跳到58：总体价格靠油价降了，核心与工厂压力却在升；股市连续第二天齐跌，道指连跌第五天抹去今年涨幅。</description>

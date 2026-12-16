@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-16",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5241,6 +5241,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-16",
+     "title": "《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%",
+     "audio": "content/fred-am/2026-12-16/audio.mp3",
+     "page": "content/fred-am/2026-12-16/index.md",
+     "duration_sec": 395,
+     "duration": "6:35",
+     "video_url": "https://www.youtube.com/watch?v=fknxbikel7k",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=fknxbikel7k"
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "《美国百指日报》2026-12-15｜生产者价格总体降0.1%核心却升0.4%，帝国州指数跳到15.9",
      "scripture": "",
@@ -6057,7 +6073,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8459,6 +8475,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-16",
+     "title": "硅谷科技日报｜12月16日：新模型不写字，专给答案打分",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月16日，星期三。头条：新模型不写字，专给答案打分。",
+     "audio": "content/silicon-valley/2026-12-16/audio.mp3",
+     "page": "content/silicon-valley/2026-12-16/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "https://www.youtube.com/watch?v=OMCfGh5b6RQ",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=OMCfGh5b6RQ"
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "硅谷科技日报｜12月15日：开口指挥，电脑自己干活",
      "scripture": "",
@@ -9963,7 +9995,7 @@
      }
     }
    ],
-   "count": 94,
+   "count": 95,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -11067,7 +11099,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 33,
+   "count": 34,
    "related": [
     "news-am",
     "news-pm",
@@ -11078,6 +11110,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-15",
+     "title": "《弹古论今》12月15日｜名单上的人先回家：俄乌最大换俘实交与绍兴和议韦太后南归",
+     "scripture": "",
+     "theme": "俄乌最大换俘第一波每方500人实交、总盘3404人分波交割；对照绍兴和议归俘归柩与钦宗留金——名单决定谁能回家，换俘交割的是人、不是和平本身。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-15/audio.mp3",
+     "page": "content/history-rhymes/2026-12-15/index.md",
+     "duration_sec": 825,
+     "duration": "13:45",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-14",
      "title": "《弹古论今》12月14日｜座次即权力：多拉尔合影排位、鸿门宴座次与黄池争长",

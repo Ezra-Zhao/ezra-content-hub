@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-16",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5241,6 +5241,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-16",
+     "title": "《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%",
+     "audio": "content/fred-am/2026-12-16/audio.mp3",
+     "page": "content/fred-am/2026-12-16/index.md",
+     "duration_sec": 395,
+     "duration": "6:35",
+     "video_url": "https://www.youtube.com/watch?v=fknxbikel7k",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=fknxbikel7k"
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "《美国百指日报》2026-12-15｜生产者价格总体降0.1%核心却升0.4%，帝国州指数跳到15.9",
      "scripture": "",
@@ -6057,7 +6073,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -9979,7 +9995,7 @@
      }
     }
    ],
-   "count": 94,
+   "count": 95,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
