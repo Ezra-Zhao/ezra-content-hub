@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-15",
  "programs": [
   {
    "id": "devotion-am",
@@ -3757,6 +3757,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "新闻矩阵｜12月15日晚间版：二十国集团峰会闭幕发表多拉尔宣言特朗普晚宴晤习近平无新协议，俄乌最大换俘首阶段完成当晚基辅遭导弹袭击七人死亡",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月15日晚间版：二十国集团峰会闭幕发表多拉尔宣言特朗普晚宴晤习近平无新协议，俄乌最大换俘首阶段完成当晚基辅遭导弹袭击七人死亡",
+     "audio": "content/news-pm/2026-12-15/audio.mp3",
+     "page": "content/news-pm/2026-12-15/index.md",
+     "duration_sec": 286,
+     "duration": "4:46",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-13",
      "title": "新闻矩阵｜12月13日晚间版：习近平抵达迈阿密二十国集团峰会明开幕，塞尔维亚爆炸死亡升至十四人，美方否认霍尔木兹五船触雷说",
      "scripture": "",
@@ -4381,7 +4397,7 @@
      }
     }
    ],
-   "count": 39,
+   "count": 40,
    "related": [
     "fred-am",
     "fred-pm",
