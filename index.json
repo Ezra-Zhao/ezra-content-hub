@@ -4451,6 +4451,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-15",
+     "title": "美股盘后小结 12月15日：连续第二日大跌+甲骨文大涨近一成",
+     "scripture": "",
+     "theme": "美股盘后小结，12月15日。周二三大指数连续第二日大跌，道指跌幅最大，尾盘抛售再起，标普五百跌破六千九百点。",
+     "audio": "content/stocks-pm/2026-12-15/audio.mp3",
+     "page": "content/stocks-pm/2026-12-15/index.md",
+     "duration_sec": 69,
+     "duration": "1:09",
+     "video_url": "https://www.youtube.com/watch?v=CTfW5O0DHeU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=CTfW5O0DHeU"
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "美股盘后小结 12月14日：反弹失败全线收跌+标普失守七千点",
      "scripture": "",
