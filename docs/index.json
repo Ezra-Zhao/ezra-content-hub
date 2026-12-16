@@ -8411,6 +8411,22 @@
      }
     },
     {
+     "date": "2026-12-15",
+     "title": "硅谷科技日报·晚间版｜12月15日：两条高危漏洞今天进目录，修复只给三天",
+     "scripture": "",
+     "theme": "两条9.8分高危漏洞今天同日进CISA在野利用目录、期限只给三天到12月18日：VMware vCenter认证可被绕过、ONLYOFFICE办公套件可被远程执行命令；Skydive同日迎来开源版Freefall。",
+     "audio": "content/silicon-valley/2026-12-15-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-15-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=hTI6ZyBLfBo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=hTI6ZyBLfBo"
+     }
+    },
+    {
      "date": "2026-12-14",
      "title": "硅谷科技日报｜12月14日：上市一个月，进纳斯达克100",
      "scripture": "",
@@ -9883,7 +9899,7 @@
      }
     }
    ],
-   "count": 93,
+   "count": 94,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -9918,6 +9934,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=0VEB8aGT4BU"
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "title": "移民政策速报·晚间版｜2026年12月15日：移民上诉委员会推翻旧先例，无限期行政关闭案件被认定越权",
+     "scripture": "",
+     "theme": "这里是移民政策速报晚间版。今天是二零二六年十二月十五日，星期二。本期主打：移民上诉委员会今天发布新先例，推翻二零一二年旧先例，无限期暂停案件被认定越权。",
+     "audio": "content/immigration/2026-12-15-pm/audio.mp3",
+     "page": "content/immigration/2026-12-15-pm/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=Ky0NE49Df1w",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Ky0NE49Df1w"
      }
     },
     {
@@ -10625,7 +10657,7 @@
      }
     }
    ],
-   "count": 45,
+   "count": 46,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
