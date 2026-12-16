@@ -11840,8 +11840,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 50,
+   "count": 51,
    "items": [
+    {
+     "date": "2026-12-16",
+     "title": "大浪预警明早6点起生效，碎浪20到25英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-16-high-surf-advisory.md",
+     "page": "articles/baylocal/2026-12-16-high-surf-advisory.html"
+    },
     {
      "date": "2026-12-15",
      "title": "南向I-280连接匝道本周五晚起封闭55小时，只留一条车道",

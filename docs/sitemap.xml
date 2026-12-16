@@ -307,6 +307,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ezrazhao.com/articles/baylocal/2026-12-16-high-surf-advisory.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ezrazhao.com/articles/flash/2026-10-22-earnings-premarket.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
@@ -452,7 +458,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/books.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -554,7 +560,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -967,6 +973,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-am-2026-12-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-noon-2026-11-23.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
@@ -1095,6 +1107,12 @@
   <url>
     <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-noon-2026-12-14.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-noon-2026-12-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1459,8 +1477,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ezrazhao.com/podcast/episodes/devotion/devotion-pm-2026-12-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ezrazhao.com/podcast/episodes/devotion/index.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2954,7 +2978,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/episodes/index.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3014,7 +3038,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/prayer-film.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -3146,7 +3170,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/devotion-ko.xml</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3158,7 +3182,7 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/devotion.xml</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3224,13 +3248,13 @@
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/news.xml</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ezrazhao.com/podcast/silicon-valley.xml</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
