@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-16",
+     "title": "新闻矩阵｜12月16日早间版：特朗普习近平晚宴无协议休战待续，俄乌换俘第二日美特使赴戈梅利，众院再否国防授权法规则",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月16日早间版：特朗普习近平晚宴无协议休战待续，俄乌换俘第二日美特使赴戈梅利，众院再否国防授权法规则",
+     "audio": "content/news-am/2026-12-16/audio.mp3",
+     "page": "content/news-am/2026-12-16/index.md",
+     "duration_sec": 286,
+     "duration": "4:46",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "新闻矩阵｜12月15日早间版：二十国集团峰会收官特朗普今晚晤习近平，俄乌启动最大规模换俘，甘肃地震六十二人遇难搜救大体完成",
      "scripture": "",
@@ -3737,7 +3753,7 @@
      }
     }
    ],
-   "count": 41,
+   "count": 43,
    "related": [
     "fred-am",
     "fred-pm",
