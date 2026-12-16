@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 14:24:49 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:45:52 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月15日：两条高危漏洞今天进目录，修复只给三天</title>
+      <description>两条9.8分高危漏洞今天同日进CISA在野利用目录、期限只给三天到12月18日：VMware vCenter认证可被绕过、ONLYOFFICE办公套件可被远程执行命令；Skydive同日迎来开源版Freefall。</description>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-15-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-15-pm/audio.mp3" length="813366" type="audio/mpeg"/>
+      <itunes:duration>1:42</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报｜12月15日：开口指挥，电脑自己干活</title>
       <description>这里是《硅谷科技日报》。今天是2026年12月15日，星期二。头条：开口指挥，电脑自己干活。</description>

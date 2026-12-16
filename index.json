@@ -8396,6 +8396,22 @@
    "episodes": [
     {
      "date": "2026-12-15",
+     "title": "硅谷科技日报·晚间版｜12月15日：两条高危漏洞今天进目录，修复只给三天",
+     "scripture": "",
+     "theme": "两条9.8分高危漏洞今天同日进CISA在野利用目录、期限只给三天到12月18日：VMware vCenter认证可被绕过、ONLYOFFICE办公套件可被远程执行命令；Skydive同日迎来开源版Freefall。",
+     "audio": "content/silicon-valley/2026-12-15-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-15-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=hTI6ZyBLfBo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=hTI6ZyBLfBo"
+     }
+    },
+    {
+     "date": "2026-12-15",
      "title": "硅谷科技日报｜12月15日：开口指挥，电脑自己干活",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月15日，星期二。头条：开口指挥，电脑自己干活。",
