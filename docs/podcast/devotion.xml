@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 01:39:32 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:45:13 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 安然入睡｜以赛亚书26:4：你们当倚靠耶和华直到永远，因为他是永久的磐石｜睡前灵修</title>
+      <description>以赛亚书26:4：夜里心还摇晃时听这句——你们当倚靠耶和华直到永远，因为耶和华是永久的磐石，讲解与祷告均为原创。 经文：以赛亚书 26:4（和合本）</description>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-17</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-17/audio.mp3" length="2040102" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 午间重新得力｜哈巴谷书3:19：主耶和华是我的力量｜午间灵修</title>
       <description>哈巴谷书3:19：主耶和华是我的力量，他使我的脚快如母鹿的蹄——周四中午脚步发沉、下午还有高处要爬时，先认定力量就是主自己，靠他稳行在高处；讲解与祷告均为原创。 经文：哈巴谷书 3:19（和合本）</description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-17</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-17/audio.mp3" length="2554610" type="audio/mpeg"/>
       <itunes:duration>2:40</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不要乱｜诗篇46:10：你们要休息，要知道我是神｜晨起读经</title>
+      <description>诗篇46:10：周四事情正多、心先乱起来时听这句——你们要休息，要知道我是神；我必在外邦中被尊崇，在遍地上也被尊崇，讲解与祷告均为原创。 经文：诗篇 46:10（和合本）</description>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-17</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-17/audio.mp3" length="2381993" type="audio/mpeg"/>
+      <itunes:duration>2:29</itunes:duration>
     </item>
     <item>
       <title>[PM] 安然入睡｜诗篇91:1-2：住在至高者隐密处的，必住在全能者的荫下｜睡前灵修</title>
