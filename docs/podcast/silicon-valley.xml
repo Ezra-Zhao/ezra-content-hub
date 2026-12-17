@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 21:40:55 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:11:56 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月17日：两天找出上百个零日漏洞</title>
+      <description>这里是《硅谷科技日报》。今天是2026年12月17日，星期四。头条：两天找出上百个零日漏洞。</description>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-17</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-17/audio.mp3" length="970101" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月16日：一天进目录二十二条漏洞，两条满分十分</title>
       <description>CISA在野利用目录今天更新到2026.12.16版、一天新增22条，SAP企业系统与Cisco防火墙两条满分10.0、多数期限只给三天到12月19日；Next.js授权绕过同批进目录，英伟达开放权重决策模型跟进日间版头条。</description>
