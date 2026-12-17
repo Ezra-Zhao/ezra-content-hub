@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-17",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-17",
+     "title": "新闻矩阵｜12月17日早间版：霍尔木兹两油轮触雷起火，特朗普否决爱泼斯坦档案法众院今表决推翻，英伟达二亿美元被盗芯片在加州追回",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月17日早间版：霍尔木兹两油轮触雷起火，特朗普否决爱泼斯坦档案法众院今表决推翻，英伟达二亿美元被盗芯片在加州追回",
+     "audio": "content/news-am/2026-12-17/audio.mp3",
+     "page": "content/news-am/2026-12-17/index.md",
+     "duration_sec": 289,
+     "duration": "4:49",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-16",
      "title": "新闻矩阵｜12月16日早间版：特朗普习近平晚宴无协议休战待续，俄乌换俘第二日美特使赴戈梅利，众院再否国防授权法规则",
      "scripture": "",
@@ -3753,7 +3769,7 @@
      }
     }
    ],
-   "count": 43,
+   "count": 44,
    "related": [
     "fred-am",
     "fred-pm",

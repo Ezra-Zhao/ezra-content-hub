@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 21:40:55 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:49:37 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>新闻矩阵｜12月17日早间版：霍尔木兹两油轮触雷起火，特朗普否决爱泼斯坦档案法众院今表决推翻，英伟达二亿美元被盗芯片在加州追回</title>
+      <description>新闻矩阵｜12月17日早间版：霍尔木兹两油轮触雷起火，特朗普否决爱泼斯坦档案法众院今表决推翻，英伟达二亿美元被盗芯片在加州追回</description>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-am-2026-12-17</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-am/2026-12-17/audio.mp3" length="4625597" type="audio/mpeg"/>
+      <itunes:duration>4:49</itunes:duration>
+    </item>
     <item>
       <title>新闻矩阵｜12月16日晚间版：俄乌换俘第二阶段各五百零二人完成中方通报特朗普愿多出口芯片，众院第三次否决国防授权法，芯片股领涨美股反弹</title>
       <description>新闻矩阵｜12月16日晚间版：俄乌换俘第二阶段各五百零二人完成中方通报特朗普愿多出口芯片，众院第三次否决国防授权法，芯片股领涨美股反弹</description>
