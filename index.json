@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-17",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -4491,11 +4491,11 @@
      "page": "content/stocks-pm/2026-12-16/index.md",
      "duration_sec": 78,
      "duration": "1:18",
-     "video_url": "https://www.youtube.com/watch?v=fUrUeYMr370",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=fUrUeYMr370"
+      "youtube": ""
      }
     },
     {
@@ -5304,6 +5304,22 @@
    "desc": "美国百指日报早版：100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-17",
+     "title": "《美国百指日报》2026-12-17｜隔夜逆回购一夜跳增近30倍至98.71亿美元，初请却降到18.1万",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-17｜隔夜逆回购一夜跳增近30倍至98.71亿美元，初请却降到18.1万",
+     "audio": "content/fred-am/2026-12-17/audio.mp3",
+     "page": "content/fred-am/2026-12-17/index.md",
+     "duration_sec": 316,
+     "duration": "5:16",
+     "video_url": "https://www.youtube.com/watch?v=Ks20PRhPxh4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Ks20PRhPxh4"
+     }
+    },
     {
      "date": "2026-12-16",
      "title": "《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%",
@@ -6137,7 +6153,7 @@
      }
     }
    ],
-   "count": 52,
+   "count": 53,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"

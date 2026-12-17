@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-17",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -3789,6 +3789,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-16",
+     "title": "新闻矩阵｜12月16日晚间版：俄乌换俘第二阶段各五百零二人完成中方通报特朗普愿多出口芯片，众院第三次否决国防授权法，芯片股领涨美股反弹",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月16日晚间版：俄乌换俘第二阶段各五百零二人完成中方通报特朗普愿多出口芯片，众院第三次否决国防授权法，芯片股领涨美股反弹",
+     "audio": "content/news-pm/2026-12-16/audio.mp3",
+     "page": "content/news-pm/2026-12-16/index.md",
+     "duration_sec": 238,
+     "duration": "3:58",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "新闻矩阵｜12月15日晚间版：二十国集团峰会闭幕发表多拉尔宣言特朗普晚宴晤习近平无新协议，俄乌最大换俘首阶段完成当晚基辅遭导弹袭击七人死亡",
      "scripture": "",
@@ -4429,7 +4445,7 @@
      }
     }
    ],
-   "count": 40,
+   "count": 41,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4466,6 +4482,22 @@
    "desc": "晚间股市播报：美股盘后小结，三大指数、板块与个股要点。",
    "category": "财经",
    "episodes": [
+    {
+     "date": "2026-12-16",
+     "title": "美股盘后小结 12月16日：两连跌后反弹科技领涨+捷普大涨近两成",
+     "scripture": "",
+     "theme": "美股盘后小结，12月16日。周三三大指数在连续两日大跌后反弹，科技股领涨，标普五百收复六千九百点。",
+     "audio": "content/stocks-pm/2026-12-16/audio.mp3",
+     "page": "content/stocks-pm/2026-12-16/index.md",
+     "duration_sec": 78,
+     "duration": "1:18",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-15",
      "title": "美股盘后小结 12月15日：连续第二日大跌+甲骨文大涨近一成",
@@ -5251,7 +5283,7 @@
      }
     }
    ],
-   "count": 49,
+   "count": 50,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -5272,6 +5304,22 @@
    "desc": "美国百指日报早版：100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-17",
+     "title": "《美国百指日报》2026-12-17｜隔夜逆回购一夜跳增近30倍至98.71亿美元，初请却降到18.1万",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-17｜隔夜逆回购一夜跳增近30倍至98.71亿美元，初请却降到18.1万",
+     "audio": "content/fred-am/2026-12-17/audio.mp3",
+     "page": "content/fred-am/2026-12-17/index.md",
+     "duration_sec": 316,
+     "duration": "5:16",
+     "video_url": "https://www.youtube.com/watch?v=Ks20PRhPxh4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Ks20PRhPxh4"
+     }
+    },
     {
      "date": "2026-12-16",
      "title": "《美国百指日报》2026-12-16｜零售销售总额持平，控制组却升0.7%",
@@ -6105,7 +6153,7 @@
      }
     }
    ],
-   "count": 52,
+   "count": 53,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8555,6 +8603,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-17",
+     "title": "硅谷科技日报｜12月17日：两天找出上百个零日漏洞",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月17日，星期四。头条：两天找出上百个零日漏洞。",
+     "audio": "content/silicon-valley/2026-12-17/audio.mp3",
+     "page": "content/silicon-valley/2026-12-17/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "https://www.youtube.com/watch?v=m3HrCZxMC_Y",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=m3HrCZxMC_Y"
+     }
+    },
+    {
      "date": "2026-12-16",
      "title": "硅谷科技日报｜12月16日：新模型不写字，专给答案打分",
      "scripture": "",
@@ -10091,7 +10155,7 @@
      }
     }
    ],
-   "count": 96,
+   "count": 97,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -11211,7 +11275,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 34,
+   "count": 35,
    "related": [
     "news-am",
     "news-pm",
@@ -11222,6 +11286,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-16",
+     "title": "《弹古论今》12月16日｜六十五年的必过法案卡住了：NDAA两度受阻与崇祯朝南迁助饷之议",
+     "scripture": "",
+     "theme": "众议院一周内两度卡住1.15万亿国防授权法案、65年连续成法纪录告急，伊朗限武条款与总统否决威胁成三重锁；对照崇祯朝南迁之议被祖制封死、助饷诏下银子收不上来——担责比活命更贵时，出口被自己人堵死。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-16/audio.mp3",
+     "page": "content/history-rhymes/2026-12-16/index.md",
+     "duration_sec": 688,
+     "duration": "11:28",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-15",
      "title": "《弹古论今》12月15日｜名单上的人先回家：俄乌最大换俘实交与绍兴和议韦太后南归",
