@@ -12016,8 +12016,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 51,
+   "count": 52,
    "items": [
+    {
+     "date": "2026-12-17",
+     "title": "I-280周末施工改版：30小时只留一车道，连接匝道保持开放",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-17-i280-lane-reduction-revised.md",
+     "page": "articles/baylocal/2026-12-17-i280-lane-reduction-revised.html"
+    },
     {
      "date": "2026-12-16",
      "title": "大浪预警明早6点起生效，碎浪20到25英尺",
