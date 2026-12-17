@@ -11195,7 +11195,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 34,
+   "count": 35,
    "related": [
     "news-am",
     "news-pm",
@@ -11206,6 +11206,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-16",
+     "title": "《弹古论今》12月16日｜六十五年的必过法案卡住了：NDAA两度受阻与崇祯朝南迁助饷之议",
+     "scripture": "",
+     "theme": "众议院一周内两度卡住1.15万亿国防授权法案、65年连续成法纪录告急，伊朗限武条款与总统否决威胁成三重锁；对照崇祯朝南迁之议被祖制封死、助饷诏下银子收不上来——担责比活命更贵时，出口被自己人堵死。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-16/audio.mp3",
+     "page": "content/history-rhymes/2026-12-16/index.md",
+     "duration_sec": 688,
+     "duration": "11:28",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-15",
      "title": "《弹古论今》12月15日｜名单上的人先回家：俄乌最大换俘实交与绍兴和议韦太后南归",
