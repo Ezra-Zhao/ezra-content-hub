@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-16",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -4459,11 +4459,11 @@
      "page": "content/stocks-pm/2026-12-15/index.md",
      "duration_sec": 69,
      "duration": "1:09",
-     "video_url": "https://www.youtube.com/watch?v=CTfW5O0DHeU",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=CTfW5O0DHeU"
+      "youtube": ""
      }
     },
     {
@@ -5235,7 +5235,7 @@
      }
     }
    ],
-   "count": 48,
+   "count": 49,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -8523,6 +8523,22 @@
      }
     },
     {
+     "date": "2026-12-16",
+     "title": "硅谷科技日报·晚间版｜12月16日：一天进目录二十二条漏洞，两条满分十分",
+     "scripture": "",
+     "theme": "CISA在野利用目录今天更新到2026.12.16版、一天新增22条，SAP企业系统与Cisco防火墙两条满分10.0、多数期限只给三天到12月19日；Next.js授权绕过同批进目录，英伟达开放权重决策模型跟进日间版头条。",
+     "audio": "content/silicon-valley/2026-12-16-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-16-pm/index.md",
+     "duration_sec": 111,
+     "duration": "1:51",
+     "video_url": "https://www.youtube.com/watch?v=Eirm6lm6mEU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Eirm6lm6mEU"
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "硅谷科技日报｜12月15日：开口指挥，电脑自己干活",
      "scripture": "",
@@ -10027,7 +10043,7 @@
      }
     }
    ],
-   "count": 95,
+   "count": 96,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10057,11 +10073,11 @@
      "page": "content/immigration/2026-12-16/index.md",
      "duration_sec": 114,
      "duration": "1:54",
-     "video_url": "https://www.youtube.com/watch?v=3IZuYDsFQP0",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=3IZuYDsFQP0"
+      "youtube": ""
      }
     },
     {
