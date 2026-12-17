@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-16",
  "programs": [
   {
    "id": "devotion-am",
@@ -8482,6 +8482,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=sEBKeomPybQ"
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "title": "长寿前沿日报·晚间版｜12月16日：胰岛素改成一周打一次，获批了",
+     "scripture": "",
+     "theme": "本期：FDA批准礼来每周一次基础胰岛素Onswik（efsitora）用于成人2型糖尿病，QWINT三期4项研究共3400多人、糖化血红蛋白降幅不劣于每日胰岛素，年注射从365次降到52次；1型糖尿病禁用，注射笔未来数月在美国上市。快讯：宾州12月16日再报2例麻疹死亡、累计11例，各州合计20例、联邦口径17例，威州2623例超过宾州1961例居首，两州99%未完全接种。快讯：ASH与ASTCT 12月16日发布免疫受损患者麻疹联合指引，含诊断、接种评估与暴露后预防、感染控制。",
+     "audio": "content/longevity/2026-12-16-pm/audio.mp3",
+     "page": "content/longevity/2026-12-16-pm/index.md",
+     "duration_sec": 97,
+     "duration": "1:37",
+     "video_url": "https://www.youtube.com/watch?v=oFw1RNVYR8Y",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=oFw1RNVYR8Y"
      }
     }
    ],
