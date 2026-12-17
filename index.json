@@ -4483,6 +4483,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-16",
+     "title": "美股盘后小结 12月16日：两连跌后反弹科技领涨+捷普大涨近两成",
+     "scripture": "",
+     "theme": "美股盘后小结，12月16日。周三三大指数在连续两日大跌后反弹，科技股领涨，标普五百收复六千九百点。",
+     "audio": "content/stocks-pm/2026-12-16/audio.mp3",
+     "page": "content/stocks-pm/2026-12-16/index.md",
+     "duration_sec": 78,
+     "duration": "1:18",
+     "video_url": "https://www.youtube.com/watch?v=fUrUeYMr370",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=fUrUeYMr370"
+     }
+    },
+    {
      "date": "2026-12-15",
      "title": "美股盘后小结 12月15日：连续第二日大跌+甲骨文大涨近一成",
      "scripture": "",
@@ -5267,7 +5283,7 @@
      }
     }
    ],
-   "count": 49,
+   "count": 50,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
