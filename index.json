@@ -12008,6 +12008,16 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "第9篇：生来瞎眼的人，看见了",
+     "scripture": "约翰福音 9:1-41",
+     "theme": "约翰福音第九章：生来瞎眼的人往西罗亚池一洗就看见了，却被宗教领袖反复审问、最后赶了出去；耶稣亲自找到他——从前我是瞎眼的，如今能看见了，是全章最结实的一句话。",
+     "audio": "content/audiobook-john/2026-12-18-ch09/audio.mp3",
+     "page": "content/audiobook-john/2026-12-18-ch09/index.md",
+     "duration_sec": 880,
+     "duration": "14:40"
+    },
+    {
      "date": "2026-12-09",
      "title": "第8篇：没有人定你的罪吗",
      "scripture": "约翰福音 8:1-36",
@@ -12088,7 +12098,7 @@
      "duration": "16:02"
     }
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "yishixianfeng",
