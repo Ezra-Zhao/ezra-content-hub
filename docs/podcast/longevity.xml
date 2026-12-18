@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 20:28:34 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:04:55 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报·晚间版｜12月17日：结肠癌运动计划，头几个月坚持最关键</title>
+      <description>本期：JAMA Oncology 2026-12-17发表CHALLENGE随机试验次要分析，889名结肠癌患者3年结构化运动计划坚持率77%、63%、53%，第1阶段坚持预测第2阶段坚持OR 11.0，年龄、性别、合并症不预测成败。快讯：JAMA Ophthalmology同日发表ATSN-101基因治疗先天性黑蒙1型3年随访，15人无严重不良事件，高剂量组治疗眼光敏感度差异17.2 dB，6人中5人移动测试满分；非随机事后分析、样本小。谨慎看待：JMIR同日荟萃分析22项随机试验4504人，自动个性化运动指导HbA1c平均差-0.31%（证据确定性低），运动量结论仍不一致。</description>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-17-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-17-pm/audio.mp3" length="812530" type="audio/mpeg"/>
+      <itunes:duration>1:42</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报｜12月17日：抑郁新药三期达标，六周比安慰剂多降3.94分</title>
       <description>本期：Xenon公司2026-12-16公告X-NOVA2三期顶线，357名重性抑郁成人（179对178），azetukalner每天20毫克单药第6周汉密尔顿抑郁量表下降12.28对8.33、校正差-3.94，第1周差-3.22；因不良事件停药19.8%对1.7%，企业公告口径、未经同行评审、尚未获批。快讯：《衰老临床与实验研究》跨国队列77887名50岁及以上、4队列，3分制身体韧性评分满分全因死亡7.0/1000人年、0分58.4，每低1分风险比1.45，观察性不等于因果。轮换位：《英国医学杂志》综述指生物年龄时钟至少21类、验证不足，尚不能指导个人临床决策。</description>
