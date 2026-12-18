@@ -11355,7 +11355,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 35,
+   "count": 36,
    "related": [
     "news-am",
     "news-pm",
@@ -11366,6 +11366,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-17",
+     "title": "《弹古论今》12月17日｜总统的否决被自家人推翻了：415比5与98比1，对照唐代封驳与袁高扣诏",
+     "scripture": "",
+     "theme": "众参两院以415–5、98–1推翻特朗普对爱泼斯坦档案透明法第二案的否决，第二任期首次；对照唐代封驳与袁高785年扣诏追回卢杞任命——纠错制度纸面是程序、骨子里是代价。开工查账六条预判全中，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-17/audio.mp3",
+     "page": "content/history-rhymes/2026-12-17/index.md",
+     "duration_sec": 959,
+     "duration": "15:59",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-16",
      "title": "《弹古论今》12月16日｜六十五年的必过法案卡住了：NDAA两度受阻与崇祯朝南迁助饷之议",
