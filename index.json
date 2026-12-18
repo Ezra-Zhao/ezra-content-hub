@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-17",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -4507,11 +4507,11 @@
      "page": "content/stocks-pm/2026-12-17/index.md",
      "duration_sec": 76,
      "duration": "1:16",
-     "video_url": "https://www.youtube.com/watch?v=NWeQYUUcnbM",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=NWeQYUUcnbM"
+      "youtube": ""
      }
     },
     {
@@ -8683,6 +8683,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "硅谷科技日报｜12月18日：医疗数据不出医院，手机也能搜",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月18日，星期五。头条：医疗数据不出医院，手机也能搜。",
+     "audio": "content/silicon-valley/2026-12-18/audio.mp3",
+     "page": "content/silicon-valley/2026-12-18/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=bLjWaSDH4uo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=bLjWaSDH4uo"
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "硅谷科技日报｜12月17日：两天找出上百个零日漏洞",
      "scripture": "",
@@ -10251,7 +10267,7 @@
      }
     }
    ],
-   "count": 98,
+   "count": 99,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
