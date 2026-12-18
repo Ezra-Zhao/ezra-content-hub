@@ -3429,9 +3429,73 @@
       "x": "",
       "youtube": ""
      }
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Why Some People Earn While They Sleep | The Almanack of Naval Ravikant: three kinds of leverage, and only one needs no permission",
+     "book": "《The Almanack of Naval Ravikant》ed. Eric Jorgenson",
+     "theme": "Don't ask how to work harder; ask which leverage you stand on — and whether it needs anyone's permission.",
+     "audio": "content/jiangshu-en/ep006/audio.mp3",
+     "page": "content/jiangshu-en/ep006/index.md",
+     "duration_sec": 526,
+     "duration": "8:46",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Por qué algunos ganan dinero mientras duermen | «El almanaque de Naval Ravikant»: tres palancas, y solo una no necesita permiso",
+     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (ed.)",
+     "theme": "No preguntes cómo esforzarte más; pregunta sobre qué palanca estás — y si necesita el permiso de alguien.",
+     "audio": "content/jiangshu-es/ep006/audio.mp3",
+     "page": "content/jiangshu-es/ep006/index.md",
+     "duration_sec": 516,
+     "duration": "8:36",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Vì sao có người ngủ vẫn kiếm được tiền | «Almanack của Naval Ravikant»: ba loại đòn bẩy, và chỉ một loại không cần xin phép ai",
+     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (biên soạn)",
+     "theme": "Đừng hỏi làm sao nỗ lực hơn; hãy hỏi bạn đang đứng trên đòn bẩy nào — và nó có cần xin phép ai không.",
+     "audio": "content/jiangshu-vi/ep006/audio.mp3",
+     "page": "content/jiangshu-vi/ep006/index.md",
+     "duration_sec": 425,
+     "duration": "7:05",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Por que alguns ganham dinheiro enquanto dormem | «O Almanaque de Naval Ravikant»: três alavancas, e só uma não precisa de permissão",
+     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (org.)",
+     "theme": "Não pergunte como se esforçar mais; pergunte sobre qual alavanca você está — e se ela precisa da permissão de alguém.",
+     "audio": "content/jiangshu-pt/ep006/audio.mp3",
+     "page": "content/jiangshu-pt/ep006/index.md",
+     "duration_sec": 524,
+     "duration": "8:44",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
     }
    ],
-   "count": 32,
+   "count": 36,
    "related": [
     "sermons",
     "devotion-am"
