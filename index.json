@@ -7205,22 +7205,6 @@
    "category": "时效",
    "episodes": [
     {
-     "date": "2026-12-18",
-     "title": "长寿前沿日报｜12月18日：双成分减重药获批，68周平均减重20.4%",
-     "scripture": "",
-     "theme": "本期：FDA 2026-12-17批准Novo Nordisk的Glemway（司美格鲁肽+卡格林肽）每周一次注射，首款GLP-1受体激动剂+胰淀素类似物组合减重药，REDEFINE 1共3417名无2型糖尿病成人68周平均减重20.4%对安慰剂3.0%，带甲状腺肿瘤黑框警告。快讯：NEJM的STAREE随机试验9971名70岁及以上成人，阿托伐他汀40毫克每日中位随访5.9年，心血管事件297对412、风险比0.70，但无失能生存637对676差异不显著。轮换位：罗切斯特大学SIRT6小鼠研究，更偏向DNA修复的雄鼠中位寿命反而短10%，仅小鼠证据、因果未证明。",
-     "audio": "content/longevity/2026-12-18/audio.mp3",
-     "page": "content/longevity/2026-12-18/index.md",
-     "duration_sec": 121,
-     "duration": "2:01",
-     "video_url": "https://www.youtube.com/watch?v=bngW6nIaGnQ",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=bngW6nIaGnQ"
-     }
-    },
-    {
      "date": "2026-12-17",
      "title": "长寿前沿日报｜12月17日：抑郁新药三期达标，六周比安慰剂多降3.94分",
      "scripture": "",
@@ -8709,7 +8693,7 @@
      }
     }
    ],
-   "count": 94,
+   "count": 93,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -10337,6 +10321,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "移民政策速报｜2026年12月18日：持预先假释离境可触发禁入期，新指引今日生效",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月十八日，星期五。本期主打：移民局发布新指引，持预先假释离境可触发非法滞留禁入期。",
+     "audio": "content/immigration/2026-12-18/audio.mp3",
+     "page": "content/immigration/2026-12-18/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "移民政策速报｜2026年12月17日：入籍申请表换新版，明年1月19日起只收新版",
      "scripture": "",
@@ -11105,7 +11105,7 @@
      }
     }
    ],
-   "count": 48,
+   "count": 49,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
