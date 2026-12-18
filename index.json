@@ -4515,6 +4515,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "美股盘后小结 12月18日：三大指数全线大涨+美光超预期却大跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月18日。周五三大指数全线大涨，三巫日成交放大，十一个板块全部上涨，美光财报超预期却大跌。",
+     "audio": "content/stocks-pm/2026-12-18/audio.mp3",
+     "page": "content/stocks-pm/2026-12-18/index.md",
+     "duration_sec": 73,
+     "duration": "1:13",
+     "video_url": "https://www.youtube.com/watch?v=ulUF_4djCeY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ulUF_4djCeY"
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "美股盘后小结 12月17日：三大指数全线大涨+半导体领涨美光超预期",
      "scripture": "",
@@ -5331,7 +5347,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
