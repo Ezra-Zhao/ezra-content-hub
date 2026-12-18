@@ -6175,6 +6175,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-17",
+     "title": "美国百指日报·晚间速报｜12月17日：初请降到18.1万股市暴涨，纳指升4.14%芯片领涨",
+     "scripture": "",
+     "theme": "> 初请降到18.1万人、费城新订单回升，股市暴涨：人工智能乐观情绪重燃、芯片大涨，纳指升4.14%；地产开工许可双降仍在探底。",
+     "audio": "content/fred-pm/2026-12-17/audio.mp3",
+     "page": "content/fred-pm/2026-12-17/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=F116k6r8OZ8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=F116k6r8OZ8"
+     }
+    },
+    {
      "date": "2026-12-16",
      "title": "美国百指日报·晚间速报｜12月16日：零售控制组升0.7%股市反弹，道指终结五连跌",
      "scripture": "",
@@ -7103,7 +7119,7 @@
      }
     }
    ],
-   "count": 58,
+   "count": 59,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7124,6 +7140,22 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-17",
+     "title": "长寿前沿日报｜12月17日：抑郁新药三期达标，六周比安慰剂多降3.94分",
+     "scripture": "",
+     "theme": "本期：Xenon公司2026-12-16公告X-NOVA2三期顶线，357名重性抑郁成人（179对178），azetukalner每天20毫克单药第6周汉密尔顿抑郁量表下降12.28对8.33、校正差-3.94，第1周差-3.22；因不良事件停药19.8%对1.7%，企业公告口径、未经同行评审、尚未获批。快讯：《衰老临床与实验研究》跨国队列77887名50岁及以上、4队列，3分制身体韧性评分满分全因死亡7.0/1000人年、0分58.4，每低1分风险比1.45，观察性不等于因果。轮换位：《英国医学杂志》综述指生物年龄时钟至少21类、验证不足，尚不能指导个人临床决策。",
+     "audio": "content/longevity/2026-12-17/audio.mp3",
+     "page": "content/longevity/2026-12-17/index.md",
+     "duration_sec": 128,
+     "duration": "2:08",
+     "video_url": "https://www.youtube.com/watch?v=ZbkkAgmFPm8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ZbkkAgmFPm8"
+     }
+    },
     {
      "date": "2026-12-16",
      "title": "长寿前沿日报｜12月16日：七十岁后内在能力可测又可改，鱼油组三年小幅向好",
@@ -8581,7 +8613,7 @@
      }
     }
    ],
-   "count": 91,
+   "count": 92,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8616,6 +8648,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=m3HrCZxMC_Y"
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "title": "硅谷科技日报·晚间版｜12月17日：谷歌新语音模型，能一边听一边说",
+     "scripture": "",
+     "theme": "谷歌发布能一边听一边说的全双工语音模型、第三方榜拿第一；CISA在野利用目录今日更新新增3条，Barracuda邮件网关与PingAM两条高危、期限只到12月20日；Claude Code今日新版，论文测AI自我改进的风险态度。",
+     "audio": "content/silicon-valley/2026-12-17-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-17-pm/index.md",
+     "duration_sec": 95,
+     "duration": "1:35",
+     "video_url": "https://www.youtube.com/watch?v=Rk3MPB-Vn2A",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Rk3MPB-Vn2A"
      }
     },
     {
@@ -10155,7 +10203,7 @@
      }
     }
    ],
-   "count": 97,
+   "count": 98,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10176,6 +10224,22 @@
    "desc": "移民政策速报：美国移民政策与法规变化解读。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-17",
+     "title": "移民政策速报｜2026年12月17日：入籍申请表换新版，明年1月19日起只收新版",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月十七日，星期四。本期主打：移民局发布入籍申请表新版，新增社交媒体账号等审查信息。",
+     "audio": "content/immigration/2026-12-17/audio.mp3",
+     "page": "content/immigration/2026-12-17/index.md",
+     "duration_sec": 133,
+     "duration": "2:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-16",
      "title": "移民政策速报｜2026年12月16日：苏丹临时保护身份将终止，明年2月15日生效",
@@ -10929,7 +10993,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 48,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
@@ -10950,6 +11014,22 @@
    "desc": "湾区福利与生活资讯速报：福利、补助与生活信息。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-17",
+     "title": "湾区福利速报｜2026年12月17日：2个新机会：圣何塞玩具发放周日开场，登记还开着",
+     "scripture": "",
+     "theme": "【主打】第五届 San Jose Toy Drive 12月20日在 SPARK Social 开场——领玩具须先到官网登记选时段、名额有限；另有圣心节日食物盒今日起三天发放提醒与家得宝免费儿童工坊1月2日预告",
+     "audio": "content/bay-area-benefits/2026-12-17/audio.mp3",
+     "page": "content/bay-area-benefits/2026-12-17/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=Wb727IU4fPM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Wb727IU4fPM"
+     }
+    },
     {
      "date": "2026-12-14",
      "title": "湾区福利速报｜2026年12月14日：2个新机会：圣诞玩具发放须先登记",
@@ -11255,7 +11335,7 @@
      }
     }
    ],
-   "count": 19,
+   "count": 20,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"

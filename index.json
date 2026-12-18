@@ -6175,6 +6175,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-17",
+     "title": "美国百指日报·晚间速报｜12月17日：初请降到18.1万股市暴涨，纳指升4.14%芯片领涨",
+     "scripture": "",
+     "theme": "> 初请降到18.1万人、费城新订单回升，股市暴涨：人工智能乐观情绪重燃、芯片大涨，纳指升4.14%；地产开工许可双降仍在探底。",
+     "audio": "content/fred-pm/2026-12-17/audio.mp3",
+     "page": "content/fred-pm/2026-12-17/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=F116k6r8OZ8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=F116k6r8OZ8"
+     }
+    },
+    {
      "date": "2026-12-16",
      "title": "美国百指日报·晚间速报｜12月16日：零售控制组升0.7%股市反弹，道指终结五连跌",
      "scripture": "",
@@ -7103,7 +7119,7 @@
      }
     }
    ],
-   "count": 58,
+   "count": 59,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8597,7 +8613,7 @@
      }
     }
    ],
-   "count": 91,
+   "count": 92,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8620,22 +8636,6 @@
    "episodes": [
     {
      "date": "2026-12-17",
-     "title": "硅谷科技日报·晚间版｜12月17日：谷歌新语音模型，能一边听一边说",
-     "scripture": "",
-     "theme": "这里是《硅谷科技日报》晚间版。今天是2026年12月17日，星期四。头条：谷歌新语音模型，能一边听一边说。",
-     "audio": "content/silicon-valley/2026-12-17-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-17-pm/index.md",
-     "duration_sec": 95,
-     "duration": "1:35",
-     "video_url": "https://www.youtube.com/watch?v=Rk3MPB-Vn2A",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Rk3MPB-Vn2A"
-     }
-    },
-    {
-     "date": "2026-12-17",
      "title": "硅谷科技日报｜12月17日：两天找出上百个零日漏洞",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月17日，星期四。头条：两天找出上百个零日漏洞。",
@@ -8648,6 +8648,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=m3HrCZxMC_Y"
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "title": "硅谷科技日报·晚间版｜12月17日：谷歌新语音模型，能一边听一边说",
+     "scripture": "",
+     "theme": "谷歌发布能一边听一边说的全双工语音模型、第三方榜拿第一；CISA在野利用目录今日更新新增3条，Barracuda邮件网关与PingAM两条高危、期限只到12月20日；Claude Code今日新版，论文测AI自我改进的风险态度。",
+     "audio": "content/silicon-valley/2026-12-17-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-17-pm/index.md",
+     "duration_sec": 95,
+     "duration": "1:35",
+     "video_url": "https://www.youtube.com/watch?v=Rk3MPB-Vn2A",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Rk3MPB-Vn2A"
      }
     },
     {
@@ -10217,11 +10233,11 @@
      "page": "content/immigration/2026-12-17/index.md",
      "duration_sec": 133,
      "duration": "2:13",
-     "video_url": "https://www.youtube.com/watch?v=wSSLPnqMiy4",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=wSSLPnqMiy4"
+      "youtube": ""
      }
     },
     {
