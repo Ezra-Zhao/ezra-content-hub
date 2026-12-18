@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-18",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5353,6 +5353,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "《美国百指日报》2026-12-18｜经常账户赤字扩大39%至3614亿美元，逆回购再翻倍至195亿美元",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-18｜经常账户赤字扩大39%至3614亿美元，逆回购再翻倍至195亿美元",
+     "audio": "content/fred-am/2026-12-18/audio.mp3",
+     "page": "content/fred-am/2026-12-18/index.md",
+     "duration_sec": 327,
+     "duration": "5:27",
+     "video_url": "https://www.youtube.com/watch?v=YDuX6Isxesw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=YDuX6Isxesw"
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "《美国百指日报》2026-12-17｜隔夜逆回购一夜跳增近30倍至98.71亿美元，初请却降到18.1万",
      "scripture": "",
@@ -6201,7 +6217,7 @@
      }
     }
    ],
-   "count": 53,
+   "count": 54,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -12024,6 +12040,16 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "第9篇：生来瞎眼的人，看见了",
+     "scripture": "约翰福音 9:1-41",
+     "theme": "约翰福音第九章：生来瞎眼的人往西罗亚池一洗就看见了，却被宗教领袖反复审问、最后赶了出去；耶稣亲自找到他——从前我是瞎眼的，如今能看见了，是全章最结实的一句话。",
+     "audio": "content/audiobook-john/2026-12-18-ch09/audio.mp3",
+     "page": "content/audiobook-john/2026-12-18-ch09/index.md",
+     "duration_sec": 880,
+     "duration": "14:40"
+    },
+    {
      "date": "2026-12-09",
      "title": "第8篇：没有人定你的罪吗",
      "scripture": "约翰福音 8:1-36",
@@ -12104,7 +12130,7 @@
      "duration": "16:02"
     }
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "yishixianfeng",

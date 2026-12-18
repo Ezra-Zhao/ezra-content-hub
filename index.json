@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-18",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5353,6 +5353,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "《美国百指日报》2026-12-18｜经常账户赤字扩大39%至3614亿美元，逆回购再翻倍至195亿美元",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-18｜经常账户赤字扩大39%至3614亿美元，逆回购再翻倍至195亿美元",
+     "audio": "content/fred-am/2026-12-18/audio.mp3",
+     "page": "content/fred-am/2026-12-18/index.md",
+     "duration_sec": 327,
+     "duration": "5:27",
+     "video_url": "https://www.youtube.com/watch?v=YDuX6Isxesw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=YDuX6Isxesw"
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "《美国百指日报》2026-12-17｜隔夜逆回购一夜跳增近30倍至98.71亿美元，初请却降到18.1万",
      "scripture": "",
@@ -6201,7 +6217,7 @@
      }
     }
    ],
-   "count": 53,
+   "count": 54,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
