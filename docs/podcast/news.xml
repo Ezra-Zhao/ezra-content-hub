@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 21:57:24 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:45:52 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>新闻矩阵｜12月18日早间版：欧盟对TikTok开出逾二十亿美元罚单，日本央行加息至三十一年新高，美光创纪录财报难挡盘前跌百分之五</title>
+      <description>新闻矩阵｜12月18日早间版：欧盟对TikTok开出逾二十亿美元罚单，日本央行加息至三十一年新高，美光创纪录财报难挡盘前跌百分之五</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-am-2026-12-18</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-am/2026-12-18/audio.mp3" length="4227700" type="audio/mpeg"/>
+      <itunes:duration>4:24</itunes:duration>
+    </item>
     <item>
       <title>新闻矩阵｜12月17日晚间版：国会两院推翻特朗普否决爱泼斯坦档案法成法，霍尔木兹二十四小时至少八艘油轮遇袭布伦特涨百分之四，美股大涨美光财报超预期盘后回落</title>
       <description>新闻矩阵｜12月17日晚间版：国会两院推翻特朗普否决爱泼斯坦档案法成法，霍尔木兹二十四小时至少八艘油轮遇袭布伦特涨百分之四，美股大涨美光财报超预期盘后回落</description>

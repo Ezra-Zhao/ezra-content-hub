@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-18",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "新闻矩阵｜12月18日早间版：欧盟对TikTok开出逾二十亿美元罚单，日本央行加息至三十一年新高，美光创纪录财报难挡盘前跌百分之五",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月18日早间版：欧盟对TikTok开出逾二十亿美元罚单，日本央行加息至三十一年新高，美光创纪录财报难挡盘前跌百分之五",
+     "audio": "content/news-am/2026-12-18/audio.mp3",
+     "page": "content/news-am/2026-12-18/index.md",
+     "duration_sec": 264,
+     "duration": "4:24",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "新闻矩阵｜12月17日早间版：霍尔木兹两油轮触雷起火，特朗普否决爱泼斯坦档案法众院今表决推翻，英伟达二亿美元被盗芯片在加州追回",
      "scripture": "",
@@ -3769,7 +3785,7 @@
      }
     }
    ],
-   "count": 44,
+   "count": 45,
    "related": [
     "fred-am",
     "fred-pm",
