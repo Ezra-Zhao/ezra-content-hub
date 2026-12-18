@@ -4499,6 +4499,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-17",
+     "title": "美股盘后小结 12月17日：三大指数全线大涨+半导体领涨美光超预期",
+     "scripture": "",
+     "theme": "美股盘后小结，12月17日。周四三大指数全线大涨，道指涨逾一千点，半导体与人工智能芯片领涨。",
+     "audio": "content/stocks-pm/2026-12-17/audio.mp3",
+     "page": "content/stocks-pm/2026-12-17/index.md",
+     "duration_sec": 76,
+     "duration": "1:16",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-16",
      "title": "美股盘后小结 12月16日：两连跌后反弹科技领涨+捷普大涨近两成",
      "scripture": "",
@@ -5299,7 +5315,7 @@
      }
     }
    ],
-   "count": 50,
+   "count": 51,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
