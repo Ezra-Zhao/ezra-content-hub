@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 21:44:07 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:02:39 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月19日：新模型价格不变，干活却省了四成</title>
+      <description>这里是《硅谷科技日报》。今天是2026年12月19日，星期六。头条：新模型价格不变，干活却省了四成。</description>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-19</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-19/audio.mp3" length="1018793" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月18日：新语音模型，能看能听能说</title>
       <description>OpenAI发布能看能听能说的全双工视频语音模型、付费版今天默认启用；CISA在野利用目录更新到2026.12.18版新增10条，Mitel协作平台占8条、期限只到12月21日；Claude Code今日新版，论文给AI剪视频立全流程考卷。</description>
