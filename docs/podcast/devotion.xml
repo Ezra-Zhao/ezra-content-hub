@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 01:40:08 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:32:42 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 安然入睡｜诗篇131:2：我的心平稳安静，好像断过奶的孩子在他母亲的怀中｜睡前灵修</title>
+      <description>诗篇131:2：周六的夜里把心放安静——我的心平稳安静，好像断过奶的孩子在他母亲的怀中，讲解与祷告均为原创。 经文：诗篇 131:2（和合本）</description>
+      <pubDate>Sat, 19 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-19</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-19/audio.mp3" length="1886711" type="audio/mpeg"/>
+      <itunes:duration>1:58</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 不胆怯的心｜提摩太后书1:7：神赐给我们刚强、仁爱、谨守的心｜午间灵修</title>
       <description>提摩太后书1:7：神赐给我们不是胆怯的心，乃是刚强、仁爱、谨守的心——周六中午心里仍有不敢面对的事时，先认定胆怯不是神赐的，靠着刚强站稳、带着仁爱对人、凭着谨守清明，就能平静地去做；讲解与祷告均为原创。 经文：提摩太后书 1:7（和合本）</description>
       <pubDate>Sat, 19 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-19</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-19/audio.mp3" length="2468928" type="audio/mpeg"/>
       <itunes:duration>2:34</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不怕缺乏｜诗篇23:1：耶和华是我的牧者，我必不致缺乏｜晨起读经</title>
+      <description>诗篇23:1：周末清晨先把缺乏的焦虑放下——耶和华是我的牧者，我必不致缺乏，讲解与祷告均为原创。 经文：诗篇 23:1（和合本）</description>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-19</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-19/audio.mp3" length="2261621" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
     </item>
     <item>
       <title>[PM] 安然入睡｜诗篇16:7-8：我将耶和华常摆在我面前，我便不致摇动｜睡前灵修</title>
