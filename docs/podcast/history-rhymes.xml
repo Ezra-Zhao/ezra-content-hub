@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 20:27:45 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:07:11 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《弹古论今》2026-12-18｜粮食写进国家安全：农业法案八十八比九，对照汉文帝朝晁错《论贵粟疏》｜12月18日</title>
+      <description>参议院 12 月 18 日以 88 比 9 通过《农业、食品与国家安全法》（H.R.11270，众院 12 月 11 日已以 376 比 43 通过），结束 2018 年法案 2023 年到期后靠临时延期撑三年的空窗：SNAP 州成本分担推迟两年至 2030 财年、E15 乙醇汽油全年可售、农业贷款与灾害救助扩围，特朗普已表态签署。对照汉文帝朝：文帝二年（前 178）劝农诏「农，天下之大本也」，贾谊《论积贮疏》「夫积贮者，天下之大命也」，晁错《论贵粟疏》主张入粟拜爵、以爵换粮实仓廪——粮食先是安全问题，然后才是市场问题。开工查账两条到期预判：一错（12-12 换俘每方 ≥1,500 人，实交 1,002 人，认账）、一半中（12-15 第二波写死 501 人、实交 502 人）；四条新预判按方法第二版登记。</description>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-12-18</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-18/audio.mp3" length="8385324" type="audio/mpeg"/>
+      <itunes:duration>17:28</itunes:duration>
+    </item>
     <item>
       <title>《弹古论今》2026-12-17｜总统的否决被自家人推翻了：415 比 5 与 98 比 1，对照唐代封驳与袁高扣诏｜12月17日</title>
       <description>特朗普 12 月 16 日深夜在午夜自动生效期限前不到一小时否决《爱泼斯坦档案透明法第二案》，12 月 17 日众议院以 415 比 5、参议院以 98 比 1 推翻否决——其第二任期首次否决被推翻，议长约翰逊亦投推翻票；法案授权州检察长、受害者与议员就司法部扣留、涂黑、拖延文件起诉司法部。对照唐代门下省封驳制度：贞元元年（785）给事中袁高扣下德宗任命卢杞为饶州刺史的诏书（《旧唐书》「诏出，执之不下」），谏官接力、宰相李勉以「天下失望」作结，德宗「遂追饶州制」。规律：纠错制度纸面写的是程序，骨子里算的是代价。开工查账六条预判全中（G20 到期四条＋卢特尼克作证、NDAA 暂停表决提前两条，均为程序型）；四条新预判按方法第二版登记。</description>

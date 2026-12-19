@@ -11547,7 +11547,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 36,
+   "count": 37,
    "related": [
     "news-am",
     "news-pm",
@@ -11558,6 +11558,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-18",
+     "title": "《弹古论今》12月18日｜粮食写进国家安全：农业法案88比9，对照汉文帝朝晁错《论贵粟疏》",
+     "scripture": "",
+     "theme": "参院88–9通过五年期农业法案、结束八年空窗，食品与国家安全并列入法案名；对照文帝劝农诏与晁错入粟拜爵、贾谊论积贮——粮食先是安全、然后才是市场。开工查账一错一半中，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-18/audio.mp3",
+     "page": "content/history-rhymes/2026-12-18/index.md",
+     "duration_sec": 1048,
+     "duration": "17:28",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-17",
      "title": "《弹古论今》12月17日｜总统的否决被自家人推翻了：415比5与98比1，对照唐代封驳与袁高扣诏",
