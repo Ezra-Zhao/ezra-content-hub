@@ -4515,6 +4515,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "美股盘后小结 12月18日：三大指数全线大涨+美光超预期却大跌",
+     "scripture": "",
+     "theme": "美股盘后小结，12月18日。周五三大指数全线大涨，三巫日成交放大，十一个板块全部上涨，美光财报超预期却大跌。",
+     "audio": "content/stocks-pm/2026-12-18/audio.mp3",
+     "page": "content/stocks-pm/2026-12-18/index.md",
+     "duration_sec": 73,
+     "duration": "1:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "美股盘后小结 12月17日：三大指数全线大涨+半导体领涨美光超预期",
      "scripture": "",
@@ -5331,7 +5347,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -6238,6 +6254,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-18",
+     "title": "美国百指日报·晚间速报｜12月18日：信心终值上修至56.4股市三连涨，领先指数却降0.5%",
+     "scripture": "",
+     "theme": "> 消费者信心终值上修到56.4、股市三连涨收官全周，但谘商会领先指数降0.5%，两组信号并不一致；经常账户赤字扩大到3614亿美元。",
+     "audio": "content/fred-pm/2026-12-18/audio.mp3",
+     "page": "content/fred-pm/2026-12-18/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=Kiy0-mKeO1Q",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Kiy0-mKeO1Q"
+     }
+    },
     {
      "date": "2026-12-17",
      "title": "美国百指日报·晚间速报｜12月17日：初请降到18.1万股市暴涨，纳指升4.14%芯片领涨",
@@ -7183,7 +7215,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 60,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7218,6 +7250,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=bngW6nIaGnQ"
+     }
+    },
+    {
+     "date": "2026-12-18",
+     "title": "长寿前沿日报·晚间版｜12月18日：首款XIa因子抑制剂获批防中风，中风风险降26%",
+     "scripture": "",
+     "theme": "本期：JAMA 2026-12-18报道FDA批准首款XIa因子抑制剂Sunharbo，OCEANIC-STROKE三期约12300人，中位随访19个月，缺血性中风6.2%对8.4%，风险降26%。后续：Glemway自费价首填149美元、后续299美元。快讯：CDC更新麻疹9210例、死亡22例。长寿科学：Nature Aging 1057人脑甲基化图谱，899个位点与阿尔茨海默病病理相关，观察性不等于因果。",
+     "audio": "content/longevity/2026-12-18-pm/audio.mp3",
+     "page": "content/longevity/2026-12-18-pm/index.md",
+     "duration_sec": 100,
+     "duration": "1:40",
+     "video_url": "https://www.youtube.com/watch?v=n0OUnGb0I7c",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=n0OUnGb0I7c"
      }
     },
     {
@@ -8709,7 +8757,7 @@
      }
     }
    ],
-   "count": 94,
+   "count": 95,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8744,6 +8792,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=bLjWaSDH4uo"
+     }
+    },
+    {
+     "date": "2026-12-18",
+     "title": "硅谷科技日报·晚间版｜12月18日：新语音模型，能看能听能说",
+     "scripture": "",
+     "theme": "OpenAI发布能看能听能说的全双工视频语音模型、付费版今天默认启用；CISA在野利用目录更新到2026.12.18版新增10条，Mitel协作平台占8条、期限只到12月21日；Claude Code今日新版，论文给AI剪视频立全流程考卷。",
+     "audio": "content/silicon-valley/2026-12-18-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-18-pm/index.md",
+     "duration_sec": 94,
+     "duration": "1:34",
+     "video_url": "https://www.youtube.com/watch?v=Ef4kIkqyFIg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Ef4kIkqyFIg"
      }
     },
     {
@@ -10315,7 +10379,7 @@
      }
     }
    ],
-   "count": 99,
+   "count": 100,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10336,6 +10400,22 @@
    "desc": "移民政策速报：美国移民政策与法规变化解读。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-18",
+     "title": "移民政策速报｜2026年12月18日：持预先假释离境可触发禁入期，新指引今日生效",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月十八日，星期五。本期主打：移民局发布新指引，持预先假释离境可触发非法滞留禁入期。",
+     "audio": "content/immigration/2026-12-18/audio.mp3",
+     "page": "content/immigration/2026-12-18/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-17",
      "title": "移民政策速报｜2026年12月17日：入籍申请表换新版，明年1月19日起只收新版",
@@ -11105,7 +11185,7 @@
      }
     }
    ],
-   "count": 48,
+   "count": 49,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
@@ -12282,16 +12362,8 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 53,
+   "count": 52,
    "items": [
-    {
-     "date": "2026-12-18",
-     "title": "沿海洪水提示明天生效：湾岸先防漫水，观察延到圣诞节后",
-     "scripture": "",
-     "author": "Guangyi Zhao",
-     "path": "articles/baylocal/2026-12-18-coastal-flood-advisory.md",
-     "page": "articles/baylocal/2026-12-18-coastal-flood-advisory.html"
-    },
     {
      "date": "2026-12-17",
      "title": "I-280周末施工改版：30小时只留一车道，连接匝道保持开放",

@@ -4523,11 +4523,11 @@
      "page": "content/stocks-pm/2026-12-18/index.md",
      "duration_sec": 73,
      "duration": "1:13",
-     "video_url": "https://www.youtube.com/watch?v=ulUF_4djCeY",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=ulUF_4djCeY"
+      "youtube": ""
      }
     },
     {
@@ -6255,6 +6255,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-18",
+     "title": "美国百指日报·晚间速报｜12月18日：信心终值上修至56.4股市三连涨，领先指数却降0.5%",
+     "scripture": "",
+     "theme": "> 消费者信心终值上修到56.4、股市三连涨收官全周，但谘商会领先指数降0.5%，两组信号并不一致；经常账户赤字扩大到3614亿美元。",
+     "audio": "content/fred-pm/2026-12-18/audio.mp3",
+     "page": "content/fred-pm/2026-12-18/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=Kiy0-mKeO1Q",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Kiy0-mKeO1Q"
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "美国百指日报·晚间速报｜12月17日：初请降到18.1万股市暴涨，纳指升4.14%芯片领涨",
      "scripture": "",
@@ -7199,7 +7215,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 60,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7220,6 +7236,22 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-18",
+     "title": "长寿前沿日报｜12月18日：双成分减重药获批，68周平均减重20.4%",
+     "scripture": "",
+     "theme": "本期：FDA 2026-12-17批准Novo Nordisk的Glemway（司美格鲁肽+卡格林肽）每周一次注射，首款GLP-1受体激动剂+胰淀素类似物组合减重药，REDEFINE 1共3417名无2型糖尿病成人68周平均减重20.4%对安慰剂3.0%，带甲状腺肿瘤黑框警告。快讯：NEJM的STAREE随机试验9971名70岁及以上成人，阿托伐他汀40毫克每日中位随访5.9年，心血管事件297对412、风险比0.70，但无失能生存637对676差异不显著。轮换位：罗切斯特大学SIRT6小鼠研究，更偏向DNA修复的雄鼠中位寿命反而短10%，仅小鼠证据、因果未证明。",
+     "audio": "content/longevity/2026-12-18/audio.mp3",
+     "page": "content/longevity/2026-12-18/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "https://www.youtube.com/watch?v=bngW6nIaGnQ",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=bngW6nIaGnQ"
+     }
+    },
     {
      "date": "2026-12-18",
      "title": "长寿前沿日报·晚间版｜12月18日：首款XIa因子抑制剂获批防中风，中风风险降26%",
@@ -8725,7 +8757,7 @@
      }
     }
    ],
-   "count": 93,
+   "count": 95,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -10347,7 +10379,7 @@
      }
     }
    ],
-   "count": 99,
+   "count": 100,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
