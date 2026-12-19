@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-19",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-19",
+     "title": "新闻矩阵｜12月19日早间版：世界人工智能合作组织在上海启动实质运行，美股三连涨安索匹克市值首破两万亿美元，参院八十八比九通过农业法案",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月19日早间版：世界人工智能合作组织在上海启动实质运行，美股三连涨安索匹克市值首破两万亿美元，参院八十八比九通过农业法案",
+     "audio": "content/news-am/2026-12-19/audio.mp3",
+     "page": "content/news-am/2026-12-19/index.md",
+     "duration_sec": 364,
+     "duration": "6:04",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-18",
      "title": "新闻矩阵｜12月18日早间版：欧盟对TikTok开出逾二十亿美元罚单，日本央行加息至三十一年新高，美光创纪录财报难挡盘前跌百分之五",
      "scripture": "",
@@ -3785,7 +3801,7 @@
      }
     }
    ],
-   "count": 45,
+   "count": 46,
    "related": [
     "fred-am",
     "fred-pm",
