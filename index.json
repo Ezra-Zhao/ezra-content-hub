@@ -7285,6 +7285,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-19",
+     "title": "长寿前沿日报｜12月19日：干燥综合征迎来首款靶向药，每月打一针",
+     "scripture": "",
+     "theme": "本期：诺华2026-12-15宣布FDA批准Khondaya（ianalumab）治成人重度干燥综合征，美国首款针对该病的靶向治疗，每4周皮下注射300毫克；两项三期共779人，48周多降1.3分与1.0分，重度亚组多降2.8分，但关键次要终点未显著、效应偏小。快讯：CDC麻疹9210例、周增1382例、死亡22例、住院930例。轮换位：《细胞代谢》百岁老人肠道菌研究，仅小鼠干预加人体观察、未证明延寿。",
+     "audio": "content/longevity/2026-12-19/audio.mp3",
+     "page": "content/longevity/2026-12-19/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=JvHZF9YmpKE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=JvHZF9YmpKE"
+     }
+    },
+    {
      "date": "2026-12-18",
      "title": "长寿前沿日报｜12月18日：双成分减重药获批，68周平均减重20.4%",
      "scripture": "",
@@ -8805,7 +8821,7 @@
      }
     }
    ],
-   "count": 95,
+   "count": 96,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
