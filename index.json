@@ -12586,8 +12586,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 54,
+   "count": 55,
    "items": [
+    {
+     "date": "2026-12-20",
+     "title": "大风提示今天下午生效：圣克拉拉谷阵风45英里，今晚起还有大浪预警",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-20-wind-advisory-afternoon.md",
+     "page": "articles/baylocal/2026-12-20-wind-advisory-afternoon.html"
+    },
     {
      "date": "2026-12-19",
      "title": "沿海洪水提示今天已生效：湾岸先防漫水，明天还有大风",
