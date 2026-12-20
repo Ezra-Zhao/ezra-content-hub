@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 09:41:38 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:17:51 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月20日：重症流感用奥司他韦，90天生存没改善</title>
+      <description>本期：《柳叶刀》REMAP-CAP多国随机试验442名12岁及以上需器官支持的重症流感患者、139个中心、18个国家，90天死亡无抗病毒组约14%、5天组约20%、10天组约19%，校正比值比2.13与2.17、有害概率大于98%试验提前停，开放标签仅限重症人群、不等于轻症结论。快讯：npj Aging英国生物银行465160人，生物年龄加速与新发主动脉瓣狭窄风险升高相关，49809人蛋白组找到141种共同蛋白，观察性不等于因果。轮换位：JAMA Ophthalmology组织工程角膜移植物9名成人早期试验，眼表评分3个月改善3.6分、12个月仍低2.8分，非随机小样本。</description>
+      <pubDate>Sun, 20 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-20</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-20/audio.mp3" length="1797062" type="audio/mpeg"/>
+      <itunes:duration>1:52</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月19日：首款BTK抑制剂获批治脑淋巴瘤，缓解率68%</title>
       <description>本期：企业2026-12-19公告FDA加速批准Velexbru（tirabrutinib）治至少接受过一线治疗的成人原发中枢神经系统淋巴瘤，美国首款获批治该病的BTK抑制剂；二期总缓解率68%、完全缓解45%、中位缓解持续9.3个月，加速批准仍待后续试验验证临床获益。快讯：耶鲁团队Nature Medicine汇总51项研究与16种衰老时钟，运动加健康饮食常伴内在年龄更年轻、市售补充剂未测出效果，时钟变化不等于延寿。轮换位：CDC流感周报一周住院20340例，65岁以上住院率每10万人19.7例为总体三倍多。</description>
