@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-20",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5433,6 +5433,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "《美国百指日报》2026-12-20｜周日无新数据、快照几乎未变，全周看点压在周三国内生产总值与核心物价",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-20｜周日无新数据、快照几乎未变，全周看点压在周三国内生产总值与核心物价",
+     "audio": "content/fred-am/2026-12-20/audio.mp3",
+     "page": "content/fred-am/2026-12-20/index.md",
+     "duration_sec": 286,
+     "duration": "4:46",
+     "video_url": "https://www.youtube.com/watch?v=Phru-bZVZ5Y",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Phru-bZVZ5Y"
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "《美国百指日报》2026-12-19｜逆回购单日蒸发97.6%至4.68亿美元，信心终值56.4超预期、股市三连涨",
      "scripture": "",
@@ -6313,7 +6329,7 @@
      }
     }
    ],
-   "count": 55,
+   "count": 56,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
