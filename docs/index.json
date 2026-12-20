@@ -7349,6 +7349,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "长寿前沿日报｜12月20日：重症流感用奥司他韦，90天生存没改善",
+     "scripture": "",
+     "theme": "本期：《柳叶刀》REMAP-CAP多国随机试验442名12岁及以上需器官支持的重症流感患者、139个中心、18个国家，90天死亡无抗病毒组约14%、5天组约20%、10天组约19%，校正比值比2.13与2.17、有害概率大于98%试验提前停，开放标签仅限重症人群、不等于轻症结论。快讯：npj Aging英国生物银行465160人，生物年龄加速与新发主动脉瓣狭窄风险升高相关，49809人蛋白组找到141种共同蛋白，观察性不等于因果。轮换位：JAMA Ophthalmology组织工程角膜移植物9名成人早期试验，眼表评分3个月改善3.6分、12个月仍低2.8分，非随机小样本。",
+     "audio": "content/longevity/2026-12-20/audio.mp3",
+     "page": "content/longevity/2026-12-20/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=xWutRGKXIKs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=xWutRGKXIKs"
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "长寿前沿日报｜12月19日：干燥综合征迎来首款靶向药，每月打一针",
      "scripture": "",
@@ -8901,7 +8917,7 @@
      }
     }
    ],
-   "count": 97,
+   "count": 98,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -10593,6 +10609,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "移民政策速报｜2026年12月20日：旅行证件申请表新版明日起只收新版，旧版将被拒收",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月二十日，星期日。本期主打日历：旅行证件申请表新版，明天起只收新版，旧版将被拒收。",
+     "audio": "content/immigration/2026-12-20/audio.mp3",
+     "page": "content/immigration/2026-12-20/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "移民政策速报｜2026年12月19日：国务院认定索马里难民构成严重外交后果，为遣返程序铺路",
      "scripture": "",
@@ -11393,7 +11425,7 @@
      }
     }
    ],
-   "count": 50,
+   "count": 51,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
