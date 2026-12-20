@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-20",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "新闻矩阵｜12月20日早间版：参院凌晨封杀国防授权法案六十五年惯例告终，众院周一表决五项芯片出口法案，法国抗议六百六十二人被捕",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月20日早间版：参院凌晨封杀国防授权法案六十五年惯例告终，众院周一表决五项芯片出口法案，法国抗议六百六十二人被捕",
+     "audio": "content/news-am/2026-12-20/audio.mp3",
+     "page": "content/news-am/2026-12-20/index.md",
+     "duration_sec": 280,
+     "duration": "4:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "新闻矩阵｜12月19日早间版：世界人工智能合作组织在上海启动实质运行，美股三连涨安索匹克市值首破两万亿美元，参院八十八比九通过农业法案",
      "scripture": "",
@@ -3801,7 +3817,7 @@
      }
     }
    ],
-   "count": 46,
+   "count": 47,
    "related": [
     "fred-am",
     "fred-pm",
@@ -3820,6 +3836,22 @@
    "desc": "每日 21 点综合新闻播报：当日要闻收官与次日日程。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-19",
+     "title": "新闻矩阵｜12月19日晚间版：菲律宾副总统莎拉杜特尔特弹劾审判被判有罪，扎卢日内辞任乌克兰驻英大使，美疾控上调今年麻疹死亡至二十二人",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月19日晚间版：菲律宾副总统莎拉杜特尔特弹劾审判被判有罪，扎卢日内辞任乌克兰驻英大使，美疾控上调今年麻疹死亡至二十二人",
+     "audio": "content/news-pm/2026-12-19/audio.mp3",
+     "page": "content/news-pm/2026-12-19/index.md",
+     "duration_sec": 238,
+     "duration": "3:58",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-18",
      "title": "新闻矩阵｜12月18日晚间版：参议院八十八对九通过五年农业法案送特朗普签署，曼吉奥内联邦判刑三十五年五个月，北海道强震触发后续地震提示，美股三连涨布伦特收九十点零二美元",
@@ -8875,6 +8907,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "硅谷科技日报｜12月20日：有声视频按秒卖，一秒八美分",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月20日，星期日。头条：有声视频按秒卖，一秒八美分。",
+     "audio": "content/silicon-valley/2026-12-20/audio.mp3",
+     "page": "content/silicon-valley/2026-12-20/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=L0SdKMKTcgI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=L0SdKMKTcgI"
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "硅谷科技日报｜12月19日：新模型价格不变，干活却省了四成",
      "scripture": "",
@@ -10507,7 +10555,7 @@
      }
     }
    ],
-   "count": 102,
+   "count": 103,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -11691,7 +11739,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 37,
+   "count": 38,
    "related": [
     "news-am",
     "news-pm",
@@ -11702,6 +11750,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-19",
+     "title": "《弹古论今》12月19日｜接班人的大场子：万斯凤凰城试水2028，对照唐太宗朝李泰争储",
+     "scripture": "",
+     "theme": "万斯在 AmericaFest 攒声望试水 2028、民调居次、特朗普不背书、现场挨嘘；对照李泰开文学馆修括地志急营储位反失位、太宗立不争的李治并定「可经营而得两弃之」永法。开工查账三条全中，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-19/audio.mp3",
+     "page": "content/history-rhymes/2026-12-19/index.md",
+     "duration_sec": 327,
+     "duration": "5:27",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-18",
      "title": "《弹古论今》12月18日｜粮食写进国家安全：农业法案88比9，对照汉文帝朝晁错《论贵粟疏》",
