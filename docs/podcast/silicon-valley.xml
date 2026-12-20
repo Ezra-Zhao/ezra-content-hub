@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 14:37:59 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:22:10 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月19日：三百亿参数开源模型，装进一张消费显卡</title>
+      <description>Meta发布约29.6B参数开源多模态模型Muse Glimmer 1.5、专为本地部署；虚拟化平台Xen Orchestra新披露9.8分高危漏洞今晚先升级；谷歌开源代码图工具SpannerCG，论文让视频世界模型在边缘提速。</description>
+      <pubDate>Sat, 19 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-19-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-19-pm/audio.mp3" length="745866" type="audio/mpeg"/>
+      <itunes:duration>1:33</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报｜12月19日：新模型价格不变，干活却省了四成</title>
       <description>这里是《硅谷科技日报》。今天是2026年12月19日，星期六。头条：新模型价格不变，干活却省了四成。</description>
