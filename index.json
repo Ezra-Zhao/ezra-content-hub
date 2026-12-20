@@ -11691,7 +11691,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 37,
+   "count": 38,
    "related": [
     "news-am",
     "news-pm",
@@ -11702,6 +11702,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-19",
+     "title": "《弹古论今》12月19日｜接班人的大场子：万斯凤凰城试水2028，对照唐太宗朝李泰争储",
+     "scripture": "",
+     "theme": "万斯在 AmericaFest 攒声望试水 2028、民调居次、特朗普不背书、现场挨嘘；对照李泰开文学馆修括地志急营储位反失位、太宗立不争的李治并定「可经营而得两弃之」永法。开工查账三条全中，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-19/audio.mp3",
+     "page": "content/history-rhymes/2026-12-19/index.md",
+     "duration_sec": 327,
+     "duration": "5:27",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-18",
      "title": "《弹古论今》12月18日｜粮食写进国家安全：农业法案88比9，对照汉文帝朝晁错《论贵粟疏》",
