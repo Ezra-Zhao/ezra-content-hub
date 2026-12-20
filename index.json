@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-20",
  "programs": [
   {
    "id": "devotion-am",
@@ -8891,6 +8891,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "硅谷科技日报｜12月20日：有声视频按秒卖，一秒八美分",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月20日，星期日。头条：有声视频按秒卖，一秒八美分。",
+     "audio": "content/silicon-valley/2026-12-20/audio.mp3",
+     "page": "content/silicon-valley/2026-12-20/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=L0SdKMKTcgI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=L0SdKMKTcgI"
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "硅谷科技日报｜12月19日：新模型价格不变，干活却省了四成",
      "scripture": "",
@@ -10523,7 +10539,7 @@
      }
     }
    ],
-   "count": 102,
+   "count": 103,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
