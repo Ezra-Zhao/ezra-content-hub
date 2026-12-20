@@ -6303,6 +6303,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-19",
+     "title": "美国百指日报·晚间速报｜12月19日：周六无新数据休市，逆回购蒸发97.6%至4.68亿美元，全周三连涨收官",
+     "scripture": "",
+     "theme": "> 周六无新数据、美股休市：逆回购一天从195.02亿美元回落到4.68亿美元，量摆价稳；全周股市三连涨收官，下周三GDP与核心PCE同场。",
+     "audio": "content/fred-pm/2026-12-19/audio.mp3",
+     "page": "content/fred-pm/2026-12-19/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=4_X01KZPjUM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=4_X01KZPjUM"
+     }
+    },
+    {
      "date": "2026-12-18",
      "title": "美国百指日报·晚间速报｜12月18日：信心终值上修至56.4股市三连涨，领先指数却降0.5%",
      "scripture": "",
@@ -7263,7 +7279,7 @@
      }
     }
    ],
-   "count": 60,
+   "count": 61,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7286,25 +7302,9 @@
    "episodes": [
     {
      "date": "2026-12-19",
-     "title": "长寿前沿日报·晚间版｜12月19日：首款BTK抑制剂获批治脑淋巴瘤，缓解率68%",
-     "scripture": "",
-     "theme": "本期：企业2026-12-19公告FDA加速批准Velexbru治复发原发中枢淋巴瘤，二期缓解率68%、完全缓解45%、缓解持续9.3个月，加速批准待验证。快讯：耶鲁汇总51项研究与16种衰老时钟，补充剂未动时钟、不等于延寿。轮换位：CDC流感一周住院20340例，老人住院率最高。",
-     "audio": "content/longevity/2026-12-19-pm/audio.mp3",
-     "page": "content/longevity/2026-12-19-pm/index.md",
-     "duration_sec": 91,
-     "duration": "1:31",
-     "video_url": "https://www.youtube.com/watch?v=hfoVwobS1Ws",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=hfoVwobS1Ws"
-     }
-    },
-    {
-     "date": "2026-12-19",
      "title": "长寿前沿日报｜12月19日：干燥综合征迎来首款靶向药，每月打一针",
      "scripture": "",
-     "theme": "本期：诺华2026-12-15宣布FDA批准Khondaya（ianalumab）治成人重度干燥综合征，美国首款针对该病的靶向治疗，每4周皮下注射300毫克；两项三期共779人，48周多降1.3分与1.0分，重度亚组多降2.8分，但关键次要终点未显著、效应偏小。快讯：CDC麻疹9210例、周增1382例、死亡22例、住院930例。轮换位：《细胞代谢》百岁老人肠道菌研究，仅小鼠干预加人体观察、未证明延寿。",
+     "theme": "本期：诺华2026-12-15宣布FDA批准Khondaya（ianalumab）治成人重度干燥综合征，美国首款针对该病的靶向治疗，每4周皮下注射300毫克；两项三期共779人，48周疾病活动指数比安慰剂多降1.3分（NEPTUNUS-1）与1.0分（NEPTUNUS-2），重度亚组多降2.8分，但症状自评等关键次要终点未显著、研究者称效应偏小。快讯：CDC 12月18日更新截至12月17日今年确认麻疹9210例、周增1382例、死亡22例、住院930例，96%与暴发相关。轮换位：《细胞代谢》研究，125名百岁老人肠道菌改造胆汁酸活性更高，老年小鼠植入工程菌20周后胰岛素敏感性改善，未证明让人长寿。",
      "audio": "content/longevity/2026-12-19/audio.mp3",
      "page": "content/longevity/2026-12-19/index.md",
      "duration_sec": 113,
@@ -7314,6 +7314,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=JvHZF9YmpKE"
+     }
+    },
+    {
+     "date": "2026-12-19",
+     "title": "长寿前沿日报·晚间版｜12月19日：首款BTK抑制剂获批治脑淋巴瘤，缓解率68%",
+     "scripture": "",
+     "theme": "本期：企业2026-12-19公告FDA加速批准Velexbru（tirabrutinib）治至少接受过一线治疗的成人原发中枢神经系统淋巴瘤，美国首款获批治该病的BTK抑制剂；二期总缓解率68%、完全缓解45%、中位缓解持续9.3个月，加速批准仍待后续试验验证临床获益。快讯：耶鲁团队Nature Medicine汇总51项研究与16种衰老时钟，运动加健康饮食常伴内在年龄更年轻、市售补充剂未测出效果，时钟变化不等于延寿。轮换位：CDC流感周报一周住院20340例，65岁以上住院率每10万人19.7例为总体三倍多。",
+     "audio": "content/longevity/2026-12-19-pm/audio.mp3",
+     "page": "content/longevity/2026-12-19-pm/index.md",
+     "duration_sec": 90,
+     "duration": "1:30",
+     "video_url": "https://www.youtube.com/watch?v=hfoVwobS1Ws",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=hfoVwobS1Ws"
      }
     },
     {
@@ -8837,7 +8853,7 @@
      }
     }
    ],
-   "count": 96,
+   "count": 97,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8860,22 +8876,6 @@
    "episodes": [
     {
      "date": "2026-12-19",
-     "title": "硅谷科技日报·晚间版｜12月19日：三百亿参数开源模型，装进一张消费显卡",
-     "scripture": "",
-     "theme": "Meta发布约29.6B参数开源多模态模型Muse Glimmer 1.5、专为本地部署；Xen Orchestra新披露9.8分漏洞今晚先升级；谷歌开源SpannerCG，论文让视频世界模型在边缘提速。",
-     "audio": "content/silicon-valley/2026-12-19-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-19-pm/index.md",
-     "duration_sec": 93,
-     "duration": "1:33",
-     "video_url": "https://www.youtube.com/watch?v=HIy71XLr7Eg",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=HIy71XLr7Eg"
-     }
-    },
-    {
-     "date": "2026-12-19",
      "title": "硅谷科技日报｜12月19日：新模型价格不变，干活却省了四成",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。今天是2026年12月19日，星期六。头条：新模型价格不变，干活却省了四成。",
@@ -8888,6 +8888,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=8pjTDqbDl3o"
+     }
+    },
+    {
+     "date": "2026-12-19",
+     "title": "硅谷科技日报·晚间版｜12月19日：三百亿参数开源模型，装进一张消费显卡",
+     "scripture": "",
+     "theme": "Meta发布约29.6B参数开源多模态模型Muse Glimmer 1.5、专为本地部署；虚拟化平台Xen Orchestra新披露9.8分高危漏洞今晚先升级；谷歌开源代码图工具SpannerCG，论文让视频世界模型在边缘提速。",
+     "audio": "content/silicon-valley/2026-12-19-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-19-pm/index.md",
+     "duration_sec": 93,
+     "duration": "1:33",
+     "video_url": "https://www.youtube.com/watch?v=HIy71XLr7Eg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=HIy71XLr7Eg"
      }
     },
     {
@@ -11313,7 +11329,7 @@
      }
     }
    ],
-   "count": 49,
+   "count": 50,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
