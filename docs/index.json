@@ -12714,8 +12714,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 55,
+   "count": 56,
    "items": [
+    {
+     "date": "2026-12-21",
+     "title": "沿海洪水提示持续到周三：今早高潮7.6英尺，周三起洪水观察到周六",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-21-coastal-flood-continues.md",
+     "page": "articles/baylocal/2026-12-21-coastal-flood-continues.html"
+    },
     {
      "date": "2026-12-20",
      "title": "大风提示今天下午生效：圣克拉拉谷阵风45英里，今晚起还有大浪预警",
