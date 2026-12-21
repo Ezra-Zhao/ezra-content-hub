@@ -5465,6 +5465,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "《美国百指日报》2026-12-21｜芝加哥联储活动指数11月降至负0.15、十月上修至0.00，周三国内生产总值与核心物价压轴",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-21｜芝加哥联储活动指数11月降至负0.15、十月上修至0.00，周三国内生产总值与核心物价压轴",
+     "audio": "content/fred-am/2026-12-21/audio.mp3",
+     "page": "content/fred-am/2026-12-21/index.md",
+     "duration_sec": 332,
+     "duration": "5:32",
+     "video_url": "https://www.youtube.com/watch?v=3itLPOYVaUw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=3itLPOYVaUw"
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "《美国百指日报》2026-12-20｜周日无新数据、快照几乎未变，全周看点压在周三国内生产总值与核心物价",
      "scripture": "",
@@ -6361,7 +6377,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"

@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "新闻矩阵｜12月21日早间版：参院一致通过芯片出口管制众院今日审议，乌克兰称克里米亚大桥铁路中断，皇后区为梁杰才守夜",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月21日早间版：参院一致通过芯片出口管制众院今日审议，乌克兰称克里米亚大桥铁路中断，皇后区为梁杰才守夜",
+     "audio": "content/news-am/2026-12-21/audio.mp3",
+     "page": "content/news-am/2026-12-21/index.md",
+     "duration_sec": 265,
+     "duration": "4:25",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "apple": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "新闻矩阵｜12月20日早间版：参院凌晨封杀国防授权法案六十五年惯例告终，众院周一表决五项芯片出口法案，法国抗议六百六十二人被捕",
      "scripture": "",
@@ -5449,6 +5465,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "《美国百指日报》2026-12-21｜芝加哥联储活动指数11月降至负0.15、十月上修至0.00，周三国内生产总值与核心物价压轴",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-21｜芝加哥联储活动指数11月降至负0.15、十月上修至0.00，周三国内生产总值与核心物价压轴",
+     "audio": "content/fred-am/2026-12-21/audio.mp3",
+     "page": "content/fred-am/2026-12-21/index.md",
+     "duration_sec": 332,
+     "duration": "5:32",
+     "video_url": "https://www.youtube.com/watch?v=3itLPOYVaUw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=3itLPOYVaUw"
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "《美国百指日报》2026-12-20｜周日无新数据、快照几乎未变，全周看点压在周三国内生产总值与核心物价",
      "scripture": "",
@@ -6345,7 +6377,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
