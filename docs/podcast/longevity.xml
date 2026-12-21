@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 09:35:29 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:21:44 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月21日：吃药仍压不住的高血压，又多一款新药获批</title>
+      <description>本期：FDA 2026-12-21批准洛希普托（lorundrostat）25毫克与50毫克片剂、与其它降压药联用治难控成人高血压（企业公告口径）；Launch-HTN 50毫克第6周收缩压降16.8毫米汞柱（安慰剂校正8.9）、第12周降19.0（校正11.6），五项试验约1500人，不良反应大于5%含肾功能受损、低钠、高钾、低血压，须监测血钾血钠，预计2027年1月初美国上市。快讯：Nature Communications（Buck Institute）长寿基因APOE2升高蛋白制造开关EIF4A1、让神经元少造过量连接，两份APOE2者患阿尔茨海默病风险比常见型低87%，仅人神经元培养与小鼠证据、尚无对应疗法。轮换位：Nature Aging大脑甲基化图谱1057名1岁到106岁捐献者、899个相关位点、模型估计解释27.9%，逝者脑组织一次性观察、不等于因果、不能预测个人风险。</description>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-21</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-21/audio.mp3" length="2040934" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月20日：首款双靶点减重针获批，68周平均减重22.7%</title>
       <description>本期：诺和诺德2026-12-20公告FDA批准Glemway（CagriSema）每周一次，司美格鲁肽加卡格列肽双通路，为首款获批的双靶点减重针；三期REDEFINE 1研究68周平均减重22.7%、约四分之一的人减重达到或超过30%，企业公告口径、复方心血管结局证据尚未出来。快讯：FDA批准Emcitate（tiratricol）为MCT8缺乏症首个获批疗法。轮换位：《临床医学杂志》队列7107人中位随访25.8年，血清LDH每翻一倍阿尔茨海默病相关死亡风险比1.99，观察性不等于因果。</description>
