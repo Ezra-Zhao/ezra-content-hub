@@ -6351,6 +6351,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-20",
+     "title": "美国百指日报·晚间速报｜12月20日：周日无新数据休市，全周看点压在周三国内生产总值与核心物价",
+     "scripture": "",
+     "theme": "> 周日无新数据、美股休市：快照173个指标只有比特币一项更新，其余未变；周五三连涨定版未动，全周看点压在周三国内生产总值与核心物价。",
+     "audio": "content/fred-pm/2026-12-20/audio.mp3",
+     "page": "content/fred-pm/2026-12-20/index.md",
+     "duration_sec": 129,
+     "duration": "2:09",
+     "video_url": "https://www.youtube.com/watch?v=FE-h4osbzGE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=FE-h4osbzGE"
+     }
+    },
+    {
      "date": "2026-12-19",
      "title": "美国百指日报·晚间速报｜12月19日：周六无新数据休市，逆回购蒸发97.6%至4.68亿美元，全周三连涨收官",
      "scripture": "",
@@ -7327,7 +7343,7 @@
      }
     }
    ],
-   "count": 61,
+   "count": 62,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7362,6 +7378,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=xWutRGKXIKs"
+     }
+    },
+    {
+     "date": "2026-12-20",
+     "title": "长寿前沿日报·晚间版｜12月20日：首款双靶点减重针获批，68周平均减重22.7%",
+     "scripture": "",
+     "theme": "本期：诺和诺德2026-12-20公告FDA批准Glemway（CagriSema）每周一次，司美格鲁肽加卡格列肽双通路，为首款获批的双靶点减重针；三期REDEFINE 1研究68周平均减重22.7%、约四分之一的人减重达到或超过30%，企业公告口径、复方心血管结局证据尚未出来。快讯：FDA批准Emcitate（tiratricol）为MCT8缺乏症首个获批疗法。轮换位：《临床医学杂志》队列7107人中位随访25.8年，血清LDH每翻一倍阿尔茨海默病相关死亡风险比1.99，观察性不等于因果。",
+     "audio": "content/longevity/2026-12-20-pm/audio.mp3",
+     "page": "content/longevity/2026-12-20-pm/index.md",
+     "duration_sec": 98,
+     "duration": "1:38",
+     "video_url": "https://www.youtube.com/watch?v=IUjRSbOhCJE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=IUjRSbOhCJE"
      }
     },
     {
@@ -8917,7 +8949,7 @@
      }
     }
    ],
-   "count": 98,
+   "count": 99,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -8952,6 +8984,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=L0SdKMKTcgI"
+     }
+    },
+    {
+     "date": "2026-12-20",
+     "title": "硅谷科技日报·晚间版｜12月20日：下一代旗舰模型，不帮人训大模型了",
+     "scripture": "",
+     "theme": "Anthropic宣布下一代Opus封堵大模型预训练研究五类工作、被挡自动回退旧款；开源流水线窃密今日出现第二波新账号，相关项目先轮换密钥；工具Cinetic让编程智能体当导演做发布短片，论文发现智能体外壳会自致活锁。",
+     "audio": "content/silicon-valley/2026-12-20-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-20-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=rMRZFkVje4w",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=rMRZFkVje4w"
      }
     },
     {
@@ -10587,7 +10635,7 @@
      }
     }
    ],
-   "count": 103,
+   "count": 104,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
