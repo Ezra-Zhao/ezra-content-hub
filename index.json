@@ -8987,6 +8987,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "硅谷科技日报｜12月21日：芯片出口管制全票过关，众议院今天表决",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。今天是2026年12月21日，星期一。头条：芯片出口管制全票过关，众议院今天表决。",
+     "audio": "content/silicon-valley/2026-12-21/audio.mp3",
+     "page": "content/silicon-valley/2026-12-21/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=cnaQKDLLBoY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=cnaQKDLLBoY"
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "硅谷科技日报｜12月20日：有声视频按秒卖，一秒八美分",
      "scripture": "",
@@ -10651,7 +10667,7 @@
      }
     }
    ],
-   "count": 104,
+   "count": 105,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"

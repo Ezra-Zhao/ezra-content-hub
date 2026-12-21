@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 20:37:26 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:24:10 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月21日：芯片出口管制全票过关，众议院今天表决</title>
+      <description>这里是《硅谷科技日报》。今天是2026年12月21日，星期一。头条：芯片出口管制全票过关，众议院今天表决。</description>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-21</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-21/audio.mp3" length="867910" type="audio/mpeg"/>
+      <itunes:duration>1:48</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月20日：下一代旗舰模型，不帮人训大模型了</title>
       <description>Anthropic宣布下一代Opus封堵大模型预训练研究五类工作、被挡自动回退旧款；开源流水线窃密今日出现第二波新账号，相关项目先轮换密钥；工具Cinetic让编程智能体当导演做发布短片，论文发现智能体外壳会自致活锁。</description>
