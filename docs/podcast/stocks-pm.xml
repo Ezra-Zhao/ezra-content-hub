@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每个交易日的美股盘后小结：三大指数、板块轮动与个股要点。主讲 Guangyi Zhao。关键词：美股、盘后总结、三大指数、板块轮动、个股。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 13:31:56 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:41:39 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每个交易日的美股盘后小结：三大指数、板块轮动与个股要点。主讲 Guangyi Zhao。关键词：美股、盘后总结、三大指数、板块轮动、个股。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美股盘后小结 12月22日：芯片领跌四连涨终结+吉利德获批大涨</title>
+      <description>美股盘后小结，12月22日。芯片股领跌、四连涨终结，标普与纳指收跌、道指收红，能源逆势领涨，吉利德获批大涨，明日盯个人消费支出物价指数。</description>
+      <pubDate>Tue, 22 Dec 2026 22:00:00 -0700</pubDate>
+      <guid isPermaLink="false">stocks-pm-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/stocks-pm/2026-12-22/audio.mp3" length="1022781" type="audio/mpeg"/>
+      <itunes:duration>1:34</itunes:duration>
+    </item>
     <item>
       <title>美股盘后小结 12月21日：三大指数续涨第四日+嘉年华超预期大涨</title>
       <description>美股盘后小结，12月21日。周一美股续涨，连续第四个交易日上涨，涨幅温和，通信服务领涨，半导体拖累，嘉年华财报超预期大涨。</description>

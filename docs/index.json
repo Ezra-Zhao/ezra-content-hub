@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-22",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -7477,6 +7477,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
+     "scripture": "",
+     "theme": "本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-22/audio.mp3",
+     "page": "content/longevity/2026-12-22/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=MV4m_ZUcskk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=MV4m_ZUcskk"
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "长寿前沿日报｜12月21日：吃药仍压不住的高血压，又多一款新药获批",
      "scripture": "",
@@ -9093,7 +9109,7 @@
      }
     }
    ],
-   "count": 101,
+   "count": 102,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -9115,6 +9131,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "硅谷科技日报｜12月22日：芯片法案331票对0票过众议院，送交总统",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。2026年12月22日，星期二。头条：芯片法案众议院331票对0票通过，送交总统。今日最重要的变化在政策格。",
+     "audio": "content/silicon-valley/2026-12-22/audio.mp3",
+     "page": "content/silicon-valley/2026-12-22/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=dXAI6JWINMs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=dXAI6JWINMs"
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "硅谷科技日报｜12月21日：芯片出口管制全票过关，众议院今天表决",
      "scripture": "",
@@ -9128,6 +9160,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=cnaQKDLLBoY"
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "title": "硅谷科技日报·晚间版｜12月21日：新旗舰今天发布，价格一分没涨",
+     "scripture": "",
+     "theme": "Anthropic今日发布Claude Opus 5.6与Sonnet 5.6、价格不变、昨晚所报四类封堵同步落地；OpenAI同日发布专用安全模型GPT-6.2 Cyber、只给审核过的防御团队；工具ChipCell用一颗芯片当4G基站，论文算清智能体团队坏做法如何扩散失控。",
+     "audio": "content/silicon-valley/2026-12-21-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-21-pm/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=g5qhHY1XzOo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=g5qhHY1XzOo"
      }
     },
     {
@@ -10795,7 +10843,7 @@
      }
     }
    ],
-   "count": 105,
+   "count": 107,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -10816,6 +10864,22 @@
    "desc": "移民政策速报：美国移民政策与法规变化解读。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-22",
+     "title": "移民政策速报｜2026年12月22日：一月份签证公告发布，中国职业移民排期多类前进",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月二十二日，星期二。本期主打：一月份签证公告发布，中国职业移民排期多类前进。",
+     "audio": "content/immigration/2026-12-22/audio.mp3",
+     "page": "content/immigration/2026-12-22/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-20",
      "title": "移民政策速报｜2026年12月20日：旅行证件申请表新版明日起只收新版，旧版将被拒收",
@@ -11633,7 +11697,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
@@ -12011,7 +12075,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 38,
+   "count": 39,
    "related": [
     "news-am",
     "news-pm",
@@ -12022,6 +12086,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-21",
+     "title": "《弹古论今》12月21日｜331票对0票：众议院原样过芯片法案，对照汉代盐铁之议",
+     "scripture": "",
+     "theme": "众院331-0原样通过芯片出口管制法案送交总统，昨日预判被击穿当众认账；沃伦要求司法部严查英伟达收购Hugging Face。对照盐铁官营与盐铁之议：收权与防垄断，两千一百年的双头之辩。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-21/audio.mp3",
+     "page": "content/history-rhymes/2026-12-21/index.md",
+     "duration_sec": 967,
+     "duration": "16:07",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-19",
      "title": "《弹古论今》12月19日｜接班人的大场子：万斯凤凰城试水2028，对照唐太宗朝李泰争储",
