@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 08:46:34 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:31:56 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤</title>
+      <description>本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。</description>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-22/audio.mp3" length="1012942" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月21日：降压新药定价公布，一年标价约10800美元</title>
       <description>本期：日间版主打后续——Mineralys证券文件披露Lohypto（lorundrostat）每瓶30片批发价900美元、两规格同价、年标价约10800美元，批发价非患者自付，ICER健康获益价每年980至1400美元。快讯：Takeda公告FDA批准ENTYVIO静脉剂扩至2岁以上儿童中重度溃疡性结肠炎与克罗恩病、首个儿童肠道靶向治疗，两项三期试验达第54周临床缓解终点，3名儿童急性胰腺炎1例严重。轮换位：FDA批准首款Spravato仿制艾司氯胺酮鼻喷、REMS限制分发、给药后监测至少2小时、带黑框警告。</description>

@@ -7477,6 +7477,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
+     "scripture": "",
+     "theme": "本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-22/audio.mp3",
+     "page": "content/longevity/2026-12-22/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=MV4m_ZUcskk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=MV4m_ZUcskk"
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "长寿前沿日报｜12月21日：吃药仍压不住的高血压，又多一款新药获批",
      "scripture": "",
@@ -9093,7 +9109,7 @@
      }
     }
    ],
-   "count": 101,
+   "count": 102,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
