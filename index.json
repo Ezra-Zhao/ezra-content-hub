@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-22",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -9134,7 +9134,7 @@
      "date": "2026-12-22",
      "title": "硅谷科技日报｜12月22日：芯片法案331票对0票过众议院，送交总统",
      "scripture": "",
-     "theme": "众议院331票对0票通过芯片出口管制法案S.6088送交总统；Claris FileMaker Server漏洞9.1分期限已过要升级；NoModem让5美元开发板连移动网；PrimePCB考场里智能体做电路板成功率只有17.2%。",
+     "theme": "这里是《硅谷科技日报》。2026年12月22日，星期二。头条：芯片法案众议院331票对0票通过，送交总统。今日最重要的变化在政策格。",
      "audio": "content/silicon-valley/2026-12-22/audio.mp3",
      "page": "content/silicon-valley/2026-12-22/index.md",
      "duration_sec": 124,
@@ -9144,22 +9144,6 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=dXAI6JWINMs"
-     }
-    },
-    {
-     "date": "2026-12-21",
-     "title": "硅谷科技日报·晚间版｜12月21日：新旗舰今天发布，价格一分没涨",
-     "scripture": "",
-     "theme": "Anthropic今日发布Claude Opus 5.6与Sonnet 5.6、价格不变、四类封堵落地；OpenAI发布安全模型GPT-6.2 Cyber只给防御团队；ChipCell一颗芯片当基站；论文算清智能体团队坏做法扩散。",
-     "audio": "content/silicon-valley/2026-12-21-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-21-pm/index.md",
-     "duration_sec": 106,
-     "duration": "1:46",
-     "video_url": "https://www.youtube.com/watch?v=g5qhHY1XzOo",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=g5qhHY1XzOo"
      }
     },
     {
@@ -9176,6 +9160,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=cnaQKDLLBoY"
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "title": "硅谷科技日报·晚间版｜12月21日：新旗舰今天发布，价格一分没涨",
+     "scripture": "",
+     "theme": "Anthropic今日发布Claude Opus 5.6与Sonnet 5.6、价格不变、昨晚所报四类封堵同步落地；OpenAI同日发布专用安全模型GPT-6.2 Cyber、只给审核过的防御团队；工具ChipCell用一颗芯片当4G基站，论文算清智能体团队坏做法如何扩散失控。",
+     "audio": "content/silicon-valley/2026-12-21-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-21-pm/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=g5qhHY1XzOo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=g5qhHY1XzOo"
      }
     },
     {
@@ -10865,6 +10865,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "移民政策速报｜2026年12月22日：一月份签证公告发布，中国职业移民排期多类前进",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月二十二日，星期二。本期主打：一月份签证公告发布，中国职业移民排期多类前进。",
+     "audio": "content/immigration/2026-12-22/audio.mp3",
+     "page": "content/immigration/2026-12-22/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "移民政策速报｜2026年12月20日：旅行证件申请表新版明日起只收新版，旧版将被拒收",
      "scripture": "",
@@ -11681,7 +11697,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
