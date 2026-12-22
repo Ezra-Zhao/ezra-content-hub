@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 01:53:33 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:08:54 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 不要怕｜路加福音2:10-11：不要惧怕，我报给你们大喜的信息，是关乎万民的｜睡前灵修</title>
+      <description>路加福音2:10-11：圣诞周的夜里再听天使那句不要惧怕——不要惧怕，我报给你们大喜的信息，是关乎万民的，救主已经为你生了，讲解与祷告均为原创。 经文：路加福音 2:10-11（和合本）</description>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-22/audio.mp3" length="2540399" type="audio/mpeg"/>
+      <itunes:duration>2:39</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 午间一无挂虑｜腓立比书4:6-7：应当一无挂虑，只要凡事藉着祷告、祈求，和感谢，将你们所要的告诉神｜午间灵修</title>
       <description>腓立比书4:6-7：应当一无挂虑，只要凡事藉着祷告、祈求，和感谢，将你们所要的告诉神，神所赐出人意外的平安必保守你们的心怀意念——周二中午把最挂心的那件事改成祷告，下午只做眼前这一步；讲解与祷告均为原创。 经文：腓立比书 4:6-7（和合本）</description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-22</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-22/audio.mp3" length="2603511" type="audio/mpeg"/>
       <itunes:duration>2:43</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 有平安｜以赛亚书9:6：因有一婴孩为我们而生，有一子赐给我们｜晨起读经</title>
+      <description>以赛亚书9:6：圣诞周的清晨先认清这位婴孩是谁——因有一婴孩为我们而生，他名称为奇妙策士、全能的神、永在的父、和平的君，讲解与祷告均为原创。 经文：以赛亚书 9:6（和合本）</description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-22/audio.mp3" length="2856795" type="audio/mpeg"/>
+      <itunes:duration>2:58</itunes:duration>
     </item>
     <item>
       <title>[PM] 存在心里｜路加福音2:19：马利亚却把这一切的事存在心里，反复思想｜睡前灵修</title>
