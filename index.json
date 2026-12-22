@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-22",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "新闻矩阵｜12月22日早间版：芯片出口管制法案送总统签署，霍尔木兹油轮触雷布伦特破九十美元，纽约亚裔安全基金出资两千五百万美元",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月22日早间版：芯片出口管制法案送总统签署，霍尔木兹油轮触雷布伦特破九十美元，纽约亚裔安全基金出资两千五百万美元",
+     "audio": "content/news-am/2026-12-22/audio.mp3",
+     "page": "content/news-am/2026-12-22/index.md",
+     "duration_sec": 313,
+     "duration": "5:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "新闻矩阵｜12月21日早间版：参院一致通过芯片出口管制众院今日审议，乌克兰称克里米亚大桥铁路中断，皇后区为梁杰才守夜",
      "scripture": "",
@@ -3833,7 +3849,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 49,
    "related": [
     "fred-am",
     "fred-pm",
