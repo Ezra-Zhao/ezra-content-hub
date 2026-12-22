@@ -4611,6 +4611,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "美股盘后小结 12月21日：三大指数续涨第四日+嘉年华超预期大涨",
+     "scripture": "",
+     "theme": "美股盘后小结，12月21日。周一美股续涨，连续第四个交易日上涨，涨幅温和，通信服务领涨，半导体拖累，嘉年华财报超预期大涨。",
+     "audio": "content/stocks-pm/2026-12-21/audio.mp3",
+     "page": "content/stocks-pm/2026-12-21/index.md",
+     "duration_sec": 73,
+     "duration": "1:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-18",
      "title": "美股盘后小结 12月18日：三大指数全线大涨+美光超预期却大跌",
      "scripture": "",
@@ -5443,7 +5459,7 @@
      }
     }
    ],
-   "count": 52,
+   "count": 53,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -6398,6 +6414,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-21",
+     "title": "美国百指日报·晚间速报｜12月21日：活动指数11月降至负0.15低于趋势，明后两天信心与国内生产总值接力",
+     "scripture": "",
+     "theme": "> 芝加哥联储全国活动指数11月降至-0.15、低于趋势增长，且10月被上修至0.00，落差比表面更大；圣诞周真正的定调在周三国内生产总值与核心物价。",
+     "audio": "content/fred-pm/2026-12-21/audio.mp3",
+     "page": "content/fred-pm/2026-12-21/index.md",
+     "duration_sec": 107,
+     "duration": "1:47",
+     "video_url": "https://www.youtube.com/watch?v=gOrL2_8b_FA",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=gOrL2_8b_FA"
+     }
+    },
     {
      "date": "2026-12-20",
      "title": "美国百指日报·晚间速报｜12月20日：周日无新数据休市，全周看点压在周三国内生产总值与核心物价",
@@ -7391,7 +7423,7 @@
      }
     }
    ],
-   "count": 62,
+   "count": 63,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7412,6 +7444,38 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-21",
+     "title": "长寿前沿日报｜12月21日：吃药仍压不住的高血压，又多一款新药获批",
+     "scripture": "",
+     "theme": "本期：FDA 2026-12-21批准洛希普托（lorundrostat）25毫克与50毫克片剂、与其它降压药联用治难控成人高血压（企业公告口径）；Launch-HTN 50毫克第6周收缩压降16.8毫米汞柱（安慰剂校正8.9）、第12周降19.0（校正11.6），五项试验约1500人，不良反应大于5%含肾功能受损、低钠、高钾、低血压，须监测血钾血钠，预计2027年1月初美国上市。快讯：Nature Communications（Buck Institute）长寿基因APOE2升高蛋白制造开关EIF4A1、让神经元少造过量连接，两份APOE2者患阿尔茨海默病风险比常见型低87%，仅人神经元培养与小鼠证据、尚无对应疗法。轮换位：Nature Aging大脑甲基化图谱1057名1岁到106岁捐献者、899个相关位点、模型估计解释27.9%，逝者脑组织一次性观察、不等于因果、不能预测个人风险。",
+     "audio": "content/longevity/2026-12-21/audio.mp3",
+     "page": "content/longevity/2026-12-21/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=4mkXEG6x_Vg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=4mkXEG6x_Vg"
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "title": "长寿前沿日报·晚间版｜12月21日：降压新药定价公布，一年标价约10800美元",
+     "scripture": "",
+     "theme": "本期：日间版主打后续——Mineralys证券文件披露Lohypto（lorundrostat）每瓶30片批发价900美元、两规格同价、年标价约10800美元，批发价非患者自付，ICER健康获益价每年980至1400美元。快讯：Takeda公告FDA批准ENTYVIO静脉剂扩至2岁以上儿童中重度溃疡性结肠炎与克罗恩病、首个儿童肠道靶向治疗，两项三期试验达第54周临床缓解终点，3名儿童急性胰腺炎1例严重。轮换位：FDA批准首款Spravato仿制艾司氯胺酮鼻喷、REMS限制分发、给药后监测至少2小时、带黑框警告。",
+     "audio": "content/longevity/2026-12-21-pm/audio.mp3",
+     "page": "content/longevity/2026-12-21-pm/index.md",
+     "duration_sec": 98,
+     "duration": "1:38",
+     "video_url": "https://www.youtube.com/watch?v=sxNvyqU-aUU",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=sxNvyqU-aUU"
+     }
+    },
     {
      "date": "2026-12-20",
      "title": "长寿前沿日报｜12月20日：重症流感用奥司他韦，90天生存没改善",
@@ -8997,7 +9061,7 @@
      }
     }
    ],
-   "count": 99,
+   "count": 101,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -11559,6 +11623,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "湾区福利速报｜2026年12月21日：3个新机会：新年首个周末博物馆免费",
+     "scripture": "",
+     "theme": "【主打】2027年1月2-3日美国银行博物馆惠民周末，持卡人在圣何塞艺术博物馆免一张普通门票；1月3日奥克兰博物馆免费首周日对所有人免费；加州全保想赶1月1日生效须12月31日前选好计划",
+     "audio": "content/bay-area-benefits/2026-12-21/audio.mp3",
+     "page": "content/bay-area-benefits/2026-12-21/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=P9lnVJzcHAk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=P9lnVJzcHAk"
+     }
+    },
+    {
      "date": "2026-12-17",
      "title": "湾区福利速报｜2026年12月17日：2个新机会：圣何塞玩具发放周日开场，登记还开着",
      "scripture": "",
@@ -11879,7 +11959,7 @@
      }
     }
    ],
-   "count": 20,
+   "count": 21,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"
