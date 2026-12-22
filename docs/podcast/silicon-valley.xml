@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 22:33:51 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:32:30 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报｜12月22日：芯片法案331票对0票过众议院，送交总统</title>
+      <description>这里是《硅谷科技日报》。2026年12月22日，星期二。头条：芯片法案众议院331票对0票通过，送交总统。今日最重要的变化在政策格。</description>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-22/audio.mp3" length="989536" type="audio/mpeg"/>
+      <itunes:duration>2:04</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月21日：新旗舰今天发布，价格一分没涨</title>
       <description>Anthropic今日发布Claude Opus 5.6与Sonnet 5.6、价格不变、昨晚所报四类封堵同步落地；OpenAI同日发布专用安全模型GPT-6.2 Cyber、只给审核过的防御团队；工具ChipCell用一颗芯片当4G基站，论文算清智能体团队坏做法如何扩散失控。</description>
