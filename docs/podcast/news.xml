@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 21:27:34 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:48:08 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>新闻矩阵｜12月21日晚间版：众院三百三十一比零通过芯片法案，星舰第十六飞助推器回收成功，巫统深夜拒绝一切内阁职位</title>
+      <description>新闻矩阵｜12月21日晚间版：众院三百三十一比零通过芯片法案，星舰第十六飞助推器回收成功，巫统深夜拒绝一切内阁职位</description>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-pm-2026-12-21</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-pm/2026-12-21/audio.mp3" length="5718978" type="audio/mpeg"/>
+      <itunes:duration>5:57</itunes:duration>
+    </item>
     <item>
       <title>新闻矩阵｜12月21日早间版：参院一致通过芯片出口管制众院今日审议，乌克兰称克里米亚大桥铁路中断，皇后区为梁杰才守夜</title>
       <description>新闻矩阵｜12月21日早间版：参院一致通过芯片出口管制众院今日审议，乌克兰称克里米亚大桥铁路中断，皇后区为梁杰才守夜</description>

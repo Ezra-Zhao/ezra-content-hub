@@ -3853,6 +3853,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-21",
+     "title": "新闻矩阵｜12月21日晚间版：众院三百三十一比零通过芯片法案，星舰第十六飞助推器回收成功，巫统深夜拒绝一切内阁职位",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月21日晚间版：众院三百三十一比零通过芯片法案，星舰第十六飞助推器回收成功，巫统深夜拒绝一切内阁职位",
+     "audio": "content/news-pm/2026-12-21/audio.mp3",
+     "page": "content/news-pm/2026-12-21/index.md",
+     "duration_sec": 357,
+     "duration": "5:57",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-20",
      "title": "新闻矩阵｜12月20日晚间版：刻赤大桥铁路停运，法国抗议被捕上修至八百一十三人，马来西亚国民阵线退出安瓦尔政府",
      "scripture": "",
@@ -4573,7 +4589,7 @@
      }
     }
    ],
-   "count": 43,
+   "count": 46,
    "related": [
     "fred-am",
     "fred-pm",
