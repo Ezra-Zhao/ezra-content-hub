@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 21:27:35 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:33:52 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《弹古论今》2026-12-21｜三百三十一票对零票：众议院原样过芯片法案，对照汉代盐铁之议｜12月21日</title>
+      <description>众议院以 331-0 原样通过参议院版 S.6088《出口管制现代化法案》并当日送交总统——本栏目昨日预判一（押众院不会原样通过）被事实正面击穿，本期开工当众认账；同日沃伦要求司法部严查英伟达 129.3 亿美元收购 Hugging Face。两条新闻是同一出戏的两面，对照汉武帝盐铁官营与公元前 81 年盐铁之议：桑弘羊以边防与抑豪强护官营，贤良文学以与民争利攻垄断——两千一百年后，一派盯国家安全收权、一派盯垄断拆权，辩的还是战略物资的通道归谁。四条新预判按方法第二版登记。</description>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-12-21</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-21/audio.mp3" length="7738950" type="audio/mpeg"/>
+      <itunes:duration>16:07</itunes:duration>
+    </item>
     <item>
       <title>《弹古论今》2026-12-19｜接班人的大场子：万斯在凤凰城试水二零二八，对照唐太宗朝李泰争储｜12月19日</title>
       <description>中期选举大败一个月后，副总统万斯在凤凰城 AmericaFest 脱稿演讲试水 2028：经济民粹纲领、民调「伟大总统潜质」鲁比奥 38% 居首而万斯 35%、特朗普至今不背书、现场被喊「永不万斯」。对照唐太宗朝争储：李泰宠冠诸王、开文学馆、修《括地志》550 卷攒尽声望，承乾被逼谋反废位后泰又急营投怀，太宗终立不争的李治并定永法——「太子之位可经营而得」者，两弃之。开工查账三条全中（程序型核对话无日期、基本面型刻赤大桥遇袭、人事动机型停援备忘录未签），四条新预判按方法第二版登记。</description>
