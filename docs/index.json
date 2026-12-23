@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-23",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5561,6 +5561,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "《美国百指日报》2026-12-22｜消费者信心骤降至92.2远逊预期，股市四连涨后迎考验、明日国内生产总值与核心物价压轴",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-22｜消费者信心骤降至92.2远逊预期，股市四连涨后迎考验、明日国内生产总值与核心物价压轴",
+     "audio": "content/fred-am/2026-12-22/audio.mp3",
+     "page": "content/fred-am/2026-12-22/index.md",
+     "duration_sec": 318,
+     "duration": "5:18",
+     "video_url": "https://www.youtube.com/watch?v=IqIhvBxs61w",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=IqIhvBxs61w"
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "《美国百指日报》2026-12-21｜芝加哥联储活动指数11月降至负0.15、十月上修至0.00，周三国内生产总值与核心物价压轴",
      "scripture": "",
@@ -6473,7 +6489,7 @@
      }
     }
    ],
-   "count": 57,
+   "count": 58,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -9211,6 +9227,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-23",
+     "title": "硅谷科技日报｜12月23日：百万上下文新模型，输入价只要0.30美元",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。2026年12月23日，星期三。头条：新模型带百万上下文，输入价只要0.30美元。今日最重要的变化在产品格。",
+     "audio": "content/silicon-valley/2026-12-23/audio.mp3",
+     "page": "content/silicon-valley/2026-12-23/index.md",
+     "duration_sec": 128,
+     "duration": "2:08",
+     "video_url": "https://www.youtube.com/watch?v=ClIWOEyEeJo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ClIWOEyEeJo"
+     }
+    },
+    {
      "date": "2026-12-22",
      "title": "硅谷科技日报｜12月22日：芯片法案331票对0票过众议院，送交总统",
      "scripture": "",
@@ -10939,7 +10971,7 @@
      }
     }
    ],
-   "count": 108,
+   "count": 109,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -12187,7 +12219,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 39,
+   "count": 40,
    "related": [
     "news-am",
     "news-pm",
@@ -12198,6 +12230,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-22",
+     "title": "《弹古论今》12月22日｜八年等一部农业法：1.4万亿农业法案明日签署，对照王安石青苗法",
+     "scripture": "",
+     "theme": "2018年以来首部五年期农业法案明日签署，对照青苗法与常平仓：托底善法如何防执行走样。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-22/audio.mp3",
+     "page": "content/history-rhymes/2026-12-22/index.md",
+     "duration_sec": 774,
+     "duration": "12:54",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-21",
      "title": "《弹古论今》12月21日｜331票对0票：众议院原样过芯片法案，对照汉代盐铁之议",
