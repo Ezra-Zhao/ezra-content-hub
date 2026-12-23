@@ -11751,6 +11751,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "湾区福利速报｜2026年12月22日：3个新机会：圣诞免费大餐后天开席",
+     "scripture": "",
+     "theme": "【主打】旧金山 GLIDE 圣诞免费节日餐：12月24日中午圣诞前夕肋排午餐、25日上午圣诞正餐，两天共备3,800份、不用预约不用证件；南湾 Second Harvest 节日餐表两场（12月23日 Morgan Hill、25日圣何塞 CityTeam）；1月5日 de Young 美术馆首周二对所有人免费",
+     "audio": "content/bay-area-benefits/2026-12-22/audio.mp3",
+     "page": "content/bay-area-benefits/2026-12-22/index.md",
+     "duration_sec": 114,
+     "duration": "1:54",
+     "video_url": "https://www.youtube.com/watch?v=SucKfkHtvEM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=SucKfkHtvEM"
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "湾区福利速报｜2026年12月21日：3个新机会：新年首个周末博物馆免费",
      "scripture": "",
@@ -12087,7 +12103,7 @@
      }
     }
    ],
-   "count": 21,
+   "count": 22,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"
