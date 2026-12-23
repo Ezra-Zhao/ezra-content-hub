@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 05:03:45 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:06:04 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -68,6 +68,14 @@
       <guid isPermaLink="false">devotion-pm-ko-2026-12-20</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-ko/2026-12-20/audio.mp3" length="962369" type="audio/mpeg"/>
       <itunes:duration>2:00</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] 여호와 하나님은 해요 방패이시라 | 시편 84:11: 은혜와 영화를 주시며</title>
+      <description>여호와는 해요 방패이시라 은혜와 영화를 주시며 좋은 것을 아끼지 아니하시니, 오후에도 그 비추심과 보호 아래 걸으십시오. 성경: 시편 84:11 (개역개정)</description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-ko-2026-12-20</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-ko/2026-12-20/audio.mp3" length="1208964" type="audio/mpeg"/>
+      <itunes:duration>2:31</itunes:duration>
     </item>
     <item>
       <title>[AM] 임마누엘 | 마태복음 1:23: 하나님이 우리와 함께 계시다</title>
