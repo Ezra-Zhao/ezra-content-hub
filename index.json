@@ -7494,6 +7494,22 @@
    "episodes": [
     {
      "date": "2026-12-22",
+     "title": "长寿前沿日报·晚间版｜12月22日：非阿片止痛新药获批，过半数人没用阿片补救",
+     "scripture": "",
+     "theme": "本期：主打新增——FDA 2026-12-22批准Kladglo（美洛昔康新口服剂型，15毫克每日两次）治成人中重度急性疼痛，两项三期随机双盲试验共989人，免阿片补救比例56.9%对33.1%、73.0%对58.6%，预计2027年初上市。后续：日间版已报的Zenddmya正式落地，约200家授权治疗中心供药，黑框警告在位。轮换位：《柳叶刀·公共卫生》GBD 2023分析覆盖204个国家与地区、140种年龄相关疾病，健康老龄差距从25.4年拉大到35.4年，人群层面数据。",
+     "audio": "content/longevity/2026-12-22-pm/audio.mp3",
+     "page": "content/longevity/2026-12-22-pm/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=r5sta4Tg4XA",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=r5sta4Tg4XA"
+     }
+    },
+    {
+     "date": "2026-12-22",
      "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
      "scripture": "",
      "theme": "本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。",
@@ -9125,7 +9141,7 @@
      }
     }
    ],
-   "count": 102,
+   "count": 103,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
