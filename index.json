@@ -12155,7 +12155,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 39,
+   "count": 40,
    "related": [
     "news-am",
     "news-pm",
@@ -12166,6 +12166,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-22",
+     "title": "《弹古论今》12月22日｜八年等一部农业法：1.4万亿农业法案明日签署，对照王安石青苗法",
+     "scripture": "",
+     "theme": "2018年以来首部五年期农业法案明日签署，对照青苗法与常平仓：托底善法如何防执行走样。四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-22/audio.mp3",
+     "page": "content/history-rhymes/2026-12-22/index.md",
+     "duration_sec": 774,
+     "duration": "12:54",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-21",
      "title": "《弹古论今》12月21日｜331票对0票：众议院原样过芯片法案，对照汉代盐铁之议",

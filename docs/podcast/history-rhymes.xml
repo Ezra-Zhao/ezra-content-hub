@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 20:07:47 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:47:59 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《弹古论今》2026-12-22｜八年等一部农业法：1.4万亿农业法案明日签署，对照王安石青苗法｜12月22日</title>
+      <description>白宫称特朗普将于周三签署2018年以来首部五年期农业法案（近1.4万亿美元，参院88-9、众院376-43），对照北宋熙宁二年（1069）王安石青苗法与汉代常平仓：国家低息托底农户的善法，如何在州县摊派（抑配）中走样——评价托底法案不看宣布时帮了谁，看执行两年后谁靠它吃饭、谁替它买单、退出按钮还按不按得动。四条新预判按方法第二版登记。</description>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-22/audio.mp3" length="6197934" type="audio/mpeg"/>
+      <itunes:duration>12:54</itunes:duration>
+    </item>
     <item>
       <title>《弹古论今》2026-12-21｜三百三十一票对零票：众议院原样过芯片法案，对照汉代盐铁之议｜12月21日</title>
       <description>众议院以 331-0 原样通过参议院版 S.6088《出口管制现代化法案》并当日送交总统——本栏目昨日预判一（押众院不会原样通过）被事实正面击穿，本期开工当众认账；同日沃伦要求司法部严查英伟达 129.3 亿美元收购 Hugging Face。两条新闻是同一出戏的两面，对照汉武帝盐铁官营与公元前 81 年盐铁之议：桑弘羊以边防与抑豪强护官营，贤良文学以与民争利攻垄断——两千一百年后，一派盯国家安全收权、一派盯垄断拆权，辩的还是战略物资的通道归谁。四条新预判按方法第二版登记。</description>
