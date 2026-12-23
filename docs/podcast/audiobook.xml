@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>《圣经伴读》有声版：赵广义（Guangyi Zhao）本人克隆声线朗读，逐章把伴读讲透。第一册《约翰福音》。关键词：圣经伴读、有声书、约翰福音、查经。全部节目：https://ezrazhao.com/ </description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 20:47:59 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:11:31 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>《圣经伴读》有声版：赵广义（Guangyi Zhao）本人克隆声线朗读，逐章把伴读讲透。第一册《约翰福音》。关键词：圣经伴读、有声书、约翰福音、查经。全部节目：https://ezrazhao.com/ </itunes:summary>
     <itunes:owner>
@@ -20,6 +20,14 @@
       <itunes:category text="Christianity"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>有声伴读·约翰福音 第10篇：祂叫得出你的名字｜12月23日</title>
+      <description>约翰福音第十章：耶稣是好牧人，祂按着名叫自己的羊，羊也听祂的声音；祂为羊舍命，羊在祂和父的手里，谁也不能夺去。</description>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 -0700</pubDate>
+      <guid isPermaLink="false">audiobook-john-2026-12-23-ch10</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/audiobook-john/2026-12-23-ch10/audio.mp3" length="17684315" type="audio/mpeg"/>
+      <itunes:duration>18:25</itunes:duration>
+    </item>
     <item>
       <title>有声伴读·约翰福音 第9篇：生来瞎眼的人，看见了｜12月18日</title>
       <description>约翰福音第九章：生来瞎眼的人往西罗亚池一洗就看见了，却被宗教领袖反复审问、最后赶了出去；耶稣亲自找到他——从前我是瞎眼的，如今能看见了，是全章最结实的一句话。</description>
