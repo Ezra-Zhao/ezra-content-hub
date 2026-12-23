@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 05:06:04 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:08:15 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -36,6 +36,14 @@
       <guid isPermaLink="false">devotion-noon-ko-2026-12-22</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-ko/2026-12-22/audio.mp3" length="1299035" type="audio/mpeg"/>
       <itunes:duration>2:42</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 한 아기가 우리에게 났고 | 이사야 9:6: 그의 이름은 평강의 왕이라</title>
+      <description>이 아기는 구유 속 아이만이 아니라 기묘자요 모사요 전능하신 하나님이시니, 오늘 그 네 가지 이름을 붙들고 평안히 나가십시오. 성경: 이사야 9:6 (개역개정)</description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-ko-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-22/audio.mp3" length="1247835" type="audio/mpeg"/>
+      <itunes:duration>2:36</itunes:duration>
     </item>
     <item>
       <title>[PM] 마음에 새기어 생각하니라 | 누가복음 2:19: 이 모든 말을 마음에 새기어</title>
