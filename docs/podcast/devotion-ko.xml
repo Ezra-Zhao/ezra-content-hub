@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 03:38:28 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:41:16 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] 무서워하지 말라, 큰 기쁨의 좋은 소식 | 누가복음 2:10-11: 너희를 위하여 구주가 나셨으니</title>
+      <description>천사의 첫마디는 무서워하지 말라였고 구주께서 이미 나셨으니, 가장 두려운 일을 맡기고 오늘 밤 평안히 잠드십시오. 성경: 누가복음 2:10-11 (개역개정)</description>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-ko-2026-12-22</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-ko/2026-12-22/audio.mp3" length="1152540" type="audio/mpeg"/>
+      <itunes:duration>2:24</itunes:duration>
+    </item>
     <item>
       <title>[NOON] 아무 것도 염려하지 말라 | 빌립보서 4:6-7: 하나님의 평강이 너희 마음과 생각을 지키시리라</title>
       <description>염려되는 일을 기도와 감사로 바꾸어 하나님께 아뢰면, 모든 지각에 뛰어난 평강이 먼저 마음과 생각을 지켜 주십니다. 성경: 빌립보서 4:6-7 (개역개정)</description>
