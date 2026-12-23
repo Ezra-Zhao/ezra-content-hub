@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 09:12:25 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:04:37 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《美国百指日报》2026-12-23｜三季度增长4.3%守住三年最快，核心物价同比升至3.4%创2023年以来新高｜12月23日</title>
+      <description>&gt; 《美国百指日报》2026-12-23｜三季度增长4.3%守住三年最快，核心物价同比升至3.4%创2023年以来新高</description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-am-2026-12-23</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-am/2026-12-23/audio.mp3" length="2587603" type="audio/mpeg"/>
+      <itunes:duration>5:23</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜12月22日：信心骤降至92.2股市终结四连涨，明日国内生产总值与核心物价压轴</title>
       <description>&gt; 谘商会12月消费者信心骤降至92.2、远低于共识，股市终结四连涨；明日三季度国内生产总值第三次估算与11月核心个人消费支出物价同场压轴。</description>
