@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 03:21:35 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:24:41 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -36,6 +36,14 @@
       <guid isPermaLink="false">devotion-am-ko-2026-12-21</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-21/audio.mp3" length="1008971" type="audio/mpeg"/>
       <itunes:duration>2:06</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 임마누엘 | 마태복음 1:23: 하나님이 우리와 함께 계시다</title>
+      <description>임마누엘은 절기의 장식이 아니라 약속이니, 오늘도 주님은 여러분 가운데 함께 계십니다. 성경: 마태복음 1:23 (개역개정)</description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-ko-2026-12-20</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-20/audio.mp3" length="1163407" type="audio/mpeg"/>
+      <itunes:duration>2:25</itunes:duration>
     </item>
     <item>
       <title>[PM] 내 영혼이 젖 뗀 아이와 같도다 | 시편 131:2: 고요하고 평온하게 하기를</title>
