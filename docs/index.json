@@ -3869,6 +3869,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "新闻矩阵｜12月22日晚间版：星舰两级首次全部回收成功，特朗普称对伊朗无立即军事计划，消费者信心大跌十点二点",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月22日晚间版：星舰两级首次全部回收成功，特朗普称对伊朗无立即军事计划，消费者信心大跌十点二点",
+     "audio": "content/news-pm/2026-12-22/audio.mp3",
+     "page": "content/news-pm/2026-12-22/index.md",
+     "duration_sec": 359,
+     "duration": "5:59",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "新闻矩阵｜12月21日晚间版：众院三百三十一比零通过芯片法案，星舰第十六飞助推器回收成功，巫统深夜拒绝一切内阁职位",
      "scripture": "",
@@ -4605,7 +4621,7 @@
      }
     }
    ],
-   "count": 46,
+   "count": 47,
    "related": [
     "fred-am",
     "fred-pm",
