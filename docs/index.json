@@ -7573,6 +7573,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-23",
+     "title": "长寿前沿日报｜12月23日：速效止痛药获批，术后止痛多一个非阿片选择",
+     "scripture": "",
+     "theme": "本期：FDA 2026-12-22批准Kladglo（美洛昔康）治成人中至重度急性疼痛含术后痛，两项三期双盲试验410人/579人、48小时疼痛改善较安慰剂多82.7分/50.1分，带黑框警告、须医生评估。快讯：npj Aging两队列观察研究，133种衰老蛋白评分与痴呆风险相关、风险比最高1.62，观察性不等于因果、TBCA仅为潜在因果线索。轮换位：FDA 2026-12-23受理COMP360合成裸盖菇素申请治难治性抑郁，优先审评目标日2027年7月4日，受理不等于批准。饮食与营养、运动与体能、睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-23/audio.mp3",
+     "page": "content/longevity/2026-12-23/index.md",
+     "duration_sec": 129,
+     "duration": "2:09",
+     "video_url": "https://www.youtube.com/watch?v=KoExm3DNM58",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=KoExm3DNM58"
+     }
+    },
+    {
      "date": "2026-12-22",
      "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
      "scripture": "",
@@ -9221,7 +9237,7 @@
      }
     }
    ],
-   "count": 103,
+   "count": 104,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -11009,6 +11025,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-23",
+     "title": "移民政策速报｜2026年12月23日：移民局公布一月份用表，亲属与职业移民都按递交日期表",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月二十三日，星期三。本期主打：移民局公布一月份用表，亲属与职业移民都按递交日期表。",
+     "audio": "content/immigration/2026-12-23/audio.mp3",
+     "page": "content/immigration/2026-12-23/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-22",
      "title": "移民政策速报｜2026年12月22日：一月份签证公告发布，中国职业移民排期多类前进",
      "scripture": "",
@@ -11841,7 +11873,7 @@
      }
     }
    ],
-   "count": 52,
+   "count": 53,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
