@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 03:05:25 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:07:53 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -36,6 +36,14 @@
       <guid isPermaLink="false">devotion-am-ko-2026-12-21</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-21/audio.mp3" length="1008971" type="audio/mpeg"/>
       <itunes:duration>2:06</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 내가 세상을 이기었노라 | 요한복음 16:33: 환난 중에도 담대하라</title>
+      <description>세상에서는 환난을 당하나 담대하라, 주님이 이미 세상을 이기셨으니 평안은 오늘 그리스도 안에 있습니다. 성경: 요한복음 16:33 (개역개정)</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-ko-2026-12-18</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-18/audio.mp3" length="1111580" type="audio/mpeg"/>
+      <itunes:duration>2:19</itunes:duration>
     </item>
     <item>
       <title>[PM] 너희는 여호와를 영원히 신뢰하라 | 이사야 26:4: 영원한 반석에 기대는 밤</title>
