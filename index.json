@@ -4643,6 +4643,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-22",
+     "title": "美股盘后小结 12月22日：芯片领跌四连涨终结+吉利德获批大涨",
+     "scripture": "",
+     "theme": "美股盘后小结，12月22日。芯片股领跌、四连涨终结，标普与纳指收跌、道指收红，能源逆势领涨，吉利德获批大涨，明日盯个人消费支出物价指数。",
+     "audio": "content/stocks-pm/2026-12-22/audio.mp3",
+     "page": "content/stocks-pm/2026-12-22/index.md",
+     "duration_sec": 94,
+     "duration": "1:34",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-21",
      "title": "美股盘后小结 12月21日：三大指数续涨第四日+嘉年华超预期大涨",
      "scripture": "",
@@ -5488,22 +5504,6 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=TzlubID3-yQ"
-     }
-    },
-    {
-     "date": "2026-12-22",
-     "title": "美股盘后小结 12月22日：芯片领跌四连涨终结+吉利德获批大涨",
-     "scripture": "",
-     "theme": "美股盘后小结，12月22日。芯片股领跌、四连涨终结，标普与纳指收跌、道指收红，能源逆势领涨，吉利德获批大涨，明日盯个人消费支出物价指数。",
-     "audio": "content/stocks-pm/2026-12-22/audio.mp3",
-     "page": "content/stocks-pm/2026-12-22/index.md",
-     "duration_sec": 94,
-     "duration": "1:34",
-     "video_url": "https://www.youtube.com/watch?v=qbJXB5Gylp8",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=qbJXB5Gylp8"
      }
     }
    ],
@@ -6462,6 +6462,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-22",
+     "title": "美国百指日报·晚间速报｜12月22日：信心骤降至92.2股市终结四连涨，明日国内生产总值与核心物价压轴",
+     "scripture": "",
+     "theme": "> 谘商会12月消费者信心骤降至92.2、远低于共识，股市终结四连涨；明日三季度国内生产总值第三次估算与11月核心个人消费支出物价同场压轴。",
+     "audio": "content/fred-pm/2026-12-22/audio.mp3",
+     "page": "content/fred-pm/2026-12-22/index.md",
+     "duration_sec": 133,
+     "duration": "2:13",
+     "video_url": "https://www.youtube.com/watch?v=oWQDAYLYMM8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=oWQDAYLYMM8"
+     }
+    },
     {
      "date": "2026-12-21",
      "title": "美国百指日报·晚间速报｜12月21日：活动指数11月降至负0.15低于趋势，明后两天信心与国内生产总值接力",
@@ -7471,7 +7487,7 @@
      }
     }
    ],
-   "count": 63,
+   "count": 64,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7494,22 +7510,6 @@
    "episodes": [
     {
      "date": "2026-12-22",
-     "title": "长寿前沿日报·晚间版｜12月22日：非阿片止痛新药获批，过半数人没用阿片补救",
-     "scripture": "",
-     "theme": "本期：主打新增——FDA 2026-12-22批准Kladglo（美洛昔康新口服剂型，15毫克每日两次）治成人中重度急性疼痛，两项三期随机双盲试验共989人，免阿片补救比例56.9%对33.1%、73.0%对58.6%，预计2027年初上市。后续：日间版已报的Zenddmya正式落地，约200家授权治疗中心供药，黑框警告在位。轮换位：《柳叶刀·公共卫生》GBD 2023分析覆盖204个国家与地区、140种年龄相关疾病，健康老龄差距从25.4年拉大到35.4年，人群层面数据。",
-     "audio": "content/longevity/2026-12-22-pm/audio.mp3",
-     "page": "content/longevity/2026-12-22-pm/index.md",
-     "duration_sec": 108,
-     "duration": "1:48",
-     "video_url": "https://www.youtube.com/watch?v=r5sta4Tg4XA",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=r5sta4Tg4XA"
-     }
-    },
-    {
-     "date": "2026-12-22",
      "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
      "scripture": "",
      "theme": "本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。",
@@ -7522,6 +7522,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=MV4m_ZUcskk"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "title": "长寿前沿日报·晚间版｜12月22日：非阿片止痛新药获批，过半数人没用阿片补救",
+     "scripture": "",
+     "theme": "本期：主打新增——FDA 2026-12-22批准Kladglo（美洛昔康新口服剂型，15毫克每日两次）治成人中重度急性疼痛，两项三期随机双盲试验共989人，免阿片补救比例56.9%对33.1%、73.0%对58.6%，预计2027年初上市。后续：日间版已报的Zenddmya正式落地，约200家授权治疗中心供药，黑框警告在位。轮换位：《柳叶刀·公共卫生》GBD 2023分析覆盖204个国家与地区、140种年龄相关疾病，健康老龄差距从25.4年拉大到35.4年，人群层面数据。",
+     "audio": "content/longevity/2026-12-22-pm/audio.mp3",
+     "page": "content/longevity/2026-12-22-pm/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=r5sta4Tg4XA",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=r5sta4Tg4XA"
      }
     },
     {
@@ -9164,22 +9180,6 @@
    "episodes": [
     {
      "date": "2026-12-22",
-     "title": "硅谷科技日报·晚间版｜12月22日：法案还没签，芯片股先跌了",
-     "scripture": "",
-     "theme": "芯片法案送总统、总统只说「再看看」还没签，芯片股先跌4.6%；在野利用目录今日新增满分10.0漏洞、圣诞前要打补丁；谷歌开源全身数字人模型，智能体从零写芯片工具赢了商业软件。",
-     "audio": "content/silicon-valley/2026-12-22-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-22-pm/index.md",
-     "duration_sec": 110,
-     "duration": "1:50",
-     "video_url": "https://www.youtube.com/watch?v=AlOoPLe58hY",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=AlOoPLe58hY"
-     }
-    },
-    {
-     "date": "2026-12-22",
      "title": "硅谷科技日报｜12月22日：芯片法案331票对0票过众议院，送交总统",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。2026年12月22日，星期二。头条：芯片法案众议院331票对0票通过，送交总统。今日最重要的变化在政策格。",
@@ -9192,6 +9192,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=dXAI6JWINMs"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "title": "硅谷科技日报·晚间版｜12月22日：法案还没签，芯片股先跌了",
+     "scripture": "",
+     "theme": "芯片法案送总统、总统只说「再看看」还没签，芯片股先跌4.6%；在野利用目录今日新增满分10.0漏洞、圣诞前要打补丁；谷歌开源全身数字人模型，智能体从零写芯片工具赢了商业软件。",
+     "audio": "content/silicon-valley/2026-12-22-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-22-pm/index.md",
+     "duration_sec": 110,
+     "duration": "1:50",
+     "video_url": "https://www.youtube.com/watch?v=AlOoPLe58hY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AlOoPLe58hY"
      }
     },
     {
@@ -10891,7 +10907,7 @@
      }
     }
    ],
-   "count": 107,
+   "count": 108,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
