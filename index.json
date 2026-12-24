@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-24",
  "programs": [
   {
    "id": "devotion-am",
@@ -7637,6 +7637,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "长寿前沿日报｜12月24日：罕见血栓药扩批，成人可免血浆置换",
+     "scripture": "",
+     "theme": "本期：FDA批准Cablivi扩大使用治成人获得性血栓性血小板减少性紫癜，配合免疫抑制治疗可免血浆置换，MAYARI三期单臂试验46人可评估、43人缓解（93.5%）、中位4天，无对照组、出血约50%、须专科医生决定。快讯：耶鲁Nature Medicine汇总51项研究、16种衰老时钟，运动加健康饮食与更低生物年龄相关，补充剂无清楚获益、未证明延长寿命。轮换位：CDC 12月22日发布麻疹消除计划，截至12月17日确认9210例、死亡22人、住院930人。睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-24/audio.mp3",
+     "page": "content/longevity/2026-12-24/index.md",
+     "duration_sec": 130,
+     "duration": "2:10",
+     "video_url": "https://www.youtube.com/watch?v=uaMpaH04XAM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=uaMpaH04XAM"
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "长寿前沿日报｜12月23日：速效止痛药获批，术后止痛多一个非阿片选择",
      "scripture": "",
@@ -9317,7 +9333,7 @@
      }
     }
    ],
-   "count": 105,
+   "count": 106,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
