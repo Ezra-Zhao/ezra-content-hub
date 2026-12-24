@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 16:04:51 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:24:39 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月23日：小模型追平大哥，额度今天重置</title>
+      <description>Kimi K3.2 Flash独立指数43分追平自家Pro、会员周额度今日重置、老接口月底退役；在野利用目录今日新增4条（9.8分与9.1分各一条、期限12月26日），Ivanti服务台云仍停服；OpenAI开源可暂停续跑的脚本引擎，论文把大模型按内存拆成一家人。</description>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-23-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-23-pm/audio.mp3" length="849520" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报｜12月23日：百万上下文新模型，输入价只要0.30美元</title>
       <description>这里是《硅谷科技日报》。2026年12月23日，星期三。头条：新模型带百万上下文，输入价只要0.30美元。今日最重要的变化在产品格。</description>
