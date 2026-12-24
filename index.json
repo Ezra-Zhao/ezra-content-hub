@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-24",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5593,6 +5593,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "《美国百指日报》2026-12-24｜隔夜逆回购单日跳增440%至14.15亿美元，平安夜提前收盘先看地产弱格",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-24｜隔夜逆回购单日跳增440%至14.15亿美元，平安夜提前收盘先看地产弱格",
+     "audio": "content/fred-am/2026-12-24/audio.mp3",
+     "page": "content/fred-am/2026-12-24/index.md",
+     "duration_sec": 437,
+     "duration": "7:17",
+     "video_url": "https://www.youtube.com/watch?v=oVRT8fRxR7U",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=oVRT8fRxR7U"
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "《美国百指日报》2026-12-23｜三季度增长4.3%守住三年最快，核心物价同比升至3.4%创2023年以来新高",
      "scripture": "",
@@ -6537,7 +6553,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 60,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -11099,7 +11115,7 @@
      }
     }
    ],
-   "count": 110,
+   "count": 111,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"

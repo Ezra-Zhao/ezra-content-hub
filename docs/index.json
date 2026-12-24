@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "新闻矩阵｜12月24日早间版：俄乌四十八小时圣诞停火生效，中美贸易休战延长六个月至明年七月，美股道指重上五万点",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月24日早间版：俄乌四十八小时圣诞停火生效，中美贸易休战延长六个月至明年七月，美股道指重上五万点",
+     "audio": "content/news-am/2026-12-24/audio.mp3",
+     "page": "content/news-am/2026-12-24/index.md",
+     "duration_sec": 267,
+     "duration": "4:27",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "新闻矩阵｜12月23日早间版：三季度经济增长定格百分之四点三、核心通胀黏在三年多高位，俄军圣诞停火前夕空袭乌克兰，芯片法案在华盛顿遇冷",
      "scripture": "",
@@ -3865,7 +3881,7 @@
      }
     }
    ],
-   "count": 50,
+   "count": 51,
    "related": [
     "fred-am",
     "fred-pm",
@@ -5577,6 +5593,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "《美国百指日报》2026-12-24｜隔夜逆回购单日跳增440%至14.15亿美元，平安夜提前收盘先看地产弱格",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-24｜隔夜逆回购单日跳增440%至14.15亿美元，平安夜提前收盘先看地产弱格",
+     "audio": "content/fred-am/2026-12-24/audio.mp3",
+     "page": "content/fred-am/2026-12-24/index.md",
+     "duration_sec": 437,
+     "duration": "7:17",
+     "video_url": "https://www.youtube.com/watch?v=oVRT8fRxR7U",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=oVRT8fRxR7U"
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "《美国百指日报》2026-12-23｜三季度增长4.3%守住三年最快，核心物价同比升至3.4%创2023年以来新高",
      "scripture": "",
@@ -6521,7 +6553,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 60,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -9307,6 +9339,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "硅谷科技日报｜12月24日：智能体有了安全监督员，攻击成功率砍到0.445%",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。2026年12月24日，星期四。头条：给智能体配个安全监督员，三千万次调用实测，攻击成功率砍到0.445%。今日最重要的变化在公司格。",
+     "audio": "content/silicon-valley/2026-12-24/audio.mp3",
+     "page": "content/silicon-valley/2026-12-24/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "https://www.youtube.com/watch?v=9lOb87J0B7k",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=9lOb87J0B7k"
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "硅谷科技日报｜12月23日：百万上下文新模型，输入价只要0.30美元",
      "scripture": "",
@@ -11067,7 +11115,7 @@
      }
     }
    ],
-   "count": 110,
+   "count": 111,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
