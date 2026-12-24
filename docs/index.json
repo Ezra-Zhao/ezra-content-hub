@@ -4675,6 +4675,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-23",
+     "title": "美股盘后小结 12月23日：节前盘中温和反弹+凯比家居财报不及预期",
+     "scripture": "",
+     "theme": "美股盘后小结，12月23日。节前交易清淡，三大指数盘中温和反弹，医疗与工业领涨；周二确认收盘标普与纳指收跌；核心个人消费支出物价指数同比涨百分之三点四，凯比家居财报不及预期，明日平安夜提前收盘。",
+     "audio": "content/stocks-pm/2026-12-23/audio.mp3",
+     "page": "content/stocks-pm/2026-12-23/index.md",
+     "duration_sec": 98,
+     "duration": "1:38",
+     "video_url": "https://www.youtube.com/watch?v=uOZVi4KteHk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=uOZVi4KteHk"
+     }
+    },
+    {
      "date": "2026-12-22",
      "title": "美股盘后小结 12月22日：芯片领跌四连涨终结+吉利德获批大涨",
      "scripture": "",
@@ -5539,7 +5555,7 @@
      }
     }
    ],
-   "count": 54,
+   "count": 55,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -6526,6 +6542,22 @@
    "desc": "美国百指日报晚版：当日经济指标收官复盘与次日前瞻。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-23",
+     "title": "美国百指日报·晚间速报｜12月23日：增长守住4.3%核心通胀升至3.4%，道指重上五万点",
+     "scripture": "",
+     "theme": "> 三季度实际GDP第三次估算年化增长4.3%、增长守住，11月核心PCE同比升至3.4%为2023年11月以来最高，道指收盘重上五万点。",
+     "audio": "content/fred-pm/2026-12-23/audio.mp3",
+     "page": "content/fred-pm/2026-12-23/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "https://www.youtube.com/watch?v=Bq7dbgwO8LM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Bq7dbgwO8LM"
+     }
+    },
     {
      "date": "2026-12-22",
      "title": "美国百指日报·晚间速报｜12月22日：信心骤降至92.2股市终结四连涨，明日国内生产总值与核心物价压轴",
@@ -7551,7 +7583,7 @@
      }
     }
    ],
-   "count": 64,
+   "count": 65,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7586,6 +7618,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=KoExm3DNM58"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "title": "长寿前沿日报·晚间版｜12月23日：早期乳腺癌20多年首个新激素药，三年数据今日刊出",
+     "scripture": "",
+     "theme": "本期：主打新增报道——JAMA 2026-12-23刊出FDA 2026-11-23批准的Wilserdly（giredestrant），每日一次口服、单药用于手术后中高复发风险早期乳腺癌成人，20多年来首个同类新激素疗法；三期试验4170人，复发或死亡相对风险降低30%（140人对196人），3年无浸润性疾病生存92.4%对89.6%，总生存数据尚不成熟。快讯：CDC通报猴痘分支Ib在美本土传播，31个州与波多黎各360多例、300多例在2026年6月以来，一般人群风险为低。轮换位：《自然·衰老》小鼠研究，增强脂肪组织线粒体蛋白DsbA-L改善代谢认知并延长寿命，人类仅观察性关联、动物阶段。",
+     "audio": "content/longevity/2026-12-23-pm/audio.mp3",
+     "page": "content/longevity/2026-12-23-pm/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=2ztiOlLyFss",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=2ztiOlLyFss"
      }
     },
     {
@@ -9237,7 +9285,7 @@
      }
     }
    ],
-   "count": 104,
+   "count": 105,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -9272,6 +9320,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=ClIWOEyEeJo"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "title": "硅谷科技日报·晚间版｜12月23日：小模型追平大哥，额度今天重置",
+     "scripture": "",
+     "theme": "Kimi K3.2 Flash独立指数43分追平自家Pro、会员周额度今日重置、老接口月底退役；在野利用目录今日新增4条（9.8分与9.1分各一条、期限12月26日），Ivanti服务台云仍停服；OpenAI开源可暂停续跑的脚本引擎，论文把大模型按内存拆成一家人。",
+     "audio": "content/silicon-valley/2026-12-23-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-23-pm/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=IWjx51gXO18",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=IWjx51gXO18"
      }
     },
     {
@@ -11003,7 +11067,7 @@
      }
     }
    ],
-   "count": 109,
+   "count": 110,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -11895,6 +11959,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-23",
+     "title": "湾区福利速报｜2026年12月23日：3个新机会：圣诞免费晚餐周五开席",
+     "scripture": "",
+     "theme": "【主打】旧金山 Tenderloin Tessie 圣诞免费晚餐：12月25日13:00-16:00、1187 Franklin St，人人欢迎、不用登记证件、另有礼物袋；同日 SF City Impact 圣诞外展孩子有节日餐和玩具发放；12月31日跨年两场长者餐（Palo Alto 须订位、Half Moon Bay 仅60岁以上）",
+     "audio": "content/bay-area-benefits/2026-12-23/audio.mp3",
+     "page": "content/bay-area-benefits/2026-12-23/index.md",
+     "duration_sec": 114,
+     "duration": "1:54",
+     "video_url": "https://www.youtube.com/watch?v=FdBTX1NCNOw",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=FdBTX1NCNOw"
+     }
+    },
+    {
      "date": "2026-12-22",
      "title": "湾区福利速报｜2026年12月22日：3个新机会：圣诞免费大餐后天开席",
      "scripture": "",
@@ -12247,7 +12327,7 @@
      }
     }
    ],
-   "count": 22,
+   "count": 23,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"
