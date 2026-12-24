@@ -7637,6 +7637,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "长寿前沿日报｜12月24日：罕见血栓药扩批，成人可免血浆置换",
+     "scripture": "",
+     "theme": "本期：FDA批准Cablivi扩大使用治成人获得性血栓性血小板减少性紫癜，配合免疫抑制治疗可免血浆置换，MAYARI三期单臂试验46人可评估、43人缓解（93.5%）、中位4天，无对照组、出血约50%、须专科医生决定。快讯：耶鲁Nature Medicine汇总51项研究、16种衰老时钟，运动加健康饮食与更低生物年龄相关，补充剂无清楚获益、未证明延长寿命。轮换位：CDC 12月22日发布麻疹消除计划，截至12月17日确认9210例、死亡22人、住院930人。睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-24/audio.mp3",
+     "page": "content/longevity/2026-12-24/index.md",
+     "duration_sec": 130,
+     "duration": "2:10",
+     "video_url": "https://www.youtube.com/watch?v=uaMpaH04XAM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=uaMpaH04XAM"
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "长寿前沿日报｜12月23日：速效止痛药获批，术后止痛多一个非阿片选择",
      "scripture": "",
@@ -9317,7 +9333,7 @@
      }
     }
    ],
-   "count": 105,
+   "count": 106,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -11137,6 +11153,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "移民政策速报｜2026年12月24日：投资移民最低投资额明年元旦起上调，标准额一百二十五万美元",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月二十四日，星期四。本期主打：投资移民最低投资额明年元旦起上调，标准额一百二十五万美元。",
+     "audio": "content/immigration/2026-12-24/audio.mp3",
+     "page": "content/immigration/2026-12-24/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "移民政策速报｜2026年12月23日：移民局公布一月份用表，亲属与职业移民都按递交日期表",
      "scripture": "",
@@ -11985,7 +12017,7 @@
      }
     }
    ],
-   "count": 53,
+   "count": 54,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
