@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 01:43:24 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:47:25 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 平安夜｜路加福音2:7：放在马槽里，因为客店里没有地方｜睡前灵修</title>
+      <description>路加福音2:7：平安夜回到伯利恒——客店里没有地方，他却在马槽里安然躺下；地方再小，有他的地方就是平安的地方，讲解与祷告均为原创。 经文：路加福音 2:7（和合本）</description>
+      <pubDate>Thu, 24 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-24</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-24/audio.mp3" length="2470182" type="audio/mpeg"/>
+      <itunes:duration>2:34</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 午间重新得力｜诗篇46:7：万军之耶和华与我们同在｜午间灵修</title>
       <description>诗篇46:7：万军之耶和华与我们同在，雅各的神是我们的避难所——平安夜周四中午，外面越热闹心里越慌时，先安静读两遍这节经文，把最慌的那一件事交给他，再带着同在回去做眼前该做的事；讲解与祷告均为原创。 经文：诗篇 46:7（和合本）</description>
       <pubDate>Thu, 24 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-24</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-24/audio.mp3" length="2799116" type="audio/mpeg"/>
       <itunes:duration>2:55</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 不要怕｜诗篇46:5：神在其中，城必不动摇｜晨起读经</title>
+      <description>诗篇46:5：平安节的清晨听诗人宣告——神在其中，城必不动摇；到天一亮，神必帮助这城，不靠自己的力气撑住，靠他的同在，讲解与祷告均为原创。 经文：诗篇 46:5（和合本）</description>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-24</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-24/audio.mp3" length="2879782" type="audio/mpeg"/>
+      <itunes:duration>3:00</itunes:duration>
     </item>
     <item>
       <title>[PM] 住在我们中间｜约翰福音1:14：道成了肉身，住在我们中间｜睡前灵修</title>
