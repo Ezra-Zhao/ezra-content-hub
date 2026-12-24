@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-24",
  "programs": [
   {
    "id": "devotion-am",
@@ -9306,6 +9306,22 @@
    "desc": "硅谷科技动态速报：AI 与科技公司最新进展。",
    "category": "科技",
    "episodes": [
+    {
+     "date": "2026-12-24",
+     "title": "硅谷科技日报｜12月24日：智能体有了安全监督员，攻击成功率砍到0.445%",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。2026年12月24日，星期四。头条：给智能体配个安全监督员，三千万次调用实测，攻击成功率砍到0.445%。今日最重要的变化在公司格。",
+     "audio": "content/silicon-valley/2026-12-24/audio.mp3",
+     "page": "content/silicon-valley/2026-12-24/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "https://www.youtube.com/watch?v=9lOb87J0B7k",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=9lOb87J0B7k"
+     }
+    },
     {
      "date": "2026-12-23",
      "title": "硅谷科技日报｜12月23日：百万上下文新模型，输入价只要0.30美元",
