@@ -9419,6 +9419,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-25",
+     "title": "硅谷科技日报｜12月25日：两家主权AI合并收官，海力士砸100亿美元",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。2026年12月25日，星期五。头条：两家主权AI合并收官，海力士砸100亿美元。今日最重要的变化在资本格。",
+     "audio": "content/silicon-valley/2026-12-25/audio.mp3",
+     "page": "content/silicon-valley/2026-12-25/index.md",
+     "duration_sec": 129,
+     "duration": "2:09",
+     "video_url": "https://www.youtube.com/watch?v=tW_xKh4drDA",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=tW_xKh4drDA"
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "硅谷科技日报｜12月24日：智能体有了安全监督员，攻击成功率砍到0.445%",
      "scripture": "",
@@ -11211,7 +11227,7 @@
      }
     }
    ],
-   "count": 112,
+   "count": 113,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
