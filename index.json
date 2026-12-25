@@ -3901,6 +3901,38 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "新闻矩阵｜12月24日晚间版：圣诞停火大体守住，美股平安夜收涨，中方正式确认贸易休战延长",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月24日晚间版：圣诞停火大体守住，美股平安夜收涨，中方正式确认贸易休战延长",
+     "audio": "content/news-pm/2026-12-24/audio.mp3",
+     "page": "content/news-pm/2026-12-24/index.md",
+     "duration_sec": 349,
+     "duration": "5:49",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "title": "新闻矩阵｜12月23日晚间版：圣诞停火正式生效，中美贸易休战再延六个月，索马里难民遣返令被法官叫停",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月23日晚间版：圣诞停火正式生效，中美贸易休战再延六个月，索马里难民遣返令被法官叫停",
+     "audio": "content/news-pm/2026-12-23/audio.mp3",
+     "page": "content/news-pm/2026-12-23/index.md",
+     "duration_sec": 334,
+     "duration": "5:34",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-22",
      "title": "新闻矩阵｜12月22日晚间版：星舰两级首次全部回收成功，特朗普称对伊朗无立即军事计划，消费者信心大跌十点二点",
      "scripture": "",
@@ -4653,7 +4685,7 @@
      }
     }
    ],
-   "count": 47,
+   "count": 49,
    "related": [
     "fred-am",
     "fred-pm",
