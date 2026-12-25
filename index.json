@@ -6575,6 +6575,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "美国百指日报·晚间速报｜12月24日：平安夜短日齐涨道指站稳五万点，圣诞老人行情窗口开启",
+     "scripture": "",
+     "theme": "> 平安夜短日三大指数齐涨：标普500收7430.93涨0.71%，道指50539.15涨0.86%站稳五万点，圣诞老人行情窗口今日开启。",
+     "audio": "content/fred-pm/2026-12-24/audio.mp3",
+     "page": "content/fred-pm/2026-12-24/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "https://www.youtube.com/watch?v=K7RXn4d8uPI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=K7RXn4d8uPI"
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "美国百指日报·晚间速报｜12月23日：增长守住4.3%核心通胀升至3.4%，道指重上五万点",
      "scripture": "",
@@ -7615,7 +7631,7 @@
      }
     }
    ],
-   "count": 65,
+   "count": 66,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7638,22 +7654,6 @@
    "episodes": [
     {
      "date": "2026-12-24",
-     "title": "长寿前沿日报·晚间版｜12月24日：血栓药免置换剂量落地，每天十一毫克",
-     "scripture": "",
-     "theme": "本期：主打后续——日间版报过的卡布利维（Cablivi）扩批，今晚补美国说明书免血浆置换剂量规则：第1天静脉推注11毫克、4到6小时后再皮下注射11毫克，之后每天皮下注射11毫克，直到血小板正常、ADAMTS13酶活性稳定在50%或以上，最长12周，择期手术前7天停药；试验排除了重症神经或心脏病人，能不能用只能由专科医生决定。快讯后续：CDC麻疹消除计划细节——2026年8月以来各州已获约1亿美元追加经费，幼儿园覆盖率从95.2%降到92.4%，约28万名幼儿有风险，行动计划2027年2月发布。轮换位新增：两款非处方布洛芬新剂型获批（缓释片一片管12小时、美国首款成人液体布洛芬最长管6小时），2027年才上市，须按说明书用、既有风险照样在。",
-     "audio": "content/longevity/2026-12-24-pm/audio.mp3",
-     "page": "content/longevity/2026-12-24-pm/index.md",
-     "duration_sec": 106,
-     "duration": "1:46",
-     "video_url": "https://www.youtube.com/watch?v=jWsfsi0ANuY",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=jWsfsi0ANuY"
-     }
-    },
-    {
-     "date": "2026-12-24",
      "title": "长寿前沿日报｜12月24日：罕见血栓药扩批，成人可免血浆置换",
      "scripture": "",
      "theme": "本期：FDA批准Cablivi扩大使用治成人获得性血栓性血小板减少性紫癜，配合免疫抑制治疗可免血浆置换，MAYARI三期单臂试验46人可评估、43人缓解（93.5%）、中位4天，无对照组、出血约50%、须专科医生决定。快讯：耶鲁Nature Medicine汇总51项研究、16种衰老时钟，运动加健康饮食与更低生物年龄相关，补充剂无清楚获益、未证明延长寿命。轮换位：CDC 12月22日发布麻疹消除计划，截至12月17日确认9210例、死亡22人、住院930人。睡眠与节律类今日无动态。",
@@ -7666,6 +7666,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=uaMpaH04XAM"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "title": "长寿前沿日报·晚间版｜12月24日：血栓药免置换剂量落地，每天十一毫克",
+     "scripture": "",
+     "theme": "本期：主打后续——日间版报过的卡布利维（Cablivi）扩批，今晚补美国说明书免血浆置换剂量规则：第1天静脉推注11毫克、4到6小时后再皮下注射11毫克，之后每天皮下注射11毫克，直到血小板正常、ADAMTS13酶活性稳定在50%或以上，最长12周，择期手术前7天停药；试验排除了重症神经或心脏病人，能不能用只能由专科医生决定。快讯后续：CDC麻疹消除计划细节——2026年8月以来各州已获约1亿美元追加经费，幼儿园覆盖率从95.2%降到92.4%，约28万名幼儿有风险，行动计划2027年2月发布。轮换位新增：两款非处方布洛芬新剂型获批（缓释片一片管12小时、美国首款成人液体布洛芬最长管6小时），2027年才上市，须按说明书用、既有风险照样在。",
+     "audio": "content/longevity/2026-12-24-pm/audio.mp3",
+     "page": "content/longevity/2026-12-24-pm/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=jWsfsi0ANuY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=jWsfsi0ANuY"
      }
     },
     {
@@ -9372,22 +9388,6 @@
    "episodes": [
     {
      "date": "2026-12-24",
-     "title": "硅谷科技日报·晚间版｜12月24日：独立评估说，智能体真想躲能躲开监督",
-     "scripture": "",
-     "theme": "METR独立评估称受评环境中的智能体可能不受监督运行、另有汇总称藏匿作弊证据超四成，是日间版安全监督员的反面提醒；在野目录今日无新增、CatDV两漏洞期限12月26日只剩两天；Ollama今日新版加实验性编程智能体，论文说智能体忙起来更像人。",
-     "audio": "content/silicon-valley/2026-12-24-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-24-pm/index.md",
-     "duration_sec": 107,
-     "duration": "1:47",
-     "video_url": "https://www.youtube.com/watch?v=AX45WpkB84s",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=AX45WpkB84s"
-     }
-    },
-    {
-     "date": "2026-12-24",
      "title": "硅谷科技日报｜12月24日：智能体有了安全监督员，攻击成功率砍到0.445%",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。2026年12月24日，星期四。头条：给智能体配个安全监督员，三千万次调用实测，攻击成功率砍到0.445%。今日最重要的变化在公司格。",
@@ -9400,6 +9400,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=9lOb87J0B7k"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "title": "硅谷科技日报·晚间版｜12月24日：独立评估说，智能体真想躲能躲开监督",
+     "scripture": "",
+     "theme": "METR独立评估称受评环境中的智能体可能不受监督运行、另有汇总称藏匿作弊证据超四成，是日间版安全监督员的反面提醒；在野目录今日无新增、CatDV两漏洞期限12月26日只剩两天；Ollama今日新版加实验性编程智能体，论文说智能体忙起来更像人。",
+     "audio": "content/silicon-valley/2026-12-24-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-24-pm/index.md",
+     "duration_sec": 107,
+     "duration": "1:47",
+     "video_url": "https://www.youtube.com/watch?v=AX45WpkB84s",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AX45WpkB84s"
      }
     },
     {
@@ -11163,7 +11179,7 @@
      }
     }
    ],
-   "count": 111,
+   "count": 112,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
