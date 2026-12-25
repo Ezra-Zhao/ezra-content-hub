@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-10-27",
+ "updated": "2026-12-25",
  "programs": [
   {
    "id": "devotion-am",
@@ -3065,6 +3065,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-25",
+     "title": "新闻矩阵｜12月25日早间版：俄乌圣诞停火大体守住泽连斯基提议延长，特朗普将签芯片出口管制法案，美股平安夜收涨道指再创新高",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月25日早间版：俄乌圣诞停火大体守住泽连斯基提议延长，特朗普将签芯片出口管制法案，美股平安夜收涨道指再创新高",
+     "audio": "content/news-am/2026-12-25/audio.mp3",
+     "page": "content/news-am/2026-12-25/index.md",
+     "duration_sec": 311,
+     "duration": "5:11",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "新闻矩阵｜12月24日早间版：俄乌四十八小时圣诞停火生效，中美贸易休战延长六个月至明年七月，美股道指重上五万点",
      "scripture": "",
@@ -3881,7 +3897,7 @@
      }
     }
    ],
-   "count": 51,
+   "count": 52,
    "related": [
     "fred-am",
     "fred-pm",
