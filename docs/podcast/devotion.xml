@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 01:55:35 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:48:22 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 圣诞节｜路加福音2:20：牧羊的人回去了，就归荣耀与神，赞美他｜睡前灵修</title>
+      <description>路加福音2:20：圣诞节的晚上学牧羊人——听见了、看见了，神的话一句没有落空，就带着赞美回到日常里，安然睡下，讲解与祷告均为原创。 经文：路加福音 2:20（和合本）</description>
+      <pubDate>Fri, 25 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2026-12-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2026-12-25/audio.mp3" length="2544579" type="audio/mpeg"/>
+      <itunes:duration>2:39</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 圣诞午间安然｜路加福音2:29-32：我的眼睛已经看见你的救恩｜午间灵修</title>
       <description>路加福音2:29-32：西面等候多年，只看见一个婴孩就说安然——圣诞节周五中午，等了很久的事还没等到时，先安静读两遍「我的眼睛已经看见你的救恩」，把那件事交给他，心定了再走下午的路；讲解与祷告均为原创。 经文：路加福音 2:29-32（和合本）</description>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2026-12-25</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2026-12-25/audio.mp3" length="3043622" type="audio/mpeg"/>
       <itunes:duration>3:10</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 圣诞节｜以赛亚书7:14：必有童女怀孕生子，给他起名叫以马内利｜晨起读经</title>
+      <description>以赛亚书7:14：圣诞节的清晨听先知的应许——主自己给的兆头，以马内利就是神与我们同在，他不是远远看着，他亲自来到我们中间，讲解与祷告均为原创。 经文：以赛亚书 7:14（和合本）</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2026-12-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2026-12-25/audio.mp3" length="2692955" type="audio/mpeg"/>
+      <itunes:duration>2:48</itunes:duration>
     </item>
     <item>
       <title>[PM] 平安夜｜路加福音2:7：放在马槽里，因为客店里没有地方｜睡前灵修</title>
