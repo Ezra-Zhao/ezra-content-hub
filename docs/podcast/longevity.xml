@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 14:47:33 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:23:06 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报·晚间版｜12月24日：血栓药免置换剂量落地，每天十一毫克</title>
+      <description>本期：主打后续——日间版报过的卡布利维（Cablivi）扩批，今晚补美国说明书免血浆置换剂量规则：第1天静脉推注11毫克、4到6小时后再皮下注射11毫克，之后每天皮下注射11毫克，直到血小板正常、ADAMTS13酶活性稳定在50%或以上，最长12周，择期手术前7天停药；试验排除了重症神经或心脏病人，能不能用只能由专科医生决定。快讯后续：CDC麻疹消除计划细节——2026年8月以来各州已获约1亿美元追加经费，幼儿园覆盖率从95.2%降到92.4%，约28万名幼儿有风险，行动计划2027年2月发布。轮换位新增：两款非处方布洛芬新剂型获批（缓释片一片管12小时、美国首款成人液体布洛芬最长管6小时），2027年才上市，须按说明书用、既有风险照样在。</description>
+      <pubDate>Thu, 24 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-24-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-24-pm/audio.mp3" length="847012" type="audio/mpeg"/>
+      <itunes:duration>1:46</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报｜12月24日：罕见血栓药扩批，成人可免血浆置换</title>
       <description>本期：FDA批准Cablivi扩大使用治成人获得性血栓性血小板减少性紫癜，配合免疫抑制治疗可免血浆置换，MAYARI三期单臂试验46人可评估、43人缓解（93.5%）、中位4天，无对照组、出血约50%、须专科医生决定。快讯：耶鲁Nature Medicine汇总51项研究、16种衰老时钟，运动加健康饮食与更低生物年龄相关，补充剂无清楚获益、未证明延长寿命。轮换位：CDC 12月22日发布麻疹消除计划，截至12月17日确认9210例、死亡22人、住院930人。睡眠与节律类今日无动态。</description>
