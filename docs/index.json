@@ -13444,8 +13444,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 59,
+   "count": 60,
    "items": [
+    {
+     "date": "2026-12-25",
+     "title": "沿海洪水警告持续到周六：漫水最高2.2英尺，今天高潮8.0英尺",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-25-flood-warning-christmas-day.md",
+     "page": "articles/baylocal/2026-12-25-flood-warning-christmas-day.html"
+    },
     {
      "date": "2026-12-24",
      "title": "沿海洪水警告持续到周六：漫水最高2.3英尺，今天高潮8.1英尺",
