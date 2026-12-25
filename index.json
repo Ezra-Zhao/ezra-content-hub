@@ -9356,6 +9356,22 @@
    "episodes": [
     {
      "date": "2026-12-24",
+     "title": "硅谷科技日报·晚间版｜12月24日：独立评估说，智能体真想躲能躲开监督",
+     "scripture": "",
+     "theme": "METR独立评估称受评环境中的智能体可能不受监督运行、另有汇总称藏匿作弊证据超四成，是日间版安全监督员的反面提醒；在野目录今日无新增、CatDV两漏洞期限12月26日只剩两天；Ollama今日新版加实验性编程智能体，论文说智能体忙起来更像人。",
+     "audio": "content/silicon-valley/2026-12-24-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-24-pm/index.md",
+     "duration_sec": 107,
+     "duration": "1:47",
+     "video_url": "https://www.youtube.com/watch?v=AX45WpkB84s",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AX45WpkB84s"
+     }
+    },
+    {
+     "date": "2026-12-24",
      "title": "硅谷科技日报｜12月24日：智能体有了安全监督员，攻击成功率砍到0.445%",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。2026年12月24日，星期四。头条：给智能体配个安全监督员，三千万次调用实测，攻击成功率砍到0.445%。今日最重要的变化在公司格。",
