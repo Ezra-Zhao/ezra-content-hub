@@ -12459,7 +12459,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 41,
+   "count": 42,
    "related": [
     "news-am",
     "news-pm",
@@ -12470,6 +12470,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-24",
+     "title": "《弹古论今》12月24日｜签下自己不看好的法案：特朗普说芯片法案毛病多、但我会签，对照万历争国本十五年后立长子",
+     "scripture": "",
+     "theme": "特朗普称芯片法案毛病多但会签，对照万历争国本十五年后被迫立长子：退路收窄律。对账三条（两应验一 部分命中），四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-24/audio.mp3",
+     "page": "content/history-rhymes/2026-12-24/index.md",
+     "duration_sec": 947,
+     "duration": "15:47",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-23",
      "title": "《弹古论今》12月23日｜不签，也能成法：芯片法案桌上的十天，对照明朝的留中不发",
