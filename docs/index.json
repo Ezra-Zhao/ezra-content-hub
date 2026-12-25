@@ -1,7 +1,7 @@
 {
  "site": "Ezra 内容中央枢纽",
  "owner": "Guangyi Zhao",
- "updated": "2026-12-25",
+ "updated": "2026-10-27",
  "programs": [
   {
    "id": "devotion-am",
@@ -5641,6 +5641,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-25",
+     "title": "《美国百指日报》2026-12-25｜圣诞休市无新数据，逆回购回落至8.5亿美元验证单日波动纪律",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2026-12-25｜圣诞休市无新数据，逆回购回落至8.5亿美元验证单日波动纪律",
+     "audio": "content/fred-am/2026-12-25/audio.mp3",
+     "page": "content/fred-am/2026-12-25/index.md",
+     "duration_sec": 352,
+     "duration": "5:52",
+     "video_url": "https://www.youtube.com/watch?v=me4GsMezJ2E",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=me4GsMezJ2E"
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "《美国百指日报》2026-12-24｜隔夜逆回购单日跳增440%至14.15亿美元，平安夜提前收盘先看地产弱格",
      "scripture": "",
@@ -6601,7 +6617,7 @@
      }
     }
    ],
-   "count": 60,
+   "count": 61,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -9435,6 +9451,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-25",
+     "title": "硅谷科技日报｜12月25日：两家主权AI合并收官，海力士砸100亿美元",
+     "scripture": "",
+     "theme": "这里是《硅谷科技日报》。2026年12月25日，星期五。头条：两家主权AI合并收官，海力士砸100亿美元。今日最重要的变化在资本格。",
+     "audio": "content/silicon-valley/2026-12-25/audio.mp3",
+     "page": "content/silicon-valley/2026-12-25/index.md",
+     "duration_sec": 129,
+     "duration": "2:09",
+     "video_url": "https://www.youtube.com/watch?v=tW_xKh4drDA",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=tW_xKh4drDA"
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "硅谷科技日报｜12月24日：智能体有了安全监督员，攻击成功率砍到0.445%",
      "scripture": "",
@@ -11227,7 +11259,7 @@
      }
     }
    ],
-   "count": 112,
+   "count": 113,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"

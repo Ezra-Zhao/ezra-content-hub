@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 08:48:38 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:51:28 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《美国百指日报》2026-12-25｜圣诞休市无新数据，逆回购回落至8.5亿美元验证单日波动纪律｜12月25日</title>
+      <description>&gt; 《美国百指日报》2026-12-25｜圣诞休市无新数据，逆回购回落至8.5亿美元验证单日波动纪律</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-am-2026-12-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-am/2026-12-25/audio.mp3" length="2820615" type="audio/mpeg"/>
+      <itunes:duration>5:52</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜12月24日：平安夜短日齐涨道指站稳五万点，圣诞老人行情窗口开启</title>
       <description>&gt; 平安夜短日三大指数齐涨：标普500收7430.93涨0.71%，道指50539.15涨0.86%站稳五万点，圣诞老人行情窗口今日开启。</description>
