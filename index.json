@@ -12603,7 +12603,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 42,
+   "count": 43,
    "related": [
     "news-am",
     "news-pm",
@@ -12614,6 +12614,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-25",
+     "title": "《弹古论今》12月25日｜交卷缩水：司法部赶期限交出一批涂黑文件，对照张仪六百里变六里欺楚",
+     "scripture": "",
+     "theme": "司法部赶期限交涂黑文件、索件方称不算交齐，对照张仪六百里变六里：交付定义之争。开工无到期对账，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-25/audio.mp3",
+     "page": "content/history-rhymes/2026-12-25/index.md",
+     "duration_sec": 871,
+     "duration": "14:31",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-24",
      "title": "《弹古论今》12月24日｜签下自己不看好的法案：特朗普说芯片法案毛病多、但我会签，对照万历争国本十五年后立长子",
