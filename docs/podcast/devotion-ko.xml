@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 19:59:22 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:21:07 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -52,6 +52,14 @@
       <guid isPermaLink="false">devotion-pm-ko-2026-12-24</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-ko/2026-12-24/audio.mp3" length="1098205" type="audio/mpeg"/>
       <itunes:duration>2:17</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 하나님이 그 성 중에 계시매 | 시편 46:5: 성이 흔들리지 아니할 것이라</title>
+      <description>하나님이 그 성 중에 계시매 성이 흔들리지 아니하니, 마음이 흔들리는 일을 맡기고 평안히 나가십시오. 성경: 시편 46:5 (개역개정)</description>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-ko-2026-12-24</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-24/audio.mp3" length="1246372" type="audio/mpeg"/>
+      <itunes:duration>2:36</itunes:duration>
     </item>
     <item>
       <title>[PM] 말씀이 육신이 되어 우리 가운데 거하시매 | 요한복음 1:14: 은혜와 진리가 충만하더라</title>
