@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 19:52:53 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:54:54 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[AM] 그의 이름을 임마누엘이라 하리라 | 이사야 7:14: 하나님이 우리와 함께 계시다</title>
+      <description>임마누엘, 하나님이 우리와 함께 계시니, 혼자 감당하기 두려운 일을 맡기고 성탄절을 평안히 보내십시오. 성경: 이사야 7:14 (개역개정)</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-ko-2026-12-25</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-25/audio.mp3" length="1245745" type="audio/mpeg"/>
+      <itunes:duration>2:36</itunes:duration>
+    </item>
     <item>
       <title>[PM] 구유에 뉘었으니 | 누가복음 2:7: 여관에 있을 곳이 없음이러라</title>
       <description>여관에 있을 곳이 없어도 구유에서 평안히 누우셨으니, 마음에 자리를 드리고 오늘 밤 평안히 잠드십시오. 성경: 누가복음 2:7 (개역개정)</description>
