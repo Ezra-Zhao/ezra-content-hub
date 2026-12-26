@@ -6639,6 +6639,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-25",
+     "title": "美国百指日报·晚间速报｜12月25日：圣诞休市无新数据，逆回购回落验证单日波动纪律",
+     "scripture": "",
+     "theme": "> 圣诞节休市无新数据，隔夜逆回购从14.15亿美元回落至8.5亿美元（-39.93%），昨日跳增今日退潮，单日波动纪律得到验证；股指停在平安夜高位收官的位置。",
+     "audio": "content/fred-pm/2026-12-25/audio.mp3",
+     "page": "content/fred-pm/2026-12-25/index.md",
+     "duration_sec": 128,
+     "duration": "2:08",
+     "video_url": "https://www.youtube.com/watch?v=Xm4EwNK6ht4",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Xm4EwNK6ht4"
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "美国百指日报·晚间速报｜12月24日：平安夜短日齐涨道指站稳五万点，圣诞老人行情窗口开启",
      "scripture": "",
@@ -7695,7 +7711,7 @@
      }
     }
    ],
-   "count": 66,
+   "count": 67,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7718,22 +7734,6 @@
    "episodes": [
     {
      "date": "2026-12-25",
-     "title": "长寿前沿日报·晚间版｜12月25日：肾病药试验全貌补齐，进展者百分之五对十八",
-     "scripture": "",
-     "theme": "本期：主打后续——日间版报过的Trutakna优先审评，今晚补ORIGIN 3试验全貌：428人、每组214人，第52周肾功能变化约-0.11对-5.69、差5.58，复合进展实际发生5.1%对17.8%（11人对38人），严重不良事件7.0%对15.4%，但感染32%对28%、注射部位反应30%对5%；优先审评不等于已完全批准，能不能用只能由肾内科医生决定。快讯新增：ISCHEMIA-EXTEND长期随访5179人、中位9年，稳定冠心病初始介入组11年全因死亡25.8%对只用药组26.9%、没拉开差距，高危人群不在试验内。轮换位新增：全球疾病负担2023分析——204个国家里不健康年头从8.8年涨到10.7年，腰痛等五类占57%以上，先管能改的血糖、体重和吸烟。",
-     "audio": "content/longevity/2026-12-25-pm/audio.mp3",
-     "page": "content/longevity/2026-12-25-pm/index.md",
-     "duration_sec": 111,
-     "duration": "1:51",
-     "video_url": "https://www.youtube.com/watch?v=drcIkeAHPBc",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=drcIkeAHPBc"
-     }
-    },
-    {
-     "date": "2026-12-25",
      "title": "长寿前沿日报｜12月25日：肾病药冲刺完全批准，进展风险降七成六",
      "scripture": "",
      "theme": "本期：FDA受理Trutakna完全批准补充申请并授予优先审评，三期试验两年肾功能年降约0.6对5.6、复合肾病进展风险降76%、用药组0人进展至透析/移植/死亡对安慰剂组7人，目标决定日2027年5月3日，优先审评不等于已批准、须肾内科医生决定。快讯：《美国临床营养学杂志》随机交叉试验40名平均70岁成人，1.2克/公斤蛋白质比0.8克时肌肉蛋白合成更高，样本小周期短、未证明长期保住肌肉。轮换位：运动改善睡眠荟萃分析汇总23项随机试验、1478人，有氧信号最强，证据确定性低到中等。四类今日均有动态。",
@@ -7746,6 +7746,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=mN6Jpssdt4o"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": "长寿前沿日报·晚间版｜12月25日：肾病药试验全貌补齐，进展者百分之五对十八",
+     "scripture": "",
+     "theme": "本期：主打后续——日间版报过的Trutakna优先审评，今晚补ORIGIN 3试验全貌：428人、每组214人，第52周肾功能变化约-0.11对-5.69、差5.58，复合进展实际发生5.1%对17.8%（11人对38人），严重不良事件7.0%对15.4%，但感染32%对28%、注射部位反应30%对5%；优先审评不等于已完全批准，能不能用只能由肾内科医生决定。快讯新增：ISCHEMIA-EXTEND长期随访5179人、中位9年，稳定冠心病初始介入组11年全因死亡25.8%对只用药组26.9%、没拉开差距，高危人群不在试验内。轮换位新增：全球疾病负担2023分析——204个国家里不健康年头从8.8年涨到10.7年，腰痛等五类占57%以上，先管能改的血糖、体重和吸烟。",
+     "audio": "content/longevity/2026-12-25-pm/audio.mp3",
+     "page": "content/longevity/2026-12-25-pm/index.md",
+     "duration_sec": 111,
+     "duration": "1:51",
+     "video_url": "https://www.youtube.com/watch?v=drcIkeAHPBc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=drcIkeAHPBc"
      }
     },
     {
@@ -9461,7 +9477,7 @@
      }
     }
    ],
-   "count": 107,
+   "count": 109,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -9484,22 +9500,6 @@
    "episodes": [
     {
      "date": "2026-12-25",
-     "title": "硅谷科技日报·晚间版｜12月25日：芯片出口法案两院全票过，只差总统签字",
-     "scripture": "",
-     "theme": "芯片出口法案两院全票过，只差总统签字。今日最重要的变化在政策格。",
-     "audio": "content/silicon-valley/2026-12-25-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-25-pm/index.md",
-     "duration_sec": 108,
-     "duration": "1:48",
-     "video_url": "https://www.youtube.com/watch?v=AWYc6MozdMs",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=AWYc6MozdMs"
-     }
-    },
-    {
-     "date": "2026-12-25",
      "title": "硅谷科技日报｜12月25日：两家主权AI合并收官，海力士砸100亿美元",
      "scripture": "",
      "theme": "这里是《硅谷科技日报》。2026年12月25日，星期五。头条：两家主权AI合并收官，海力士砸100亿美元。今日最重要的变化在资本格。",
@@ -9512,6 +9512,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=tW_xKh4drDA"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "title": "硅谷科技日报·晚间版｜12月25日：芯片出口法案两院全票过，只差总统签字",
+     "scripture": "",
+     "theme": "芯片出口法案两院全票通过、只差总统签字，总统已表态会签；四个在野漏洞的联邦整改期限就在明天，假期值班今天先打补丁。",
+     "audio": "content/silicon-valley/2026-12-25-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-25-pm/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=AWYc6MozdMs",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AWYc6MozdMs"
      }
     },
     {
@@ -11307,7 +11323,7 @@
      }
     }
    ],
-   "count": 113,
+   "count": 114,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -12215,6 +12231,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "湾区福利速报｜2026年12月24日：3个新机会：跨年夜公交免费坐",
+     "scripture": "",
+     "theme": "【主打】12月31日跨年夜20:00至1月1日05:00，VTA全部公交与轻轨、旧金山Muni免费；Caltrain当晚20:00后免费、凌晨加开南下车次；BART不免费、只延长到凌晨1点。【快讯一】1月1日加州州立公园First Day Hikes：全州66个公园80多场向导徒步免费，半月湾附近一场10:00-12:00，雨天取消。【快讯二】1月3日亚洲艺术博物馆免费首个周日，10:00-17:00一般门票全免，现场票有限建议提前订免费票。",
+     "audio": "content/bay-area-benefits/2026-12-24/audio.mp3",
+     "page": "content/bay-area-benefits/2026-12-24/index.md",
+     "duration_sec": 116,
+     "duration": "1:56",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "湾区福利速报｜2026年12月23日：3个新机会：圣诞免费晚餐周五开席",
      "scripture": "",
@@ -12583,7 +12615,7 @@
      }
     }
    ],
-   "count": 23,
+   "count": 24,
    "listen": {
     "pocketcasts": "https://pca.st/h33fzfrw",
     "castbox": "https://castbox.fm/channel/id7461845"
