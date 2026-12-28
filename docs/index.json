@@ -13336,6 +13336,16 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2026-12-28",
+     "title": "第11篇：祂来晚了四天吗",
+     "scripture": "约翰福音 11:1-44",
+     "theme": "约翰福音第十一章：耶稣素来爱拉撒路一家，听见他病了却仍住了两天；祂晚到，不是路远，是祂自己定的时间——复活和生命不在时间的尽头，就在祂自己身上。",
+     "audio": "content/audiobook-john/2026-12-28-ch11/audio.mp3",
+     "page": "content/audiobook-john/2026-12-28-ch11/index.md",
+     "duration_sec": 1075,
+     "duration": "17:55"
+    },
+    {
      "date": "2026-12-23",
      "title": "第10篇：祂叫得出你的名字",
      "scripture": "约翰福音 10:1-30",
@@ -13436,7 +13446,7 @@
      "duration": "16:02"
     }
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "yishixianfeng",
