@@ -2921,6 +2921,16 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2026-10-16",
+     "title": "神记念挪亚——水退之后，先筑一座坛",
+     "scripture": "创世记 8:1-22",
+     "theme": "水还没有退完、门还没有开的时候，神已经记念：记念不是想起，是按约行动——风起、水落、鸽子衔来橄榄叶；得救的人出了方舟，第一件事不是庆祝，是先筑一座坛。",
+     "audio": "content/sermons/2026-10-16-5/audio.mp3",
+     "page": "content/sermons/2026-10-16-5/index.md",
+     "duration_sec": 1192,
+     "duration": "19:52"
+    },
+    {
      "date": "2026-12-08",
      "title": "不是为现今的机会吗",
      "scripture": "以斯帖记 4 章（和合本）",
@@ -3033,7 +3043,7 @@
      }
     }
    ],
-   "count": 7,
+   "count": 8,
    "listen": {
     "pocketcasts": "https://pca.st/80mejg80",
     "castbox": "https://castbox.fm/channel/id7462659"
