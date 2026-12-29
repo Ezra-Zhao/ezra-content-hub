@@ -4892,6 +4892,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-24",
+     "title": "美股盘后小结 12月24日：三大指数全线收涨，道指创12月9日以来最高收盘",
+     "scripture": "",
+     "theme": "美股盘后小结 12月24日：三大指数全线收涨，道指创12月9日以来最高收盘",
+     "audio": "content/stocks-pm/2026-12-24/audio.mp3",
+     "page": "content/stocks-pm/2026-12-24/index.md",
+     "duration_sec": 0,
+     "duration": "",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-23",
      "title": "美股盘后小结 12月23日：节前盘中温和反弹+凯比家居财报不及预期",
      "scripture": "",
@@ -5772,7 +5788,7 @@
      }
     }
    ],
-   "count": 55,
+   "count": 56,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -8001,16 +8017,16 @@
      "date": "2026-12-29",
      "title": "长寿前沿日报｜12月29日：GLP-1类药与头颈癌风险更低相关，但只是相关",
      "scripture": "",
-     "theme": "本期：GLP-1受体激动剂与头颈癌回顾性队列（TriNetX，倾向匹配158,969对，5年头颈癌0.13%对0.22%，调整后风险比0.55，与SGLT2抑制剂比较无差异0.98，观察性、不等于因果，不能据此自行用药）；节律综合征与衰弱范围综述（检索467条仅3项研究，衰弱几率约2.0至2.2倍、7年新发风险比1.5，证据还薄）；体重指数与认知衰老（肌少症比值比1.66，较高体重指数的保护仅在无肌少症时成立，经减少肌少症降低风险占43.5%）。",
+     "theme": "本期：GLP-1受体激动剂与头颈癌回顾性队列（158,969对，5年0.13%对0.22%，调整后风险比0.55，观察性不等于因果）；节律综合征与衰弱范围综述仅3项研究；体重指数的保护只在无肌少症时成立。",
      "audio": "content/longevity/2026-12-29/audio.mp3",
      "page": "content/longevity/2026-12-29/index.md",
      "duration_sec": 117,
      "duration": "1:57",
-     "video_url": "https://www.youtube.com/watch?v=KeQ0L1gZYPM",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=KeQ0L1gZYPM"
+      "youtube": ""
      }
     },
     {
@@ -9854,7 +9870,7 @@
      }
     }
    ],
-   "count": 115,
+   "count": 116,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -11818,6 +11834,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "移民政策速报｜2026年12月29日：移民局新指引今日生效，政府查询身份信息须依法回应",
+     "scripture": "",
+     "theme": "这里是移民政策速报。今天是二零二六年十二月二十九日，星期二。本期主打：移民局新指引今日生效，政府查询身份信息，移民局须依法回应。",
+     "audio": "content/immigration/2026-12-29/audio.mp3",
+     "page": "content/immigration/2026-12-29/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "移民政策速报｜2026年12月24日：投资移民最低投资额明年元旦起上调，标准额一百二十五万美元",
      "scripture": "",
@@ -12682,7 +12714,7 @@
      }
     }
    ],
-   "count": 54,
+   "count": 55,
    "listen": {
     "pocketcasts": "https://pca.st/8vhld1p4",
     "castbox": "https://castbox.fm/channel/id7461844"
