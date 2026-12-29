@@ -12692,7 +12692,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 44,
+   "count": 45,
    "related": [
     "news-am",
     "news-pm",
@@ -12712,6 +12712,22 @@
      "page": "content/history-rhymes/2026-12-28/index.md",
      "duration_sec": 1270,
      "duration": "21:10",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "《弹古论今》12月26日｜账房先生临走的话：两万亿赤字与一万亿利息，对照北宋三冗与庆历新政",
+     "scripture": "",
+     "theme": "CBO主任临别警告两万亿赤字与一万亿利息、称体系终将自救哪怕靠危机，对照北宋三冗与庆历新政。开工对账一条应验，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-26/audio.mp3",
+     "page": "content/history-rhymes/2026-12-26/index.md",
+     "duration_sec": 1117,
+     "duration": "18:37",
      "video_url": "",
      "links": {
       "spotify": "",

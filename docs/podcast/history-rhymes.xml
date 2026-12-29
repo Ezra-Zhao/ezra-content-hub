@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 22:34:15 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:56:08 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -28,6 +28,14 @@
       <guid isPermaLink="false">history-rhymes-2026-12-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-28/audio.mp3" length="10164994" type="audio/mpeg"/>
       <itunes:duration>21:10</itunes:duration>
+    </item>
+    <item>
+      <title>《弹古论今》2026-12-26｜账房先生临走的话：两万亿赤字与一万亿利息，对照北宋三冗与庆历新政｜12月26日</title>
+      <description>即将离任的国会预算办公室主任斯瓦格尔留下临别数字：2026财年赤字两万亿美元、年利息超一万亿、到2037年赤字年均预计两万四千亿，并说相信体系终将自救、哪怕靠危机来逼——对照北宋三冗与庆历新政：账看得最清的时候，往往正是账最改不动的时候。开工对账一条应验（11-22预判一·俄方签字保证文本），四条新预判按方法v2登记。本期为2026-12-29补档发布（原档期2026-12-26周六）。</description>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-12-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-26/audio.mp3" length="8938911" type="audio/mpeg"/>
+      <itunes:duration>18:37</itunes:duration>
     </item>
     <item>
       <title>《弹古论今》2026-12-25｜交卷缩水：司法部赶期限交出一批涂黑文件，对照张仪六百里变六里欺楚｜12月25日</title>
