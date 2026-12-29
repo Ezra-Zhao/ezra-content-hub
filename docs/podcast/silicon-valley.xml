@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 02:38:43 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:05:01 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,54 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月28日：对手的编程智能体，亚马逊托管上线</title>
+      <description>亚马逊今天把对手家的编程智能体框架托管上线，预览期不另收服务费；官方漏洞目录今天新增三条，联邦整改期限就在12月31日，节后先打补丁。</description>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-28-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-28-pm/audio.mp3" length="882120" type="audio/mpeg"/>
+      <itunes:duration>1:50</itunes:duration>
+    </item>
+    <item>
+      <title>硅谷科技日报｜12月28日：576台芯片服务器涉违规转运，新加坡起诉</title>
+      <description>新加坡检方起诉Megaspeed涉嫌违规转运576台含英伟达芯片的服务器、涉案约1.6184亿美元；NVD今年漏洞披露量破纪录。</description>
+      <pubDate>Mon, 28 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-28/audio.mp3" length="889853" type="audio/mpeg"/>
+      <itunes:duration>1:51</itunes:duration>
+    </item>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月27日：总统不签字，芯片法案自动成法</title>
+      <description>总统12月27日表态不签字也不否决、让芯片出口法案自动成法；中国首部综合性AI法草案同日提请初审。</description>
+      <pubDate>Sun, 27 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-27-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-27-pm/audio.mp3" length="875015" type="audio/mpeg"/>
+      <itunes:duration>1:49</itunes:duration>
+    </item>
+    <item>
+      <title>硅谷科技日报｜12月27日：谷歌给新模型上锁，不许帮人破密码</title>
+      <description>Google DeepMind 12月27日给最新Gemini模型加密码分析防护；Mistral向部分用户通报11月初云端工作区入侵，假期先轮换凭据。</description>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-27/audio.mp3" length="974071" type="audio/mpeg"/>
+      <itunes:duration>2:02</itunes:duration>
+    </item>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月26日：新一代AI内存提前量产</title>
+      <description>SK hynix新一代AI内存HBM4E提前量产、首批送客户测试；四个在野漏洞期限今日到期，晚间再提醒修复版本。</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-26-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-26-pm/audio.mp3" length="842205" type="audio/mpeg"/>
+      <itunes:duration>1:45</itunes:duration>
+    </item>
+    <item>
+      <title>硅谷科技日报｜12月26日：芯片法案将签，四个漏洞今天到期</title>
+      <description>芯片出口法案获多家媒体12月26日报道将签署；CISA KEV今日无新增，但Quantum CatDV与Movable Type共四个漏洞的联邦整改期限就是今天。</description>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-26/audio.mp3" length="929977" type="audio/mpeg"/>
+      <itunes:duration>1:56</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月25日：芯片出口法案两院全票过，只差总统签字</title>
       <description>芯片出口法案两院全票通过、只差总统签字，总统已表态会签；四个在野漏洞的联邦整改期限就在明天，假期值班今天先打补丁。</description>
