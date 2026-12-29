@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 15:34:21 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:11:33 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>美国百指日报·晚间速报｜12月28日：圣诞后首日齐跌纳指领跌，贸易逆差扩大到达拉斯转负</title>
+      <description>&gt; 圣诞后首个交易日三大指数齐跌收官，纳指跌0.38%领跌，科技股承压；今日发布的11月商品贸易逆差扩大至1627亿美元，达拉斯联储制造业指数跌破荣枯线至-1.9。</description>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">fred-pm-2026-12-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-28/audio.mp3" length="956308" type="audio/mpeg"/>
+      <itunes:duration>1:59</itunes:duration>
+    </item>
     <item>
       <title>美国百指日报·晚间速报｜12月25日：圣诞休市无新数据，逆回购回落验证单日波动纪律</title>
       <description>&gt; 圣诞节休市无新数据，隔夜逆回购从14.15亿美元回落至8.5亿美元（-39.93%），昨日跳增今日退潮，单日波动纪律得到验证；股指停在平安夜高位收官的位置。</description>
