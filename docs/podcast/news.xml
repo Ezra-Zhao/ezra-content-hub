@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 02:28:11 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:28:49 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日早晚两版综合新闻播报：国际、美国、财经、科技要闻一次说清。早间版 7 点、晚间版 21 点。主讲 Guangyi Zhao。关键词：新闻、国际新闻、美国新闻、综合播报。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -28,6 +28,14 @@
       <guid isPermaLink="false">news-pm-2026-12-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-pm/2026-12-28/audio.mp3" length="5494317" type="audio/mpeg"/>
       <itunes:duration>5:43</itunes:duration>
+    </item>
+    <item>
+      <title>新闻矩阵｜12月26日晚间版：基辅恢复二十六万五千户供电白天再遭无人机袭扰，美加油机逼近古巴迪亚斯卡内尔称绝不投降，塞尔维亚明日大选</title>
+      <description>新闻矩阵｜12月26日晚间版：基辅恢复二十六万五千户供电白天再遭无人机袭扰，美加油机逼近古巴迪亚斯卡内尔称绝不投降，塞尔维亚明日大选</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">news-pm-2026-12-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/news-pm/2026-12-26/audio.mp3" length="3785500" type="audio/mpeg"/>
+      <itunes:duration>3:57</itunes:duration>
     </item>
     <item>
       <title>新闻矩阵｜12月26日早间版：停火到期一小时基辅遭导弹袭击三千栋楼断暖，泽连斯基警告俄方正准备新打击，圣诞风暴致逾二十万户停电</title>
