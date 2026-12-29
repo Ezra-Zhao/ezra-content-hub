@@ -3615,6 +3615,70 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "新闻矩阵｜12月29日早间版：安理会今开紧急会议议古巴空袭，俄袭基辅致四死停电迎新年停火，美股周一小幅收跌",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月29日早间版：安理会今开紧急会议议古巴空袭，俄袭基辅致四死停电迎新年停火，美股周一小幅收跌",
+     "audio": "content/news-am/2026-12-29/audio.mp3",
+     "page": "content/news-am/2026-12-29/index.md",
+     "duration_sec": 285,
+     "duration": "4:45",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "title": "新闻矩阵｜12月28日早间版：美军凌晨空袭哈瓦那港古巴否认进攻性武器，乌军连夜打击俄航空厂，美股圣诞后复市芯片股盘前走低",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月28日早间版：美军凌晨空袭哈瓦那港古巴否认进攻性武器，乌军连夜打击俄航空厂，美股圣诞后复市芯片股盘前走低",
+     "audio": "content/news-am/2026-12-28/audio.mp3",
+     "page": "content/news-am/2026-12-28/index.md",
+     "duration_sec": 254,
+     "duration": "4:14",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": "新闻矩阵｜12月27日早间版：俄军夜间袭击再夺九命赫尔松断电，霍尔木兹油轮触雷起火，塞尔维亚今日投票选总统",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月27日早间版：俄军夜间袭击再夺九命赫尔松断电，霍尔木兹油轮触雷起火，塞尔维亚今日投票选总统",
+     "audio": "content/news-am/2026-12-27/audio.mp3",
+     "page": "content/news-am/2026-12-27/index.md",
+     "duration_sec": 220,
+     "duration": "3:40",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "新闻矩阵｜12月26日早间版：停火到期一小时基辅遭导弹袭击三千栋楼断暖，泽连斯基警告俄方正准备新打击，圣诞风暴致逾二十万户停电",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月26日早间版：停火到期一小时基辅遭导弹袭击三千栋楼断暖，泽连斯基警告俄方正准备新打击，圣诞风暴致逾二十万户停电",
+     "audio": "content/news-am/2026-12-26/audio.mp3",
+     "page": "content/news-am/2026-12-26/index.md",
+     "duration_sec": 250,
+     "duration": "4:10",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-25",
      "title": "新闻矩阵｜12月25日早间版：俄乌圣诞停火大体守住泽连斯基提议延长，特朗普将签芯片出口管制法案，美股平安夜收涨道指再创新高",
      "scripture": "",
@@ -4447,7 +4511,7 @@
      }
     }
    ],
-   "count": 52,
+   "count": 56,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4466,6 +4530,54 @@
    "desc": "每日 21 点综合新闻播报：当日要闻收官与次日日程。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-28",
+     "title": "新闻矩阵｜12月28日晚间版：美国空袭哈瓦那港古巴进入全面战备，乌克兰首次用国产弹道导弹打击俄境目标，美股圣诞后首日小幅收跌",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月28日晚间版：美国空袭哈瓦那港古巴进入全面战备，乌克兰首次用国产弹道导弹打击俄境目标，美股圣诞后首日小幅收跌",
+     "audio": "content/news-pm/2026-12-28/audio.mp3",
+     "page": "content/news-pm/2026-12-28/index.md",
+     "duration_sec": 343,
+     "duration": "5:43",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": "新闻矩阵｜12月27日晚间版：特朗普对古巴放重话萨伊契奇宣布胜选，芯片法案不签自动生效，中方完成对美贸易壁垒调查暂不公布",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月27日晚间版：特朗普对古巴放重话萨伊契奇宣布胜选，芯片法案不签自动生效，中方完成对美贸易壁垒调查暂不公布",
+     "audio": "content/news-pm/2026-12-27/audio.mp3",
+     "page": "content/news-pm/2026-12-27/index.md",
+     "duration_sec": 251,
+     "duration": "4:11",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "新闻矩阵｜12月26日晚间版：基辅恢复二十六万五千户供电白天再遭无人机袭扰，美加油机逼近古巴迪亚斯卡内尔称绝不投降，塞尔维亚明日大选",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月26日晚间版：基辅恢复二十六万五千户供电白天再遭无人机袭扰，美加油机逼近古巴迪亚斯卡内尔称绝不投降，塞尔维亚明日大选",
+     "audio": "content/news-pm/2026-12-26/audio.mp3",
+     "page": "content/news-pm/2026-12-26/index.md",
+     "duration_sec": 237,
+     "duration": "3:57",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-25",
      "title": "新闻矩阵｜12月25日晚间版：圣诞停火到期未获延长基辅再遭导弹袭击，教皇圣诞文告呼吁唤醒良知，比特币突破五万美元",
@@ -4634,6 +4746,22 @@
      "page": "content/news-pm/2026-12-15/index.md",
      "duration_sec": 286,
      "duration": "4:46",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-14",
+     "title": "新闻矩阵｜12月14日晚间版：二十国集团峰会首日普京视频讲话引欧洲当面反驳，美越美印两份贸易协议签署，甘肃地震死亡升至六十二人搜救基本结束",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月14日晚间版：二十国集团峰会首日普京视频讲话引欧洲当面反驳，美越美印两份贸易协议签署，甘肃地震死亡升至六十二人搜救基本结束",
+     "audio": "content/news-pm/2026-12-14/audio.mp3",
+     "page": "content/news-pm/2026-12-14/index.md",
+     "duration_sec": 364,
+     "duration": "6:04",
      "video_url": "",
      "links": {
       "spotify": "",
@@ -5266,7 +5394,7 @@
      }
     }
    ],
-   "count": 49,
+   "count": 54,
    "related": [
     "fred-am",
     "fred-pm",
