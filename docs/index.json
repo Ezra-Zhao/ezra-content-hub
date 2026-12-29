@@ -6206,6 +6206,54 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-28",
+     "title": "《美国百指日报》2026-12-28｜圣诞后首个交易日开盘前：贸易逆差与达拉斯指数同日压轴｜12月28日",
+     "scripture": "",
+     "theme": "圣诞后首个交易日开盘前：十一月商品贸易逆差（前值一千四百九十七亿、预期约一千四百六十四亿）与达拉斯联储制造业指数（前值六点八、预期五点零）同日压轴，晨间前瞻口径，实际值晚间对账。",
+     "audio": "content/fred-am/2026-12-28/audio.mp3",
+     "page": "content/fred-am/2026-12-28/index.md",
+     "duration_sec": 199,
+     "duration": "3:19",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": "《美国百指日报》2026-12-27｜周日休市无新数据，圣诞周全景串讲与年末最后一周前瞻｜12月27日",
+     "scripture": "",
+     "theme": "周日休市无新数据：圣诞周全景串讲（股指、资金、利率、油价与加密），年末最后一周前瞻——周一贸易逆差与达拉斯指数、周三会议纪要。",
+     "audio": "content/fred-am/2026-12-27/audio.mp3",
+     "page": "content/fred-am/2026-12-27/index.md",
+     "duration_sec": 167,
+     "duration": "2:47",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "《美国百指日报》2026-12-26｜周六休市无新数据，圣诞周收官先看地产弱格与资金退潮｜12月26日",
+     "scripture": "",
+     "theme": "周六休市无新数据：圣诞周收官复盘，股指停在高位、逆回购跳增后退潮，地产仍是弱格（许可与新屋销售大跌），就业平稳；周一贸易逆差与达拉斯指数是下一个验证点。",
+     "audio": "content/fred-am/2026-12-26/audio.mp3",
+     "page": "content/fred-am/2026-12-26/index.md",
+     "duration_sec": 231,
+     "duration": "3:51",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-25",
      "title": "《美国百指日报》2026-12-25｜圣诞休市无新数据，逆回购回落至8.5亿美元验证单日波动纪律",
      "scripture": "",
@@ -7182,7 +7230,7 @@
      }
     }
    ],
-   "count": 61,
+   "count": 64,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7217,6 +7265,38 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=JmJ1bt0N07w"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": "美国百指日报·晚间速报｜12月27日：周日休市无发布，年末最后一周前瞻压在周三纪要",
+     "scripture": "",
+     "theme": "晚间速报：周日休市无发布，年末最后一周前瞻压在周三美联储十二月会议纪要；周一先看贸易逆差与达拉斯制造业指数。",
+     "audio": "content/fred-pm/2026-12-27/audio.mp3",
+     "page": "content/fred-pm/2026-12-27/index.md",
+     "duration_sec": 116,
+     "duration": "1:56",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "美国百指日报·晚间速报｜12月26日：周六休市无发布，圣诞周收官复盘看地产弱格",
+     "scripture": "",
+     "theme": "晚间速报：周六休市无发布，圣诞周收官复盘——股指高位、资金退潮、地产弱格、就业平稳，下周看点压在周三美联储会议纪要。",
+     "audio": "content/fred-pm/2026-12-26/audio.mp3",
+     "page": "content/fred-pm/2026-12-26/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
      }
     },
     {
@@ -8292,7 +8372,7 @@
      }
     }
    ],
-   "count": 68,
+   "count": 70,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
