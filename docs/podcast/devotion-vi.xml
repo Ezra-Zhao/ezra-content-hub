@@ -7,7 +7,7 @@
     <language>vi</language>
     <description>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 12:22:58 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:55:46 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Tĩnh Nguyện Hằng Ngày: bản buổi sáng khi thức dậy và bản buổi tối trước khi ngủ — suy ngẫm và cầu nguyện theo đoạn Kinh Thánh trong ngày. Trình bày: Guangyi Zhao. Từ khóa: tĩnh nguyện hằng ngày, đọc Kinh Thánh, cầu nguyện, tĩnh nguyện buổi sáng, tĩnh nguyện buổi tối. Tất cả chương trình và bản văn: https://ezra-zhao.github.io/ezra-content-hub/ Cùng gia đình: Tĩnh Nguyện Hằng Ngày bằng tiếng Trung, tiếng Anh, tiếng Tây Ban Nha và tiếng Hindi.</itunes:summary>
     <itunes:keywords>tĩnh nguyện hằng ngày,đọc kinh thánh,cầu nguyện,kinh thánh,tĩnh nguyện buổi sáng,tĩnh nguyện buổi tối,đức tin cơ đốc,suy ngẫm</itunes:keywords>
@@ -21,6 +21,22 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] Chúa Ban Giấc Ngủ Cho Kẻ Ngài Yêu</title>
+      <description>Uổng công thay cho các ngươi thức dậy sớm, đi ngủ trễ, và ăn bánh lao-khổ; Chúa cũng ban giấc-ngủ cho kẻ Ngài yêu-mến bằng vậy: nghỉ ngơi cũng là một món quà — kẻ Ngài yêu-mến được ngủ ngon vì Chúa đang canh giữ. Kinh Thánh: Thi-thiên 127:2 (Bản Truyền Thống 1925)</description>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-vi-2026-12-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-vi/2026-12-28/audio.mp3" length="2157967" type="audio/mpeg"/>
+      <itunes:duration>2:15</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Người Dựng Nên Mới</title>
+      <description>Vậy, nếu ai ở trong Đấng Christ, thì nấy là người dựng nên mới; những sự cũ đã qua đi, nầy mọi sự đều trở nên mới: trong Đấng Christ, năm cũ không kết thúc bằng những sự cũ — mọi sự đều trở nên mới, hôm nay bắt đầu lại. Kinh Thánh: II Cô-rinh-tô 5:17 (Bản Truyền Thống 1925)</description>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-vi-2026-12-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-vi/2026-12-28/audio.mp3" length="2248664" type="audio/mpeg"/>
+      <itunes:duration>2:20</itunes:duration>
+    </item>
     <item>
       <title>[PM] Ghi Nhớ Mọi Lời Ấy</title>
       <description>Còn Ma-ri thì ghi-nhớ mọi lời ấy và suy-nghĩ trong lòng: có những việc tối nay không cần kết luận, cứ giữ trong lòng và giao cho Chúa. Kinh Thánh: Lu-ca 2:19 (Bản Truyền Thống 1925)</description>
