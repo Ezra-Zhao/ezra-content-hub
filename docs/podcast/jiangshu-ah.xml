@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小憩片刻·原子习惯｜Guangyi Zhao 讲书</title>
+    <link>https://ezrazhao.com/</link>
+    <atom:link href="https://ezrazhao.com/podcast/jiangshu-ah.xml" rel="self" type="application/rss+xml"/>
+    <description>小憩片刻专题讲书：Guangyi Zhao 逐章解读詹姆斯·克利尔《原子习惯》——每天进步百分之一的复利、微小增长的总和、身分认同与系统。关键词：原子习惯、讲书、习惯养成、个人成长。全部节目：https://ezrazhao.com/ 同组节目：《小憩片刻》讲书主线也在本枢纽更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 29 Dec 2026 09:37:00 -0800</lastBuildDate>
+    <itunes:author>Guangyi Zhao</itunes:author>
+    <itunes:owner>
+      <itunes:name>Guangyi Zhao</itunes:name>
+      <itunes:email>ezra777.zhao@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ezrazhao.com/podcast/cover-jiangshu.png"/>
+    <image>
+      <url>https://ezrazhao.com/podcast/cover-jiangshu.png</url>
+      <title>小憩片刻·原子习惯｜Guangyi Zhao 讲书</title>
+      <link>https://ezrazhao.com/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <itunes:keywords>原子习惯,讲书,习惯养成,个人成长,读书</itunes:keywords>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>每个行动，都是一张选票｜《原子习惯》：改变先改「我是谁」</title>
+      <description>詹姆斯·克利尔《原子习惯》第二章解读。改变有三层：结果、过程、身分认同。多数人从结果往里改，所以总回弹；真正持久的改变从最里面一层长出来——先决定成为什么样的人，再让行动跟上。「我正在戒烟」和「我不抽烟」只差几个字，里子完全不同。身分是证据累积出来的：每一个行动，都是给某种身分投的一票，不需要全票通过，只需要多数。这一集还讲了身分如何变成诅咒，以及给自己、给孩子提问方式的改法：少问考多少分，多问「你想成为哪种学生」。</description>
+      <pubDate>Tue, 29 Dec 2026 09:37:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ah-ep002</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-ah/ep002/audio.mp3" length="2801624" type="audio/mpeg"/>
+      <itunes:duration>2:55</itunes:duration>
+    </item>
+    <item>
+      <title>每天进步百分之一，一年后是原来的三十七倍｜《原子习惯》：微小增长的总和</title>
+      <description>詹姆斯·克利尔《原子习惯》第一章解读。每天进步百分之一，一年后是原来的三十七倍多；每天退步百分之一，只剩百分之三不到。作者本人从棒球重伤里靠几件小事爬回全美明星阵容；英国自行车队靠「微小增长的总和」——把每件小事只改善百分之一——六年五夺环法。为什么多数人熬不过「潜伏之力的停滞期」？这一章的地基是一句话：决定成功或失败的不是目标，而是系统。别盯着成果，盯着轨道。</description>
+      <pubDate>Tue, 29 Dec 2026 09:35:00 -0800</pubDate>
+      <guid isPermaLink="false">jiangshu-ah-ep001</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/jiangshu-ah/ep001/audio.mp3" length="3771707" type="audio/mpeg"/>
+      <itunes:duration>3:56</itunes:duration>
+    </item>
+  </channel>
+</rss>
