@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 22:34:14 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:38:43 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -26,6 +26,46 @@
       <guid isPermaLink="false">longevity-2026-12-28-pm</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-28-pm/audio.mp3" length="902809" type="audio/mpeg"/>
       <itunes:duration>1:53</itunes:duration>
+    </item>
+    <item>
+      <title>长寿前沿日报｜12月28日：阿尔茨海默风险基因伤的是星形胶质细胞的脂代谢</title>
+      <description>本期：等基因iPSC类器官与星形胶质细胞模型：ABCA7缺失致胆固醇酯、胆固醇、鞘磷脂、磷脂酰胆碱等下降、心磷脂升高，胆固醇外排受损，线粒体活性氧与铁相关应激升高，支持神经突生长与神经元活动的能力受损，铁螯合剂去铁胺可部分挽救。</description>
+      <pubDate>Mon, 28 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-28</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-28/audio.mp3" length="968011" type="audio/mpeg"/>
+      <itunes:duration>2:00</itunes:duration>
+    </item>
+    <item>
+      <title>长寿前沿日报·晚间版｜12月27日：达格列净认知量表细账补齐，肠促胰素类药物与成瘾结局的荟萃账要打折看</title>
+      <description>本期：12个月MMSE高4.7分、MoCA高7.0分，改良Rankin共同比值比30.9（15.9-60.0）；住院12.8%对40.6%；差异6个月已出现；作者自陈开放标签与对照组高事件率可能放大效应。</description>
+      <pubDate>Sun, 27 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-27-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-27-pm/audio.mp3" length="969265" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+    </item>
+    <item>
+      <title>长寿前沿日报｜12月27日：达格列净护脑，卒中后认知衰退与复发双降</title>
+      <description>本期：380人（48-79岁，女167人；达格列净188人、标准治疗192人）全部完成随访；认知衰退更少（需治数3.2，差异在6个月已出现）；12个月MMSE与MoCA分别高4.7与7.0分；再次卒中12.2%对38.0%（风险比0.32，95%CI 0.21-0.49）；住院12.8%对40.6%；无人因不良事件停药。作者自陈：开放标签、对照组事件率高，效应可能放大，属提出假设级别，需双盲多中心验证。</description>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-27</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-27/audio.mp3" length="986610" type="audio/mpeg"/>
+      <itunes:duration>2:03</itunes:duration>
+    </item>
+    <item>
+      <title>长寿前沿日报·晚间版｜12月26日：心脏再同步治疗，中等宽QRS也受益、两种模式没差别</title>
+      <description>本期：171名左束支传导阻滞、中等宽QRS的HFrEF患者：自适应组86人、常规组85人；6个月临床综合评分改善77%对80%（反应率36%→88%对38%→87%，P=0.63）；12个月心衰住院9.4%对11.8%（P=0.64）、全因死亡7.1%对5.9%（P=0.78）、心血管死亡3.5%对3.5%。</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-26-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-26-pm/audio.mp3" length="1048677" type="audio/mpeg"/>
+      <itunes:duration>2:11</itunes:duration>
+    </item>
+    <item>
+      <title>长寿前沿日报｜12月26日：磁刺激护脑，术后谵妄从两成四降到百分之六点六</title>
+      <description>本期：152名老年非心脏大手术患者，主动iTBS组术后3天谵妄发生率6.6%对假刺激组23.7%，相对风险0.3（P=0.007）；保护作用主要由睡眠质量改善中介，疼痛减轻为第二路径；谵妄持续时间与住院天数无差异。</description>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2026-12-26</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2026-12-26/audio.mp3" length="1051812" type="audio/mpeg"/>
+      <itunes:duration>2:11</itunes:duration>
     </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月25日：肾病药试验全貌补齐，进展者百分之五对十八</title>

@@ -8410,19 +8410,83 @@
      }
     },
     {
-     "date": "2026-12-25",
-     "title": "长寿前沿日报｜12月25日：肾病药冲刺完全批准，进展风险降七成六",
+     "date": "2026-12-28",
+     "title": "长寿前沿日报｜12月28日：阿尔茨海默风险基因伤的是星形胶质细胞的脂代谢",
      "scripture": "",
-     "theme": "本期：FDA受理Trutakna完全批准补充申请并授予优先审评，三期试验两年肾功能年降约0.6对5.6、复合肾病进展风险降76%、用药组0人进展至透析/移植/死亡对安慰剂组7人，目标决定日2027年5月3日，优先审评不等于已批准、须肾内科医生决定。快讯：《美国临床营养学杂志》随机交叉试验40名平均70岁成人，1.2克/公斤蛋白质比0.8克时肌肉蛋白合成更高，样本小周期短、未证明长期保住肌肉。轮换位：运动改善睡眠荟萃分析汇总23项随机试验、1478人，有氧信号最强，证据确定性低到中等。四类今日均有动态。",
-     "audio": "content/longevity/2026-12-25/audio.mp3",
-     "page": "content/longevity/2026-12-25/index.md",
-     "duration_sec": 134,
-     "duration": "2:14",
-     "video_url": "https://www.youtube.com/watch?v=mN6Jpssdt4o",
+     "theme": "本期：等基因iPSC类器官与星形胶质细胞模型：ABCA7缺失致胆固醇酯、胆固醇、鞘磷脂、磷脂酰胆碱等下降、心磷脂升高，胆固醇外排受损，线粒体活性氧与铁相关应激升高，支持神经突生长与神经元活动的能力受损，铁螯合剂去铁胺可部分挽救。",
+     "audio": "content/longevity/2026-12-28/audio.mp3",
+     "page": "content/longevity/2026-12-28/index.md",
+     "duration_sec": 120,
+     "duration": "2:00",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=mN6Jpssdt4o"
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": "长寿前沿日报·晚间版｜12月27日：达格列净认知量表细账补齐，肠促胰素类药物与成瘾结局的荟萃账要打折看",
+     "scripture": "",
+     "theme": "本期：12个月MMSE高4.7分、MoCA高7.0分，改良Rankin共同比值比30.9（15.9-60.0）；住院12.8%对40.6%；差异6个月已出现；作者自陈开放标签与对照组高事件率可能放大效应。",
+     "audio": "content/longevity/2026-12-27-pm/audio.mp3",
+     "page": "content/longevity/2026-12-27-pm/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "title": "长寿前沿日报｜12月27日：达格列净护脑，卒中后认知衰退与复发双降",
+     "scripture": "",
+     "theme": "本期：380人（48-79岁，女167人；达格列净188人、标准治疗192人）全部完成随访；认知衰退更少（需治数3.2，差异在6个月已出现）；12个月MMSE与MoCA分别高4.7与7.0分；再次卒中12.2%对38.0%（风险比0.32，95%CI 0.21-0.49）；住院12.8%对40.6%；无人因不良事件停药。作者自陈：开放标签、对照组事件率高，效应可能放大，属提出假设级别，需双盲多中心验证。",
+     "audio": "content/longevity/2026-12-27/audio.mp3",
+     "page": "content/longevity/2026-12-27/index.md",
+     "duration_sec": 123,
+     "duration": "2:03",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "长寿前沿日报·晚间版｜12月26日：心脏再同步治疗，中等宽QRS也受益、两种模式没差别",
+     "scripture": "",
+     "theme": "本期：171名左束支传导阻滞、中等宽QRS的HFrEF患者：自适应组86人、常规组85人；6个月临床综合评分改善77%对80%（反应率36%→88%对38%→87%，P=0.63）；12个月心衰住院9.4%对11.8%（P=0.64）、全因死亡7.1%对5.9%（P=0.78）、心血管死亡3.5%对3.5%。",
+     "audio": "content/longevity/2026-12-26-pm/audio.mp3",
+     "page": "content/longevity/2026-12-26-pm/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "title": "长寿前沿日报｜12月26日：磁刺激护脑，术后谵妄从两成四降到百分之六点六",
+     "scripture": "",
+     "theme": "本期：152名老年非心脏大手术患者，主动iTBS组术后3天谵妄发生率6.6%对假刺激组23.7%，相对风险0.3（P=0.007）；保护作用主要由睡眠质量改善中介，疼痛减轻为第二路径；谵妄持续时间与住院天数无差异。",
+     "audio": "content/longevity/2026-12-26/audio.mp3",
+     "page": "content/longevity/2026-12-26/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
      }
     },
     {
@@ -8442,19 +8506,19 @@
      }
     },
     {
-     "date": "2026-12-24",
-     "title": "长寿前沿日报｜12月24日：罕见血栓药扩批，成人可免血浆置换",
+     "date": "2026-12-25",
+     "title": "长寿前沿日报｜12月25日：肾病药冲刺完全批准，进展风险降七成六",
      "scripture": "",
-     "theme": "本期：FDA批准Cablivi扩大使用治成人获得性血栓性血小板减少性紫癜，配合免疫抑制治疗可免血浆置换，MAYARI三期单臂试验46人可评估、43人缓解（93.5%）、中位4天，无对照组、出血约50%、须专科医生决定。快讯：耶鲁Nature Medicine汇总51项研究、16种衰老时钟，运动加健康饮食与更低生物年龄相关，补充剂无清楚获益、未证明延长寿命。轮换位：CDC 12月22日发布麻疹消除计划，截至12月17日确认9210例、死亡22人、住院930人。睡眠与节律类今日无动态。",
-     "audio": "content/longevity/2026-12-24/audio.mp3",
-     "page": "content/longevity/2026-12-24/index.md",
-     "duration_sec": 130,
-     "duration": "2:10",
-     "video_url": "https://www.youtube.com/watch?v=uaMpaH04XAM",
+     "theme": "本期：FDA受理Trutakna完全批准补充申请并授予优先审评，三期试验两年肾功能年降约0.6对5.6、复合肾病进展风险降76%、用药组0人进展至透析/移植/死亡对安慰剂组7人，目标决定日2027年5月3日，优先审评不等于已批准、须肾内科医生决定。快讯：《美国临床营养学杂志》随机交叉试验40名平均70岁成人，1.2克/公斤蛋白质比0.8克时肌肉蛋白合成更高，样本小周期短、未证明长期保住肌肉。轮换位：运动改善睡眠荟萃分析汇总23项随机试验、1478人，有氧信号最强，证据确定性低到中等。四类今日均有动态。",
+     "audio": "content/longevity/2026-12-25/audio.mp3",
+     "page": "content/longevity/2026-12-25/index.md",
+     "duration_sec": 134,
+     "duration": "2:14",
+     "video_url": "https://www.youtube.com/watch?v=mN6Jpssdt4o",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=uaMpaH04XAM"
+      "youtube": "https://www.youtube.com/watch?v=mN6Jpssdt4o"
      }
     },
     {
@@ -8474,19 +8538,19 @@
      }
     },
     {
-     "date": "2026-12-23",
-     "title": "长寿前沿日报｜12月23日：速效止痛药获批，术后止痛多一个非阿片选择",
+     "date": "2026-12-24",
+     "title": "长寿前沿日报｜12月24日：罕见血栓药扩批，成人可免血浆置换",
      "scripture": "",
-     "theme": "本期：FDA 2026-12-22批准Kladglo（美洛昔康）治成人中至重度急性疼痛含术后痛，两项三期双盲试验410人/579人、48小时疼痛改善较安慰剂多82.7分/50.1分，带黑框警告、须医生评估。快讯：npj Aging两队列观察研究，133种衰老蛋白评分与痴呆风险相关、风险比最高1.62，观察性不等于因果、TBCA仅为潜在因果线索。轮换位：FDA 2026-12-23受理COMP360合成裸盖菇素申请治难治性抑郁，优先审评目标日2027年7月4日，受理不等于批准。饮食与营养、运动与体能、睡眠与节律类今日无动态。",
-     "audio": "content/longevity/2026-12-23/audio.mp3",
-     "page": "content/longevity/2026-12-23/index.md",
-     "duration_sec": 129,
-     "duration": "2:09",
-     "video_url": "https://www.youtube.com/watch?v=KoExm3DNM58",
+     "theme": "本期：FDA批准Cablivi扩大使用治成人获得性血栓性血小板减少性紫癜，配合免疫抑制治疗可免血浆置换，MAYARI三期单臂试验46人可评估、43人缓解（93.5%）、中位4天，无对照组、出血约50%、须专科医生决定。快讯：耶鲁Nature Medicine汇总51项研究、16种衰老时钟，运动加健康饮食与更低生物年龄相关，补充剂无清楚获益、未证明延长寿命。轮换位：CDC 12月22日发布麻疹消除计划，截至12月17日确认9210例、死亡22人、住院930人。睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-24/audio.mp3",
+     "page": "content/longevity/2026-12-24/index.md",
+     "duration_sec": 130,
+     "duration": "2:10",
+     "video_url": "https://www.youtube.com/watch?v=uaMpaH04XAM",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=KoExm3DNM58"
+      "youtube": "https://www.youtube.com/watch?v=uaMpaH04XAM"
      }
     },
     {
@@ -8506,19 +8570,19 @@
      }
     },
     {
-     "date": "2026-12-22",
-     "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
+     "date": "2026-12-23",
+     "title": "长寿前沿日报｜12月23日：速效止痛药获批，术后止痛多一个非阿片选择",
      "scripture": "",
-     "theme": "本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。",
-     "audio": "content/longevity/2026-12-22/audio.mp3",
-     "page": "content/longevity/2026-12-22/index.md",
-     "duration_sec": 127,
-     "duration": "2:07",
-     "video_url": "https://www.youtube.com/watch?v=MV4m_ZUcskk",
+     "theme": "本期：FDA 2026-12-22批准Kladglo（美洛昔康）治成人中至重度急性疼痛含术后痛，两项三期双盲试验410人/579人、48小时疼痛改善较安慰剂多82.7分/50.1分，带黑框警告、须医生评估。快讯：npj Aging两队列观察研究，133种衰老蛋白评分与痴呆风险相关、风险比最高1.62，观察性不等于因果、TBCA仅为潜在因果线索。轮换位：FDA 2026-12-23受理COMP360合成裸盖菇素申请治难治性抑郁，优先审评目标日2027年7月4日，受理不等于批准。饮食与营养、运动与体能、睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-23/audio.mp3",
+     "page": "content/longevity/2026-12-23/index.md",
+     "duration_sec": 129,
+     "duration": "2:09",
+     "video_url": "https://www.youtube.com/watch?v=KoExm3DNM58",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=MV4m_ZUcskk"
+      "youtube": "https://www.youtube.com/watch?v=KoExm3DNM58"
      }
     },
     {
@@ -8538,19 +8602,19 @@
      }
     },
     {
-     "date": "2026-12-21",
-     "title": "长寿前沿日报｜12月21日：吃药仍压不住的高血压，又多一款新药获批",
+     "date": "2026-12-22",
+     "title": "长寿前沿日报｜12月22日：一次输注的细胞疗法，获加速批准治骨髓瘤",
      "scripture": "",
-     "theme": "本期：FDA 2026-12-21批准洛希普托（lorundrostat）25毫克与50毫克片剂、与其它降压药联用治难控成人高血压（企业公告口径）；Launch-HTN 50毫克第6周收缩压降16.8毫米汞柱（安慰剂校正8.9）、第12周降19.0（校正11.6），五项试验约1500人，不良反应大于5%含肾功能受损、低钠、高钾、低血压，须监测血钾血钠，预计2027年1月初美国上市。快讯：Nature Communications（Buck Institute）长寿基因APOE2升高蛋白制造开关EIF4A1、让神经元少造过量连接，两份APOE2者患阿尔茨海默病风险比常见型低87%，仅人神经元培养与小鼠证据、尚无对应疗法。轮换位：Nature Aging大脑甲基化图谱1057名1岁到106岁捐献者、899个相关位点、模型估计解释27.9%，逝者脑组织一次性观察、不等于因果、不能预测个人风险。",
-     "audio": "content/longevity/2026-12-21/audio.mp3",
-     "page": "content/longevity/2026-12-21/index.md",
+     "theme": "本期：FDA 2026-12-21加速批准Zenddmya（anito-cel）治至少三线治疗后的复发/难治多发性骨髓瘤，iMMagine-1单臂试验113名可评估患者应答率95%、完全应答61.0%、中位应答持续25.6个月，带黑框警告、后续看确证试验。快讯：Nature Medicine耶鲁衰老时钟汇总51项研究、16种时钟、110多项指标，规律运动加健康饮食效果最一致、市售补剂未见明确获益，时钟下降不等于延寿。轮换位：npj Aging丹参酚酸A让老年小鼠剩余中位寿命延长51.4%、总寿命延长10.9%，仅细胞与小鼠证据、无人体数据。睡眠与节律类今日无动态。",
+     "audio": "content/longevity/2026-12-22/audio.mp3",
+     "page": "content/longevity/2026-12-22/index.md",
      "duration_sec": 127,
      "duration": "2:07",
-     "video_url": "https://www.youtube.com/watch?v=4mkXEG6x_Vg",
+     "video_url": "https://www.youtube.com/watch?v=MV4m_ZUcskk",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=4mkXEG6x_Vg"
+      "youtube": "https://www.youtube.com/watch?v=MV4m_ZUcskk"
      }
     },
     {
@@ -8570,19 +8634,19 @@
      }
     },
     {
-     "date": "2026-12-20",
-     "title": "长寿前沿日报｜12月20日：重症流感用奥司他韦，90天生存没改善",
+     "date": "2026-12-21",
+     "title": "长寿前沿日报｜12月21日：吃药仍压不住的高血压，又多一款新药获批",
      "scripture": "",
-     "theme": "本期：《柳叶刀》REMAP-CAP多国随机试验442名12岁及以上需器官支持的重症流感患者、139个中心、18个国家，90天死亡无抗病毒组约14%、5天组约20%、10天组约19%，校正比值比2.13与2.17、有害概率大于98%试验提前停，开放标签仅限重症人群、不等于轻症结论。快讯：npj Aging英国生物银行465160人，生物年龄加速与新发主动脉瓣狭窄风险升高相关，49809人蛋白组找到141种共同蛋白，观察性不等于因果。轮换位：JAMA Ophthalmology组织工程角膜移植物9名成人早期试验，眼表评分3个月改善3.6分、12个月仍低2.8分，非随机小样本。",
-     "audio": "content/longevity/2026-12-20/audio.mp3",
-     "page": "content/longevity/2026-12-20/index.md",
-     "duration_sec": 112,
-     "duration": "1:52",
-     "video_url": "https://www.youtube.com/watch?v=xWutRGKXIKs",
+     "theme": "本期：FDA 2026-12-21批准洛希普托（lorundrostat）25毫克与50毫克片剂、与其它降压药联用治难控成人高血压（企业公告口径）；Launch-HTN 50毫克第6周收缩压降16.8毫米汞柱（安慰剂校正8.9）、第12周降19.0（校正11.6），五项试验约1500人，不良反应大于5%含肾功能受损、低钠、高钾、低血压，须监测血钾血钠，预计2027年1月初美国上市。快讯：Nature Communications（Buck Institute）长寿基因APOE2升高蛋白制造开关EIF4A1、让神经元少造过量连接，两份APOE2者患阿尔茨海默病风险比常见型低87%，仅人神经元培养与小鼠证据、尚无对应疗法。轮换位：Nature Aging大脑甲基化图谱1057名1岁到106岁捐献者、899个相关位点、模型估计解释27.9%，逝者脑组织一次性观察、不等于因果、不能预测个人风险。",
+     "audio": "content/longevity/2026-12-21/audio.mp3",
+     "page": "content/longevity/2026-12-21/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=4mkXEG6x_Vg",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=xWutRGKXIKs"
+      "youtube": "https://www.youtube.com/watch?v=4mkXEG6x_Vg"
      }
     },
     {
@@ -8602,19 +8666,19 @@
      }
     },
     {
-     "date": "2026-12-19",
-     "title": "长寿前沿日报｜12月19日：干燥综合征迎来首款靶向药，每月打一针",
+     "date": "2026-12-20",
+     "title": "长寿前沿日报｜12月20日：重症流感用奥司他韦，90天生存没改善",
      "scripture": "",
-     "theme": "本期：诺华2026-12-15宣布FDA批准Khondaya（ianalumab）治成人重度干燥综合征，美国首款针对该病的靶向治疗，每4周皮下注射300毫克；两项三期共779人，48周疾病活动指数比安慰剂多降1.3分（NEPTUNUS-1）与1.0分（NEPTUNUS-2），重度亚组多降2.8分，但症状自评等关键次要终点未显著、研究者称效应偏小。快讯：CDC 12月18日更新截至12月17日今年确认麻疹9210例、周增1382例、死亡22例、住院930例，96%与暴发相关。轮换位：《细胞代谢》研究，125名百岁老人肠道菌改造胆汁酸活性更高，老年小鼠植入工程菌20周后胰岛素敏感性改善，未证明让人长寿。",
-     "audio": "content/longevity/2026-12-19/audio.mp3",
-     "page": "content/longevity/2026-12-19/index.md",
-     "duration_sec": 113,
-     "duration": "1:53",
-     "video_url": "https://www.youtube.com/watch?v=JvHZF9YmpKE",
+     "theme": "本期：《柳叶刀》REMAP-CAP多国随机试验442名12岁及以上需器官支持的重症流感患者、139个中心、18个国家，90天死亡无抗病毒组约14%、5天组约20%、10天组约19%，校正比值比2.13与2.17、有害概率大于98%试验提前停，开放标签仅限重症人群、不等于轻症结论。快讯：npj Aging英国生物银行465160人，生物年龄加速与新发主动脉瓣狭窄风险升高相关，49809人蛋白组找到141种共同蛋白，观察性不等于因果。轮换位：JAMA Ophthalmology组织工程角膜移植物9名成人早期试验，眼表评分3个月改善3.6分、12个月仍低2.8分，非随机小样本。",
+     "audio": "content/longevity/2026-12-20/audio.mp3",
+     "page": "content/longevity/2026-12-20/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=xWutRGKXIKs",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=JvHZF9YmpKE"
+      "youtube": "https://www.youtube.com/watch?v=xWutRGKXIKs"
      }
     },
     {
@@ -8634,19 +8698,19 @@
      }
     },
     {
-     "date": "2026-12-18",
-     "title": "长寿前沿日报｜12月18日：双成分减重药获批，68周平均减重20.4%",
+     "date": "2026-12-19",
+     "title": "长寿前沿日报｜12月19日：干燥综合征迎来首款靶向药，每月打一针",
      "scripture": "",
-     "theme": "本期：FDA 2026-12-17批准Novo Nordisk的Glemway（司美格鲁肽+卡格林肽）每周一次注射，首款GLP-1受体激动剂+胰淀素类似物组合减重药，REDEFINE 1共3417名无2型糖尿病成人68周平均减重20.4%对安慰剂3.0%，带甲状腺肿瘤黑框警告。快讯：NEJM的STAREE随机试验9971名70岁及以上成人，阿托伐他汀40毫克每日中位随访5.9年，心血管事件297对412、风险比0.70，但无失能生存637对676差异不显著。轮换位：罗切斯特大学SIRT6小鼠研究，更偏向DNA修复的雄鼠中位寿命反而短10%，仅小鼠证据、因果未证明。",
-     "audio": "content/longevity/2026-12-18/audio.mp3",
-     "page": "content/longevity/2026-12-18/index.md",
-     "duration_sec": 121,
-     "duration": "2:01",
-     "video_url": "https://www.youtube.com/watch?v=bngW6nIaGnQ",
+     "theme": "本期：诺华2026-12-15宣布FDA批准Khondaya（ianalumab）治成人重度干燥综合征，美国首款针对该病的靶向治疗，每4周皮下注射300毫克；两项三期共779人，48周疾病活动指数比安慰剂多降1.3分（NEPTUNUS-1）与1.0分（NEPTUNUS-2），重度亚组多降2.8分，但症状自评等关键次要终点未显著、研究者称效应偏小。快讯：CDC 12月18日更新截至12月17日今年确认麻疹9210例、周增1382例、死亡22例、住院930例，96%与暴发相关。轮换位：《细胞代谢》研究，125名百岁老人肠道菌改造胆汁酸活性更高，老年小鼠植入工程菌20周后胰岛素敏感性改善，未证明让人长寿。",
+     "audio": "content/longevity/2026-12-19/audio.mp3",
+     "page": "content/longevity/2026-12-19/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=JvHZF9YmpKE",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=bngW6nIaGnQ"
+      "youtube": "https://www.youtube.com/watch?v=JvHZF9YmpKE"
      }
     },
     {
@@ -8666,19 +8730,19 @@
      }
     },
     {
-     "date": "2026-12-17",
-     "title": "长寿前沿日报｜12月17日：抑郁新药三期达标，六周比安慰剂多降3.94分",
+     "date": "2026-12-18",
+     "title": "长寿前沿日报｜12月18日：双成分减重药获批，68周平均减重20.4%",
      "scripture": "",
-     "theme": "本期：Xenon公司2026-12-16公告X-NOVA2三期顶线，357名重性抑郁成人（179对178），azetukalner每天20毫克单药第6周汉密尔顿抑郁量表下降12.28对8.33、校正差-3.94，第1周差-3.22；因不良事件停药19.8%对1.7%，企业公告口径、未经同行评审、尚未获批。快讯：《衰老临床与实验研究》跨国队列77887名50岁及以上、4队列，3分制身体韧性评分满分全因死亡7.0/1000人年、0分58.4，每低1分风险比1.45，观察性不等于因果。轮换位：《英国医学杂志》综述指生物年龄时钟至少21类、验证不足，尚不能指导个人临床决策。",
-     "audio": "content/longevity/2026-12-17/audio.mp3",
-     "page": "content/longevity/2026-12-17/index.md",
-     "duration_sec": 128,
-     "duration": "2:08",
-     "video_url": "https://www.youtube.com/watch?v=ZbkkAgmFPm8",
+     "theme": "本期：FDA 2026-12-17批准Novo Nordisk的Glemway（司美格鲁肽+卡格林肽）每周一次注射，首款GLP-1受体激动剂+胰淀素类似物组合减重药，REDEFINE 1共3417名无2型糖尿病成人68周平均减重20.4%对安慰剂3.0%，带甲状腺肿瘤黑框警告。快讯：NEJM的STAREE随机试验9971名70岁及以上成人，阿托伐他汀40毫克每日中位随访5.9年，心血管事件297对412、风险比0.70，但无失能生存637对676差异不显著。轮换位：罗切斯特大学SIRT6小鼠研究，更偏向DNA修复的雄鼠中位寿命反而短10%，仅小鼠证据、因果未证明。",
+     "audio": "content/longevity/2026-12-18/audio.mp3",
+     "page": "content/longevity/2026-12-18/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "https://www.youtube.com/watch?v=bngW6nIaGnQ",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=ZbkkAgmFPm8"
+      "youtube": "https://www.youtube.com/watch?v=bngW6nIaGnQ"
      }
     },
     {
@@ -8698,19 +8762,19 @@
      }
     },
     {
-     "date": "2026-12-16",
-     "title": "长寿前沿日报｜12月16日：七十岁后内在能力可测又可改，鱼油组三年小幅向好",
+     "date": "2026-12-17",
+     "title": "长寿前沿日报｜12月17日：抑郁新药三期达标，六周比安慰剂多降3.94分",
      "scripture": "",
-     "theme": "本期：《老年科学》DO-HEALTH随机试验预设二次分析，欧洲5国2115名70岁及以上成年人，内在能力（活动、认知、心理、活力、视觉五域）越高、衰老时钟读数越年轻，777人亚组转为衰弱前期几率比0.41、健康老龄2.67；每天1克omega-3三年后内在能力高0.07分，维生素D与居家训练未见此效，作者明言临床意义未定、属二次分析。快讯：《衰老前沿》小鼠代谢组研究，5种延寿干预共同升高麦角硫因，35组对比33组可识别未见干预，仅雄性小鼠证据。轮换位：《PLoS生物学》果蝇肠道微生物组定向进化延寿，原理验证、仅果蝇证据。",
-     "audio": "content/longevity/2026-12-16/audio.mp3",
-     "page": "content/longevity/2026-12-16/index.md",
-     "duration_sec": 127,
-     "duration": "2:07",
-     "video_url": "https://www.youtube.com/watch?v=RaZEUxfHuIs",
+     "theme": "本期：Xenon公司2026-12-16公告X-NOVA2三期顶线，357名重性抑郁成人（179对178），azetukalner每天20毫克单药第6周汉密尔顿抑郁量表下降12.28对8.33、校正差-3.94，第1周差-3.22；因不良事件停药19.8%对1.7%，企业公告口径、未经同行评审、尚未获批。快讯：《衰老临床与实验研究》跨国队列77887名50岁及以上、4队列，3分制身体韧性评分满分全因死亡7.0/1000人年、0分58.4，每低1分风险比1.45，观察性不等于因果。轮换位：《英国医学杂志》综述指生物年龄时钟至少21类、验证不足，尚不能指导个人临床决策。",
+     "audio": "content/longevity/2026-12-17/audio.mp3",
+     "page": "content/longevity/2026-12-17/index.md",
+     "duration_sec": 128,
+     "duration": "2:08",
+     "video_url": "https://www.youtube.com/watch?v=ZbkkAgmFPm8",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=RaZEUxfHuIs"
+      "youtube": "https://www.youtube.com/watch?v=ZbkkAgmFPm8"
      }
     },
     {
@@ -8730,19 +8794,19 @@
      }
     },
     {
-     "date": "2026-12-15",
-     "title": "长寿前沿日报｜12月15日：一管血筛查多种癌症，首个多癌早筛血检获批",
+     "date": "2026-12-16",
+     "title": "长寿前沿日报｜12月16日：七十岁后内在能力可测又可改，鱼油组三年小幅向好",
      "scripture": "",
-     "theme": "本期：FDA 12月15日批准Galleri（GRAIL）多癌检测血检，一次抽血筛查多种癌症，用于50岁及以上成年人，首个获批多癌检测产品；PATHFINDER 2约35000人检出35%、无癌者99.85%阴性、阳性约77%确诊，NHS-Galleri超140000人检出31.6%，阴性不排除癌症、常规筛查仍要照做。快讯：FDA同日批准Khondaya（ianalumab）用于成人重度干燥综合征，美国首个同类靶向治疗，患者估计100万至400万人、每4周注射一次。轮换位：《高血压杂志》PAMELA队列2035人，喝咖啡且静息心率每分钟至少80次者心血管死亡风险比1.42，观察性、不等于因果。",
-     "audio": "content/longevity/2026-12-15/audio.mp3",
-     "page": "content/longevity/2026-12-15/index.md",
-     "duration_sec": 133,
-     "duration": "2:13",
-     "video_url": "https://www.youtube.com/watch?v=s7wC8YuUjSg",
+     "theme": "本期：《老年科学》DO-HEALTH随机试验预设二次分析，欧洲5国2115名70岁及以上成年人，内在能力（活动、认知、心理、活力、视觉五域）越高、衰老时钟读数越年轻，777人亚组转为衰弱前期几率比0.41、健康老龄2.67；每天1克omega-3三年后内在能力高0.07分，维生素D与居家训练未见此效，作者明言临床意义未定、属二次分析。快讯：《衰老前沿》小鼠代谢组研究，5种延寿干预共同升高麦角硫因，35组对比33组可识别未见干预，仅雄性小鼠证据。轮换位：《PLoS生物学》果蝇肠道微生物组定向进化延寿，原理验证、仅果蝇证据。",
+     "audio": "content/longevity/2026-12-16/audio.mp3",
+     "page": "content/longevity/2026-12-16/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=RaZEUxfHuIs",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=s7wC8YuUjSg"
+      "youtube": "https://www.youtube.com/watch?v=RaZEUxfHuIs"
      }
     },
     {
@@ -8762,19 +8826,19 @@
      }
     },
     {
-     "date": "2026-12-14",
-     "title": "长寿前沿日报｜12月14日：青少年中重度慢性手湿疹首个专门药膏获批，治疗成功率63%对25%",
+     "date": "2026-12-15",
+     "title": "长寿前沿日报｜12月15日：一管血筛查多种癌症，首个多癌早筛血检获批",
      "scripture": "",
-     "theme": "本期：LEO Pharma 12月14日公告，FDA批准delgocitinib（Anzupgo）药膏扩展用于12至17岁中重度慢性手湿疹青少年（外用激素疗效不足或不适宜），DELTA TEEN 16周随机双盲对照试验98人（74对24），第16周治疗成功63%对25%（标签口径）、严重度改善至少90%者72%对38%，用药组不良事件均为轻度或中度、两组无严重不良事件。快讯：《阿尔茨海默病杂志》基于5年血液检查历史用机器学习预测10年失智风险，队列504399人、最佳模型曲线下面积0.88，筛查工具研究、不是诊断结论。轮换位：《肠道微生物》Lamtor5与肠道菌研究，补充特定双歧杆菌或肌苷在小鼠模型中改善肠道干细胞再生，仅小鼠证据、不是人体结论。",
-     "audio": "content/longevity/2026-12-14/audio.mp3",
-     "page": "content/longevity/2026-12-14/index.md",
-     "duration_sec": 117,
-     "duration": "1:57",
-     "video_url": "https://www.youtube.com/watch?v=gh0bS09_vck",
+     "theme": "本期：FDA 12月15日批准Galleri（GRAIL）多癌检测血检，一次抽血筛查多种癌症，用于50岁及以上成年人，首个获批多癌检测产品；PATHFINDER 2约35000人检出35%、无癌者99.85%阴性、阳性约77%确诊，NHS-Galleri超140000人检出31.6%，阴性不排除癌症、常规筛查仍要照做。快讯：FDA同日批准Khondaya（ianalumab）用于成人重度干燥综合征，美国首个同类靶向治疗，患者估计100万至400万人、每4周注射一次。轮换位：《高血压杂志》PAMELA队列2035人，喝咖啡且静息心率每分钟至少80次者心血管死亡风险比1.42，观察性、不等于因果。",
+     "audio": "content/longevity/2026-12-15/audio.mp3",
+     "page": "content/longevity/2026-12-15/index.md",
+     "duration_sec": 133,
+     "duration": "2:13",
+     "video_url": "https://www.youtube.com/watch?v=s7wC8YuUjSg",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=gh0bS09_vck"
+      "youtube": "https://www.youtube.com/watch?v=s7wC8YuUjSg"
      }
     },
     {
@@ -8794,19 +8858,19 @@
      }
     },
     {
-     "date": "2026-12-13",
-     "title": "长寿前沿日报｜12月13日：GLP-1药在智力障碍人群中关联更低死亡，风险比0.42与0.22",
+     "date": "2026-12-14",
+     "title": "长寿前沿日报｜12月14日：青少年中重度慢性手湿疹首个专门药膏获批，治疗成功率63%对25%",
      "scripture": "",
-     "theme": "本期：《Global Challenges》2026年12月目标试验模拟（TriNetX真实世界数据，PMID 43180812）：智力障碍合并肥胖无2型糖尿病组随访2年全因死亡风险比0.42（95%CI 0.26–0.68）、绝对风险差-1.8%，智力障碍合并2型糖尿病组随访3年风险比0.22（0.13–0.39）、绝对风险差-5.2%；两组视网膜病变风险更高，观察性、不等于因果，仍需前瞻性试验确认。快讯：《European Geriatric Medicine》系统综述纳入10项研究，肌肉质量较差的60岁以上老人跌倒更多，尚不能定论。轮换位：《PNAS》5xFAD模型小鼠外周病毒感染后淀粉样斑块负担下降，仅小鼠证据、不是人体结论。",
-     "audio": "content/longevity/2026-12-13/audio.mp3",
-     "page": "content/longevity/2026-12-13/index.md",
-     "duration_sec": 104,
-     "duration": "1:44",
-     "video_url": "https://www.youtube.com/watch?v=ywXBVKZJvJY",
+     "theme": "本期：LEO Pharma 12月14日公告，FDA批准delgocitinib（Anzupgo）药膏扩展用于12至17岁中重度慢性手湿疹青少年（外用激素疗效不足或不适宜），DELTA TEEN 16周随机双盲对照试验98人（74对24），第16周治疗成功63%对25%（标签口径）、严重度改善至少90%者72%对38%，用药组不良事件均为轻度或中度、两组无严重不良事件。快讯：《阿尔茨海默病杂志》基于5年血液检查历史用机器学习预测10年失智风险，队列504399人、最佳模型曲线下面积0.88，筛查工具研究、不是诊断结论。轮换位：《肠道微生物》Lamtor5与肠道菌研究，补充特定双歧杆菌或肌苷在小鼠模型中改善肠道干细胞再生，仅小鼠证据、不是人体结论。",
+     "audio": "content/longevity/2026-12-14/audio.mp3",
+     "page": "content/longevity/2026-12-14/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=gh0bS09_vck",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=ywXBVKZJvJY"
+      "youtube": "https://www.youtube.com/watch?v=gh0bS09_vck"
      }
     },
     {
@@ -8826,19 +8890,19 @@
      }
     },
     {
-     "date": "2026-12-12",
-     "title": "长寿前沿日报｜12月12日：口服GLP-1糖尿病药获批，头对头试验糖化降1.9个百分点",
+     "date": "2026-12-13",
+     "title": "长寿前沿日报｜12月13日：GLP-1药在智力障碍人群中关联更低死亡，风险比0.42与0.22",
      "scripture": "",
-     "theme": "本期：FDA 12月11日批准礼来Foundayo（orforglipron）每日一次口服GLP-1用于成人2型糖尿病，ACHIEVE三期项目5项试验6000多人，头对头52周1698人糖化降1.7和1.9个百分点对口服司美格鲁肽1.2和1.5个百分点、体重降8.2%对5.3%（企业公告口径）。快讯：FDA同日批准Kindosys为原发性丙酮酸脱氢酶复合体缺乏症首个治疗，与自然病史匹配对照比3.5年死亡风险约低83%。轮换位：《JAMA网络开放》队列3973名60岁以上老人随访最长约12年，作息紊乱、活动少、睡眠差者失智风险近两倍，观察性研究。",
-     "audio": "content/longevity/2026-12-12/audio.mp3",
-     "page": "content/longevity/2026-12-12/index.md",
-     "duration_sec": 126,
-     "duration": "2:06",
-     "video_url": "https://www.youtube.com/watch?v=mcwLgcvQVDM",
+     "theme": "本期：《Global Challenges》2026年12月目标试验模拟（TriNetX真实世界数据，PMID 43180812）：智力障碍合并肥胖无2型糖尿病组随访2年全因死亡风险比0.42（95%CI 0.26–0.68）、绝对风险差-1.8%，智力障碍合并2型糖尿病组随访3年风险比0.22（0.13–0.39）、绝对风险差-5.2%；两组视网膜病变风险更高，观察性、不等于因果，仍需前瞻性试验确认。快讯：《European Geriatric Medicine》系统综述纳入10项研究，肌肉质量较差的60岁以上老人跌倒更多，尚不能定论。轮换位：《PNAS》5xFAD模型小鼠外周病毒感染后淀粉样斑块负担下降，仅小鼠证据、不是人体结论。",
+     "audio": "content/longevity/2026-12-13/audio.mp3",
+     "page": "content/longevity/2026-12-13/index.md",
+     "duration_sec": 104,
+     "duration": "1:44",
+     "video_url": "https://www.youtube.com/watch?v=ywXBVKZJvJY",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=mcwLgcvQVDM"
+      "youtube": "https://www.youtube.com/watch?v=ywXBVKZJvJY"
      }
     },
     {
@@ -8858,19 +8922,19 @@
      }
     },
     {
-     "date": "2026-12-11",
-     "title": "长寿前沿日报｜12月11日：骨髓瘤另一款双抗联合获批，进展风险比0.28",
+     "date": "2026-12-12",
+     "title": "长寿前沿日报｜12月12日：口服GLP-1糖尿病药获批，头对头试验糖化降1.9个百分点",
      "scripture": "",
-     "theme": "本期：FDA 12月10日批准塔奎单抗（Talvey）联合达雷妥尤单抗±泊马度胺用于复发或难治性多发性骨髓瘤更早线，MonumenTAL-3随机试验864人两联合组进展或死亡风险比0.28与0.33、总生存未成熟；说明书黑框警告细胞因子释放综合征与神经毒性，仅经限制性风险管理计划供应。快讯：《JAMA网络开放》Medicare自我对照研究1584636名65岁以上RSV疫苗接种者，接种后21天内26例格林-巴利综合征、每百万次接种约多6.65例，观察性监测。轮换位：《自然医学》世代研究约219000人、约783000次记忆测评，晚出生世代老年记忆更好、下降更慢，观察性分析。",
-     "audio": "content/longevity/2026-12-11/audio.mp3",
-     "page": "content/longevity/2026-12-11/index.md",
-     "duration_sec": 131,
-     "duration": "2:11",
-     "video_url": "https://www.youtube.com/watch?v=yr4IKwViT8g",
+     "theme": "本期：FDA 12月11日批准礼来Foundayo（orforglipron）每日一次口服GLP-1用于成人2型糖尿病，ACHIEVE三期项目5项试验6000多人，头对头52周1698人糖化降1.7和1.9个百分点对口服司美格鲁肽1.2和1.5个百分点、体重降8.2%对5.3%（企业公告口径）。快讯：FDA同日批准Kindosys为原发性丙酮酸脱氢酶复合体缺乏症首个治疗，与自然病史匹配对照比3.5年死亡风险约低83%。轮换位：《JAMA网络开放》队列3973名60岁以上老人随访最长约12年，作息紊乱、活动少、睡眠差者失智风险近两倍，观察性研究。",
+     "audio": "content/longevity/2026-12-12/audio.mp3",
+     "page": "content/longevity/2026-12-12/index.md",
+     "duration_sec": 126,
+     "duration": "2:06",
+     "video_url": "https://www.youtube.com/watch?v=mcwLgcvQVDM",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=yr4IKwViT8g"
+      "youtube": "https://www.youtube.com/watch?v=mcwLgcvQVDM"
      }
     },
     {
@@ -8890,19 +8954,19 @@
      }
     },
     {
-     "date": "2026-12-10",
-     "title": "长寿前沿日报｜12月10日：骨髓瘤双抗药获批提前到更早线，试验里进展风险比0.29",
+     "date": "2026-12-11",
+     "title": "长寿前沿日报｜12月11日：骨髓瘤另一款双抗联合获批，进展风险比0.28",
      "scripture": "",
-     "theme": "本期：FDA 12月10日批准替妥单抗（Tecvayli）单药扩展用于复发或难治性多发性骨髓瘤更早线（用过一线含免疫调节剂与抗CD38单抗即可），MajesTEC-9随机试验593人中位无进展生存未达到对8.2个月、风险比0.29，总生存风险比0.60；说明书黑框警告细胞因子释放综合征与神经毒性，仅经REMS限制计划供应。快讯：《JAMA网络开放》黎巴嫩横断面研究2542名60岁以上老人，重度食物不安全者总认知分数低0.17个标准差，观察性、不等于因果。轮换位：《PLOS全球公共卫生》加拿大研究21339名45–85岁参与者，多污染物联合暴露较高者第一秒用力呼气量低约0.078升，观察性、不等于因果。",
-     "audio": "content/longevity/2026-12-10/audio.mp3",
-     "page": "content/longevity/2026-12-10/index.md",
-     "duration_sec": 124,
-     "duration": "2:04",
-     "video_url": "https://www.youtube.com/watch?v=R6euWKOau20",
+     "theme": "本期：FDA 12月10日批准塔奎单抗（Talvey）联合达雷妥尤单抗±泊马度胺用于复发或难治性多发性骨髓瘤更早线，MonumenTAL-3随机试验864人两联合组进展或死亡风险比0.28与0.33、总生存未成熟；说明书黑框警告细胞因子释放综合征与神经毒性，仅经限制性风险管理计划供应。快讯：《JAMA网络开放》Medicare自我对照研究1584636名65岁以上RSV疫苗接种者，接种后21天内26例格林-巴利综合征、每百万次接种约多6.65例，观察性监测。轮换位：《自然医学》世代研究约219000人、约783000次记忆测评，晚出生世代老年记忆更好、下降更慢，观察性分析。",
+     "audio": "content/longevity/2026-12-11/audio.mp3",
+     "page": "content/longevity/2026-12-11/index.md",
+     "duration_sec": 131,
+     "duration": "2:11",
+     "video_url": "https://www.youtube.com/watch?v=yr4IKwViT8g",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=R6euWKOau20"
+      "youtube": "https://www.youtube.com/watch?v=yr4IKwViT8g"
      }
     },
     {
@@ -8922,19 +8986,19 @@
      }
     },
     {
-     "date": "2026-12-09",
-     "title": "长寿前沿日报｜12月9日：老花多焦点隐形眼镜获批，企业称初次验配成功率达98%",
+     "date": "2026-12-10",
+     "title": "长寿前沿日报｜12月10日：骨髓瘤双抗药获批提前到更早线，试验里进展风险比0.29",
      "scripture": "",
-     "theme": "本期：FDA批准爱尔康PRECISION1 Multifocal多焦点日抛隐形眼镜用于老花（Alcon公告2026-12-07），企业在档数据称初次验配成功率98%、表面含水超过80%、宣称16小时舒适，但样本量与研究设计未公布，计划2027年第一季度美国上市、价格未公布；过去一年45岁以上球面隐形眼镜处方仅7%转多焦点。快讯：《BMJ全球健康》横断面研究，三国5296名40岁以上成人量表失能22.9%、客观行动障碍27.7%，客观有障碍者仅9.2%使用辅助产品。轮换位：《自然·衰老》亚洲健康老龄观点文章，台湾过去20年整合照护、教育与研究，作者认为老年医学人才队伍是最可立即着手的杠杆，观点综述、非临床试验。",
-     "audio": "content/longevity/2026-12-09/audio.mp3",
-     "page": "content/longevity/2026-12-09/index.md",
-     "duration_sec": 122,
-     "duration": "2:02",
-     "video_url": "https://www.youtube.com/watch?v=WxtJ5FKSu2o",
+     "theme": "本期：FDA 12月10日批准替妥单抗（Tecvayli）单药扩展用于复发或难治性多发性骨髓瘤更早线（用过一线含免疫调节剂与抗CD38单抗即可），MajesTEC-9随机试验593人中位无进展生存未达到对8.2个月、风险比0.29，总生存风险比0.60；说明书黑框警告细胞因子释放综合征与神经毒性，仅经REMS限制计划供应。快讯：《JAMA网络开放》黎巴嫩横断面研究2542名60岁以上老人，重度食物不安全者总认知分数低0.17个标准差，观察性、不等于因果。轮换位：《PLOS全球公共卫生》加拿大研究21339名45–85岁参与者，多污染物联合暴露较高者第一秒用力呼气量低约0.078升，观察性、不等于因果。",
+     "audio": "content/longevity/2026-12-10/audio.mp3",
+     "page": "content/longevity/2026-12-10/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=R6euWKOau20",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=WxtJ5FKSu2o"
+      "youtube": "https://www.youtube.com/watch?v=R6euWKOau20"
      }
     },
     {
@@ -8954,19 +9018,19 @@
      }
     },
     {
-     "date": "2026-12-08",
-     "title": "长寿前沿日报｜12月8日：治骨质疏松的生物药，又多了两款同类",
+     "date": "2026-12-09",
+     "title": "长寿前沿日报｜12月9日：老花多焦点隐形眼镜获批，企业称初次验配成功率达98%",
      "scripture": "",
-     "theme": "本期：FDA于12月4日批准两款地诺单抗生物类似药（SYBDENSI对标Prolia、60毫克预充式注射器；FIDONCY对标Xgeva、120毫克单剂量小瓶），Alvotech研发生产、Dr. Reddy's美国独家销售，明示为生物类似药、非新药，价格与上市日期未公布。快讯：《eLife》线虫研究，自噬通路基因敲低对长寿线虫寿命的作用高度取决于温度与实验条件，作者质疑自噬对该长寿通路的重要性，仅线虫证据。轮换位：《物理治疗理论与实践》随机对照试验，41名20到39岁头前倾成人做同一套6周矫正运动，三种交付方式组间无明显差异，样本小、人群年轻。",
-     "audio": "content/longevity/2026-12-08/audio.mp3",
-     "page": "content/longevity/2026-12-08/index.md",
-     "duration_sec": 103,
-     "duration": "1:43",
-     "video_url": "https://www.youtube.com/watch?v=Q_BAmmLzCfI",
+     "theme": "本期：FDA批准爱尔康PRECISION1 Multifocal多焦点日抛隐形眼镜用于老花（Alcon公告2026-12-07），企业在档数据称初次验配成功率98%、表面含水超过80%、宣称16小时舒适，但样本量与研究设计未公布，计划2027年第一季度美国上市、价格未公布；过去一年45岁以上球面隐形眼镜处方仅7%转多焦点。快讯：《BMJ全球健康》横断面研究，三国5296名40岁以上成人量表失能22.9%、客观行动障碍27.7%，客观有障碍者仅9.2%使用辅助产品。轮换位：《自然·衰老》亚洲健康老龄观点文章，台湾过去20年整合照护、教育与研究，作者认为老年医学人才队伍是最可立即着手的杠杆，观点综述、非临床试验。",
+     "audio": "content/longevity/2026-12-09/audio.mp3",
+     "page": "content/longevity/2026-12-09/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=WxtJ5FKSu2o",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Q_BAmmLzCfI"
+      "youtube": "https://www.youtube.com/watch?v=WxtJ5FKSu2o"
      }
     },
     {
@@ -8986,19 +9050,19 @@
      }
     },
     {
-     "date": "2026-12-07",
-     "title": "长寿前沿日报｜12月7日：关节炎常用药多了两个同类选择",
+     "date": "2026-12-08",
+     "title": "长寿前沿日报｜12月8日：治骨质疏松的生物药，又多了两款同类",
      "scripture": "",
-     "theme": "本期：FDA于12月4日批准两款戈利木单抗生物类似药（皮下注射款GOMOSDI成人适应症4项：类风湿关节炎、银屑病关节炎、强直性脊柱炎、溃疡性结肠炎；输液款GOMOSDI VICI用于类风湿关节炎），Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布，且生产工艺专利初步禁令使上市时间不确定（注：该批准昨晚版已先报规格要点，本期为日间版完整跟进并补禁令新信息）。快讯：《细胞死亡与分化》小鼠研究，骨钙素激活海马SIRT1重启自噬表观遗传程序、挽救衰老小鼠认知，仅动物证据。轮换位：《老年科学》WHI观察性分析，两组各2931人、中位随访15.4与15.9年，心理社会负担与死亡风险的关联可能经社会支持与健康行为中介，观察性、不等于因果。",
-     "audio": "content/longevity/2026-12-07/audio.mp3",
-     "page": "content/longevity/2026-12-07/index.md",
-     "duration_sec": 123,
-     "duration": "2:03",
-     "video_url": "https://www.youtube.com/watch?v=9W05EEwYsQA",
+     "theme": "本期：FDA于12月4日批准两款地诺单抗生物类似药（SYBDENSI对标Prolia、60毫克预充式注射器；FIDONCY对标Xgeva、120毫克单剂量小瓶），Alvotech研发生产、Dr. Reddy's美国独家销售，明示为生物类似药、非新药，价格与上市日期未公布。快讯：《eLife》线虫研究，自噬通路基因敲低对长寿线虫寿命的作用高度取决于温度与实验条件，作者质疑自噬对该长寿通路的重要性，仅线虫证据。轮换位：《物理治疗理论与实践》随机对照试验，41名20到39岁头前倾成人做同一套6周矫正运动，三种交付方式组间无明显差异，样本小、人群年轻。",
+     "audio": "content/longevity/2026-12-08/audio.mp3",
+     "page": "content/longevity/2026-12-08/index.md",
+     "duration_sec": 103,
+     "duration": "1:43",
+     "video_url": "https://www.youtube.com/watch?v=Q_BAmmLzCfI",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=9W05EEwYsQA"
+      "youtube": "https://www.youtube.com/watch?v=Q_BAmmLzCfI"
      }
     },
     {
@@ -9018,19 +9082,19 @@
      }
     },
     {
-     "date": "2026-12-06",
-     "title": "长寿前沿日报｜12月6日：眼底常用药有了可互换的同类药，不必重开处方",
+     "date": "2026-12-07",
+     "title": "长寿前沿日报｜12月7日：关节炎常用药多了两个同类选择",
      "scripture": "",
-     "theme": "本期：FDA批准阿柏西普生物类似药Jyelei（aflibercept-cyyn，对标Eylea 2毫克）并给予可互换认定，成人4项适应症与原研相同，Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布；ALVOEYE三期205人对205人，第8周视力增益5.11对4.34个字母、等效成立。快讯：《自然·衰老》运动研究，运动小鼠血液囊泡携带鸢尾素改善阿尔茨海默病模型小鼠记忆，人体仅14名年轻男性6周训练的指标变化。长寿大势：《自然·衰老》全球疾病负担分析，预期寿命58岁升到73岁以上、慢性病负担占比42%升到64%，衰老相关疾病为各收入组终生最大负担。",
-     "audio": "content/longevity/2026-12-06/audio.mp3",
-     "page": "content/longevity/2026-12-06/index.md",
-     "duration_sec": 120,
-     "duration": "2:00",
-     "video_url": "https://www.youtube.com/watch?v=ijMoOA8EH7k",
+     "theme": "本期：FDA于12月4日批准两款戈利木单抗生物类似药（皮下注射款GOMOSDI成人适应症4项：类风湿关节炎、银屑病关节炎、强直性脊柱炎、溃疡性结肠炎；输液款GOMOSDI VICI用于类风湿关节炎），Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布，且生产工艺专利初步禁令使上市时间不确定（注：该批准昨晚版已先报规格要点，本期为日间版完整跟进并补禁令新信息）。快讯：《细胞死亡与分化》小鼠研究，骨钙素激活海马SIRT1重启自噬表观遗传程序、挽救衰老小鼠认知，仅动物证据。轮换位：《老年科学》WHI观察性分析，两组各2931人、中位随访15.4与15.9年，心理社会负担与死亡风险的关联可能经社会支持与健康行为中介，观察性、不等于因果。",
+     "audio": "content/longevity/2026-12-07/audio.mp3",
+     "page": "content/longevity/2026-12-07/index.md",
+     "duration_sec": 123,
+     "duration": "2:03",
+     "video_url": "https://www.youtube.com/watch?v=9W05EEwYsQA",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=ijMoOA8EH7k"
+      "youtube": "https://www.youtube.com/watch?v=9W05EEwYsQA"
      }
     },
     {
@@ -9050,19 +9114,19 @@
      }
     },
     {
-     "date": "2026-12-05",
-     "title": "长寿前沿日报｜12月5日：地舒单抗有了生物类似药，骨病治疗多了同类选择",
+     "date": "2026-12-06",
+     "title": "长寿前沿日报｜12月6日：眼底常用药有了可互换的同类药，不必重开处方",
      "scripture": "",
-     "theme": "本期：FDA批准瑞迪博士实验室两款地舒单抗生物类似药SYBDENSI（60毫克/1毫升，对标Prolia）与FIDONCY（120毫克/1.7毫升，对标Xgeva），Alvotech研发生产、瑞迪博士美国独家销售，明示为生物类似药、非新药，价格未公布。快讯：《Muscles》12月3日研究（NHANES 1696人、60–85岁、平均随访11.8年），肌肉质量最高组心血管死亡风险低54%、全因低44%，观察性不等于因果。谨慎看待：堪培拉大学团队分析100名营养网红1000条帖，78.5%被判为错误信息，仅24人有可核实资质、76人推销保健品。",
-     "audio": "content/longevity/2026-12-05/audio.mp3",
-     "page": "content/longevity/2026-12-05/index.md",
-     "duration_sec": 113,
-     "duration": "1:53",
-     "video_url": "https://www.youtube.com/watch?v=ghkYG9Lfprg",
+     "theme": "本期：FDA批准阿柏西普生物类似药Jyelei（aflibercept-cyyn，对标Eylea 2毫克）并给予可互换认定，成人4项适应症与原研相同，Alvotech研发生产、梯瓦美国独家销售，明示为生物类似药、非新药，价格未公布；ALVOEYE三期205人对205人，第8周视力增益5.11对4.34个字母、等效成立。快讯：《自然·衰老》运动研究，运动小鼠血液囊泡携带鸢尾素改善阿尔茨海默病模型小鼠记忆，人体仅14名年轻男性6周训练的指标变化。长寿大势：《自然·衰老》全球疾病负担分析，预期寿命58岁升到73岁以上、慢性病负担占比42%升到64%，衰老相关疾病为各收入组终生最大负担。",
+     "audio": "content/longevity/2026-12-06/audio.mp3",
+     "page": "content/longevity/2026-12-06/index.md",
+     "duration_sec": 120,
+     "duration": "2:00",
+     "video_url": "https://www.youtube.com/watch?v=ijMoOA8EH7k",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=ghkYG9Lfprg"
+      "youtube": "https://www.youtube.com/watch?v=ijMoOA8EH7k"
      }
     },
     {
@@ -9082,19 +9146,19 @@
      }
     },
     {
-     "date": "2026-12-04",
-     "title": "长寿前沿日报｜12月4日：红斑狼疮有了新打法，一款抗体药扩大获批",
+     "date": "2026-12-05",
+     "title": "长寿前沿日报｜12月5日：地舒单抗有了生物类似药，骨病治疗多了同类选择",
      "scripture": "",
-     "theme": "本期：FDA 12月4日批准抗体药Gazyva（obinutuzumab）扩大用于中重度系统性红斑狼疮，三期ALLEGORY约300人、52周综合应答76.7%对53.5%、激素减量维持80.0%对54.1%。快讯：《科学报告》12月3日荟萃分析（17项随机试验、60岁以上），抗阻训练同时增肌减脂时代谢与炎症改善更大，但证据确定性很低。疫情跟踪：CDC 12月4日更新，截至12月3日全美2026年确认麻疹6943例、95%与暴发相关、CDC确认死亡12例，约为2025年全年2289例的三倍多。",
-     "audio": "content/longevity/2026-12-04/audio.mp3",
-     "page": "content/longevity/2026-12-04/index.md",
-     "duration_sec": 105,
-     "duration": "1:45",
-     "video_url": "https://www.youtube.com/watch?v=UEvGnNpfHgY",
+     "theme": "本期：FDA批准瑞迪博士实验室两款地舒单抗生物类似药SYBDENSI（60毫克/1毫升，对标Prolia）与FIDONCY（120毫克/1.7毫升，对标Xgeva），Alvotech研发生产、瑞迪博士美国独家销售，明示为生物类似药、非新药，价格未公布。快讯：《Muscles》12月3日研究（NHANES 1696人、60–85岁、平均随访11.8年），肌肉质量最高组心血管死亡风险低54%、全因低44%，观察性不等于因果。谨慎看待：堪培拉大学团队分析100名营养网红1000条帖，78.5%被判为错误信息，仅24人有可核实资质、76人推销保健品。",
+     "audio": "content/longevity/2026-12-05/audio.mp3",
+     "page": "content/longevity/2026-12-05/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=ghkYG9Lfprg",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=UEvGnNpfHgY"
+      "youtube": "https://www.youtube.com/watch?v=ghkYG9Lfprg"
      }
     },
     {
@@ -9111,6 +9175,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=P_Xi7usNxUI"
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "title": "长寿前沿日报｜12月4日：红斑狼疮有了新打法，一款抗体药扩大获批",
+     "scripture": "",
+     "theme": "本期：FDA 12月4日批准抗体药Gazyva（obinutuzumab）扩大用于中重度系统性红斑狼疮，三期ALLEGORY约300人、52周综合应答76.7%对53.5%、激素减量维持80.0%对54.1%。快讯：《科学报告》12月3日荟萃分析（17项随机试验、60岁以上），抗阻训练同时增肌减脂时代谢与炎症改善更大，但证据确定性很低。疫情跟踪：CDC 12月4日更新，截至12月3日全美2026年确认麻疹6943例、95%与暴发相关、CDC确认死亡12例，约为2025年全年2289例的三倍多。",
+     "audio": "content/longevity/2026-12-04/audio.mp3",
+     "page": "content/longevity/2026-12-04/index.md",
+     "duration_sec": 105,
+     "duration": "1:45",
+     "video_url": "https://www.youtube.com/watch?v=UEvGnNpfHgY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=UEvGnNpfHgY"
      }
     },
     {
@@ -9163,22 +9243,6 @@
     },
     {
      "date": "2026-11-25",
-     "title": "长寿前沿日报｜11月25日：手术伤口涂一层抗菌糊，感染从一成降到百分之四",
-     "scripture": "",
-     "theme": "本期：FDA批准首款直接涂于手术伤口的多西环素缓释糊剂Bacfenssi，三期双盲随机试验798人，术后30天手术部位感染4%对10%、治疗失败11%对18%，仅适用于切口超过20厘米的结直肠手术。快讯：FDA批准乌帕替尼为美国首款全身用白癜风疗法，两项三期614人，48周面部复色达标25%/23%对6%/7%。轮换位：肺癌靶向药neladalkib加速批准只依据单臂试验缓解率49%与32%，无对照、生存获益待确证。",
-     "audio": "content/longevity/2026-11-25/audio.mp3",
-     "page": "content/longevity/2026-11-25/index.md",
-     "duration_sec": 127,
-     "duration": "2:07",
-     "video_url": "https://www.youtube.com/watch?v=AarnnhWnJyc",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=AarnnhWnJyc"
-     }
-    },
-    {
-     "date": "2026-11-25",
      "title": "长寿前沿日报·晚间版｜11月25日：抗菌糊后续细节落地，麻疹死亡升至9例",
      "scripture": "",
      "theme": "本期：晚间更新——抗菌糊Bacfenssi支撑试验798人，用药组405人、对照组393人，获突破性疗法、合格传染病产品、快速通道与优先审评四项认定，常见不良反应多为轻度；CDC今天更新麻疹数据，截至11月24日全美确认6039例、47个辖区报告、43起暴发、671例住院，CDC确认麻疹相关死亡升至9例，各州公开数字合计至少14例、口径仍在复核；207名50岁以上者佩戴7天运动传感器的研究显示，作息节律越稳定，两项表观遗传时钟的加速读数越低，观察性、不等于因果。",
@@ -9194,19 +9258,19 @@
      }
     },
     {
-     "date": "2026-11-24",
-     "title": "长寿前沿日报｜11月24日：胃肠间质瘤联合新药，无进展时间接近翻倍",
+     "date": "2026-11-25",
+     "title": "长寿前沿日报｜11月25日：手术伤口涂一层抗菌糊，感染从一成降到百分之四",
      "scripture": "",
-     "theme": "本期：FDA批准贝组替尼联合舒尼替尼用于此前用过伊马替尼的晚期胃肠间质瘤成人，PEAK三期试验413人、无进展中位时间16.5对9.2个月、风险低一半、肿瘤缩小46%对26%，总生存未成熟，说明书带肝毒性黑框警告。快讯：JAMA前瞻研究370名60岁以上者逐步减左甲状腺素，1年后95人（25.7%）成功停药，单组无对照。轮换位：《柳叶刀·健康长寿》盘点衰老标志在研试验193项、131种候选疗法，仅约21%面向健康人群，多数仍在早期。",
-     "audio": "content/longevity/2026-11-24/audio.mp3",
-     "page": "content/longevity/2026-11-24/index.md",
-     "duration_sec": 124,
-     "duration": "2:04",
-     "video_url": "https://www.youtube.com/watch?v=9pOm8IelSkU",
+     "theme": "本期：FDA批准首款直接涂于手术伤口的多西环素缓释糊剂Bacfenssi，三期双盲随机试验798人，术后30天手术部位感染4%对10%、治疗失败11%对18%，仅适用于切口超过20厘米的结直肠手术。快讯：FDA批准乌帕替尼为美国首款全身用白癜风疗法，两项三期614人，48周面部复色达标25%/23%对6%/7%。轮换位：肺癌靶向药neladalkib加速批准只依据单臂试验缓解率49%与32%，无对照、生存获益待确证。",
+     "audio": "content/longevity/2026-11-25/audio.mp3",
+     "page": "content/longevity/2026-11-25/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=AarnnhWnJyc",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=9pOm8IelSkU"
+      "youtube": "https://www.youtube.com/watch?v=AarnnhWnJyc"
      }
     },
     {
@@ -9226,19 +9290,19 @@
      }
     },
     {
-     "date": "2026-11-23",
-     "title": "长寿前沿日报｜11月23日：早期乳腺癌，20多年来首款新内分泌药",
+     "date": "2026-11-24",
+     "title": "长寿前沿日报｜11月24日：胃肠间质瘤联合新药，无进展时间接近翻倍",
      "scripture": "",
-     "theme": "本期：FDA批准吉瑞德斯特单药用于术后早期乳腺癌（ER阳性、HER2阴性、1到3期、中高复发风险），lidERA研究4170人、复发或死亡风险低30%（140对196例）、3年无浸润性癌存活92.4%对89.6%，总生存仍在随访。快讯：FDA批准利比醇治LGMD2I/R9、为这类病第一款获批药，112人随机双盲、12个月步行速度与肺功能改善。轮换位：NEJM STREAM试验1880名70岁以上无心血管病者停他汀，2年无事件生存差2.0周达非劣，但事件12.7%对9.2%，作者不作普遍停药推荐。",
-     "audio": "content/longevity/2026-11-23/audio.mp3",
-     "page": "content/longevity/2026-11-23/index.md",
-     "duration_sec": 127,
-     "duration": "2:07",
-     "video_url": "https://www.youtube.com/watch?v=hzVEQ91HKMA",
+     "theme": "本期：FDA批准贝组替尼联合舒尼替尼用于此前用过伊马替尼的晚期胃肠间质瘤成人，PEAK三期试验413人、无进展中位时间16.5对9.2个月、风险低一半、肿瘤缩小46%对26%，总生存未成熟，说明书带肝毒性黑框警告。快讯：JAMA前瞻研究370名60岁以上者逐步减左甲状腺素，1年后95人（25.7%）成功停药，单组无对照。轮换位：《柳叶刀·健康长寿》盘点衰老标志在研试验193项、131种候选疗法，仅约21%面向健康人群，多数仍在早期。",
+     "audio": "content/longevity/2026-11-24/audio.mp3",
+     "page": "content/longevity/2026-11-24/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=9pOm8IelSkU",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=hzVEQ91HKMA"
+      "youtube": "https://www.youtube.com/watch?v=9pOm8IelSkU"
      }
     },
     {
@@ -9258,19 +9322,19 @@
      }
     },
     {
-     "date": "2026-11-22",
-     "title": "长寿前沿日报｜11月22日：骑车加练脑，脑皮层保住得更好",
+     "date": "2026-11-23",
+     "title": "长寿前沿日报｜11月23日：早期乳腺癌，20多年来首款新内分泌药",
      "scripture": "",
-     "theme": "本期：JAMA Network Open随机试验二次分析146名轻度认知障碍老年人，骑行加认知训练联合组在阿尔茨海默病相关脑皮层厚度上变化更有利，脑白质指标无明显差异，作者称需更大确证试验、只是影像标志。快讯：FDA新近公开Voceryq审评依据，少动手术被认定有价值，支持研究仅32人、27%一年免手术、无对照。轮换位：巴克斯曲坦14人报告停药两年血压仍平均降25，样本小无对照、不能说治好。",
-     "audio": "content/longevity/2026-11-22/audio.mp3",
-     "page": "content/longevity/2026-11-22/index.md",
-     "duration_sec": 125,
-     "duration": "2:05",
-     "video_url": "https://www.youtube.com/watch?v=DpFi92LJDy8",
+     "theme": "本期：FDA批准吉瑞德斯特单药用于术后早期乳腺癌（ER阳性、HER2阴性、1到3期、中高复发风险），lidERA研究4170人、复发或死亡风险低30%（140对196例）、3年无浸润性癌存活92.4%对89.6%，总生存仍在随访。快讯：FDA批准利比醇治LGMD2I/R9、为这类病第一款获批药，112人随机双盲、12个月步行速度与肺功能改善。轮换位：NEJM STREAM试验1880名70岁以上无心血管病者停他汀，2年无事件生存差2.0周达非劣，但事件12.7%对9.2%，作者不作普遍停药推荐。",
+     "audio": "content/longevity/2026-11-23/audio.mp3",
+     "page": "content/longevity/2026-11-23/index.md",
+     "duration_sec": 127,
+     "duration": "2:07",
+     "video_url": "https://www.youtube.com/watch?v=hzVEQ91HKMA",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=DpFi92LJDy8"
+      "youtube": "https://www.youtube.com/watch?v=hzVEQ91HKMA"
      }
     },
     {
@@ -9290,19 +9354,19 @@
      }
     },
     {
-     "date": "2026-11-21",
-     "title": "长寿前沿日报｜11月21日：细胞疗法第二次被拒，卡在试验数据可信度",
+     "date": "2026-11-22",
+     "title": "长寿前沿日报｜11月22日：骑车加练脑，脑皮层保住得更好",
      "scripture": "",
-     "theme": "本期：FDA 11月20日第二次拒绝批准细胞疗法deramiocel治杜氏肌营养不良症，指关键三期研究HOPE-3存在严重数据完整性问题、数据不可靠且无法事后补救；专家委员会此前9票对3票，企业称两项随机双盲研究均达预设终点。快讯：JAMA Network Open队列3973人、随访12.3年，作息紊乱加活动少加睡眠差与失智风险约1.94倍相关，观察性、不等于因果。轮换位：英国生物银行22618人预印本分析，每天约3.7分钟剧烈日常活动与失智风险低48%相关，未经同行评审。",
-     "audio": "content/longevity/2026-11-21/audio.mp3",
-     "page": "content/longevity/2026-11-21/index.md",
-     "duration_sec": 133,
-     "duration": "2:13",
-     "video_url": "https://www.youtube.com/watch?v=nenZzTF1NlU",
+     "theme": "本期：JAMA Network Open随机试验二次分析146名轻度认知障碍老年人，骑行加认知训练联合组在阿尔茨海默病相关脑皮层厚度上变化更有利，脑白质指标无明显差异，作者称需更大确证试验、只是影像标志。快讯：FDA新近公开Voceryq审评依据，少动手术被认定有价值，支持研究仅32人、27%一年免手术、无对照。轮换位：巴克斯曲坦14人报告停药两年血压仍平均降25，样本小无对照、不能说治好。",
+     "audio": "content/longevity/2026-11-22/audio.mp3",
+     "page": "content/longevity/2026-11-22/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=DpFi92LJDy8",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=nenZzTF1NlU"
+      "youtube": "https://www.youtube.com/watch?v=DpFi92LJDy8"
      }
     },
     {
@@ -9322,19 +9386,19 @@
      }
     },
     {
-     "date": "2026-11-20",
-     "title": "长寿前沿日报｜11月20日：生长激素一周打一针，一年少打三百多针",
+     "date": "2026-11-21",
+     "title": "长寿前沿日报｜11月21日：细胞疗法第二次被拒，卡在试验数据可信度",
      "scripture": "",
-     "theme": "本期：FDA批准Sogroya（somapacitan-beco）治2.5岁以上特纳综合征儿童生长障碍，首款每周一次长效生长激素；三期REAL8研究105名患儿、52周，每周组年长高8.9厘米、每日组9.7厘米，企业称效果可比，一年313天不用打针，常见副作用为呼吸道感染、发烧、腹泻与注射部位反应。快讯：《自然·医学》分析219000人，出生越晚、进入老年时记忆越好，观察性、不等于因果。轮换位：《自然》报道颗粒酶K推动组织衰老，缺失它的老年小鼠心肝肾更好，仅动物实验。",
-     "audio": "content/longevity/2026-11-20/audio.mp3",
-     "page": "content/longevity/2026-11-20/index.md",
-     "duration_sec": 130,
-     "duration": "2:10",
-     "video_url": "https://www.youtube.com/watch?v=wcK6zRI08ro",
+     "theme": "本期：FDA 11月20日第二次拒绝批准细胞疗法deramiocel治杜氏肌营养不良症，指关键三期研究HOPE-3存在严重数据完整性问题、数据不可靠且无法事后补救；专家委员会此前9票对3票，企业称两项随机双盲研究均达预设终点。快讯：JAMA Network Open队列3973人、随访12.3年，作息紊乱加活动少加睡眠差与失智风险约1.94倍相关，观察性、不等于因果。轮换位：英国生物银行22618人预印本分析，每天约3.7分钟剧烈日常活动与失智风险低48%相关，未经同行评审。",
+     "audio": "content/longevity/2026-11-21/audio.mp3",
+     "page": "content/longevity/2026-11-21/index.md",
+     "duration_sec": 133,
+     "duration": "2:13",
+     "video_url": "https://www.youtube.com/watch?v=nenZzTF1NlU",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=wcK6zRI08ro"
+      "youtube": "https://www.youtube.com/watch?v=nenZzTF1NlU"
      }
     },
     {
@@ -9354,19 +9418,19 @@
      }
     },
     {
-     "date": "2026-11-19",
-     "title": "长寿前沿日报｜11月19日：戈谢病脑症状有了第一款药",
+     "date": "2026-11-20",
+     "title": "长寿前沿日报｜11月20日：生长激素一周打一针，一年少打三百多针",
      "scripture": "",
-     "theme": "本期：FDA批准Infilbray（venglustat）治3型戈谢病神经症状，首款能治这类脑症状的药；随机双盲研究43名12岁以上患者、52周，新药组协调与认知合计指标更好，须留意胃肠、情绪与含自杀意念在内的严重精神风险。快讯：FDA批准Livsayis（cemdisiran）治全身型重症肌无力，首款小干扰RNA疗法，三期试验284人、24周日常生活评分改善4.5分对2.2分，每12周皮下注射一次，带脑膜炎球菌感染黑框警告。轮换位：Lancet Digital Health的ClinicalAge病历衰老时钟，开发320891人、验证4728376人，与衰老指标及疾病、死亡风险相关，观察性、不等于因果，且只用了英国数据。",
-     "audio": "content/longevity/2026-11-19/audio.mp3",
-     "page": "content/longevity/2026-11-19/index.md",
-     "duration_sec": 124,
-     "duration": "2:04",
-     "video_url": "https://www.youtube.com/watch?v=BerR49Ea5mQ",
+     "theme": "本期：FDA批准Sogroya（somapacitan-beco）治2.5岁以上特纳综合征儿童生长障碍，首款每周一次长效生长激素；三期REAL8研究105名患儿、52周，每周组年长高8.9厘米、每日组9.7厘米，企业称效果可比，一年313天不用打针，常见副作用为呼吸道感染、发烧、腹泻与注射部位反应。快讯：《自然·医学》分析219000人，出生越晚、进入老年时记忆越好，观察性、不等于因果。轮换位：《自然》报道颗粒酶K推动组织衰老，缺失它的老年小鼠心肝肾更好，仅动物实验。",
+     "audio": "content/longevity/2026-11-20/audio.mp3",
+     "page": "content/longevity/2026-11-20/index.md",
+     "duration_sec": 130,
+     "duration": "2:10",
+     "video_url": "https://www.youtube.com/watch?v=wcK6zRI08ro",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=BerR49Ea5mQ"
+      "youtube": "https://www.youtube.com/watch?v=wcK6zRI08ro"
      }
     },
     {
@@ -9386,19 +9450,19 @@
      }
     },
     {
-     "date": "2026-11-18",
-     "title": "长寿前沿日报｜11月18日：罕见病新药首次证明能延长生存",
+     "date": "2026-11-19",
+     "title": "长寿前沿日报｜11月19日：戈谢病脑症状有了第一款药",
      "scripture": "",
-     "theme": "本期：FDA批准Lembaz（adrabetadex）治婴儿型尼曼匹克病C型，首款证明能降低死亡风险的治疗；36名患者对匹配外部对照，死亡风险低55%，中位生存8.5年对4.9年，带听力损伤黑框警告。快讯：FDA批准giredestrant联合everolimus治ESR1突变晚期乳腺癌，三期试验373人、其中207人带目标突变，中位无进展生存10个月对5.5个月，总生存数据还不成熟。轮换位：JAMA Network Open观察性研究跟踪1338名老人最长19年，白天小睡每多1小时死亡风险关联高13%，观察性、不等于因果。",
-     "audio": "content/longevity/2026-11-18/audio.mp3",
-     "page": "content/longevity/2026-11-18/index.md",
-     "duration_sec": 109,
-     "duration": "1:49",
-     "video_url": "https://www.youtube.com/watch?v=dXRxP2r7NdE",
+     "theme": "本期：FDA批准Infilbray（venglustat）治3型戈谢病神经症状，首款能治这类脑症状的药；随机双盲研究43名12岁以上患者、52周，新药组协调与认知合计指标更好，须留意胃肠、情绪与含自杀意念在内的严重精神风险。快讯：FDA批准Livsayis（cemdisiran）治全身型重症肌无力，首款小干扰RNA疗法，三期试验284人、24周日常生活评分改善4.5分对2.2分，每12周皮下注射一次，带脑膜炎球菌感染黑框警告。轮换位：Lancet Digital Health的ClinicalAge病历衰老时钟，开发320891人、验证4728376人，与衰老指标及疾病、死亡风险相关，观察性、不等于因果，且只用了英国数据。",
+     "audio": "content/longevity/2026-11-19/audio.mp3",
+     "page": "content/longevity/2026-11-19/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
+     "video_url": "https://www.youtube.com/watch?v=BerR49Ea5mQ",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=dXRxP2r7NdE"
+      "youtube": "https://www.youtube.com/watch?v=BerR49Ea5mQ"
      }
     },
     {
@@ -9418,19 +9482,19 @@
      }
     },
     {
-     "date": "2026-11-17",
-     "title": "长寿前沿日报｜11月17日：风湿性多肌痛有了新选择，持续缓解翻倍",
+     "date": "2026-11-18",
+     "title": "长寿前沿日报｜11月18日：罕见病新药首次证明能延长生存",
      "scripture": "",
-     "theme": "本期：FDA批准首款抗白介素17生物药（司库奇尤单抗150毫克）治风湿性多肌痛，用于激素效果不够或减不下来的成人患者；REPLENISH三期覆盖27个国家，第52周持续缓解40.5%对20.5%，严重不良事件15.9%对14.2%。快讯：FDA加速批准neladalkib治此前治疗过的ALK阳性晚期非小细胞肺癌，单臂试验67人组肿瘤缩小49%、155人组32%，加速批准待确证研究。轮换位：泛美卫生组织正式宣布美国失去保持26年的麻疹消除地位，今年已确认5412例、约11%住院。",
-     "audio": "content/longevity/2026-11-17/audio.mp3",
-     "page": "content/longevity/2026-11-17/index.md",
-     "duration_sec": 122,
-     "duration": "2:02",
-     "video_url": "https://www.youtube.com/watch?v=YgO0amcVg-I",
+     "theme": "本期：FDA批准Lembaz（adrabetadex）治婴儿型尼曼匹克病C型，首款证明能降低死亡风险的治疗；36名患者对匹配外部对照，死亡风险低55%，中位生存8.5年对4.9年，带听力损伤黑框警告。快讯：FDA批准giredestrant联合everolimus治ESR1突变晚期乳腺癌，三期试验373人、其中207人带目标突变，中位无进展生存10个月对5.5个月，总生存数据还不成熟。轮换位：JAMA Network Open观察性研究跟踪1338名老人最长19年，白天小睡每多1小时死亡风险关联高13%，观察性、不等于因果。",
+     "audio": "content/longevity/2026-11-18/audio.mp3",
+     "page": "content/longevity/2026-11-18/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=dXRxP2r7NdE",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=YgO0amcVg-I"
+      "youtube": "https://www.youtube.com/watch?v=dXRxP2r7NdE"
      }
     },
     {
@@ -9450,19 +9514,19 @@
      }
     },
     {
-     "date": "2026-11-16",
-     "title": "长寿前沿日报｜11月16日：乳腺癌口服新组合获批，无进展时间延到十个月",
+     "date": "2026-11-17",
+     "title": "长寿前沿日报｜11月17日：风湿性多肌痛有了新选择，持续缓解翻倍",
      "scripture": "",
-     "theme": "本期：FDA批准口服雌激素受体拮抗剂联合依维莫司，用于ESR1突变、内分泌治疗后进展或复发的晚期乳腺癌；evERA三期373人、突变207人，中位无进展生存期10个月对5.5个月、进展或死亡风险降62%，肿瘤缩小27%对14%，总生存数据未成熟。快讯：FDA批准首款双结合纳米抗体C5抑制剂治全身型重症肌无力，PREVAIL三期260人、26周日常活动评分改善4.2分对2.6分，每周一次皮下注射。轮换位：Nature Medicine汇总51项临床研究、110多个表观遗传指标，运动配合健康饮食稳定降低表观年龄指标、常见保健品无明确效果，表观年龄下降不等于已证明延寿。",
-     "audio": "content/longevity/2026-11-16/audio.mp3",
-     "page": "content/longevity/2026-11-16/index.md",
-     "duration_sec": 128,
-     "duration": "2:08",
-     "video_url": "https://www.youtube.com/watch?v=f_8l6PgR6ok",
+     "theme": "本期：FDA批准首款抗白介素17生物药（司库奇尤单抗150毫克）治风湿性多肌痛，用于激素效果不够或减不下来的成人患者；REPLENISH三期覆盖27个国家，第52周持续缓解40.5%对20.5%，严重不良事件15.9%对14.2%。快讯：FDA加速批准neladalkib治此前治疗过的ALK阳性晚期非小细胞肺癌，单臂试验67人组肿瘤缩小49%、155人组32%，加速批准待确证研究。轮换位：泛美卫生组织正式宣布美国失去保持26年的麻疹消除地位，今年已确认5412例、约11%住院。",
+     "audio": "content/longevity/2026-11-17/audio.mp3",
+     "page": "content/longevity/2026-11-17/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=YgO0amcVg-I",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=f_8l6PgR6ok"
+      "youtube": "https://www.youtube.com/watch?v=YgO0amcVg-I"
      }
     },
     {
@@ -9482,19 +9546,19 @@
      }
     },
     {
-     "date": "2026-11-15",
-     "title": "长寿前沿日报｜11月15日：膀胱癌新组合获批，死亡风险降了四成二",
+     "date": "2026-11-16",
+     "title": "长寿前沿日报｜11月16日：乳腺癌口服新组合获批，无进展时间延到十个月",
      "scripture": "",
-     "theme": "本期：FDA批准度伐利尤单抗联合恩诺单抗用于肌层浸润性膀胱癌（手术前联合、手术后单药），适用不能用或拒绝顺铂的成年人；VOLGA三期695人，中位无事件生存期未达到对12.1个月、事件风险降49%，死亡风险降42%。快讯：Lancet Diabetes & Endocrinology发表REDEFINE 9三期，在研减重复方药68周平均体重下降约21%、安慰剂2.0%，在研未获批。轮换位：FDA批准Gazyva为首款原发性膜性肾病专用药，MAJESTY三期142人、104周尿蛋白完全缓解36%对6%。",
-     "audio": "content/longevity/2026-11-15/audio.mp3",
-     "page": "content/longevity/2026-11-15/index.md",
-     "duration_sec": 103,
-     "duration": "1:43",
-     "video_url": "https://www.youtube.com/watch?v=9_IixLfN6Ow",
+     "theme": "本期：FDA批准口服雌激素受体拮抗剂联合依维莫司，用于ESR1突变、内分泌治疗后进展或复发的晚期乳腺癌；evERA三期373人、突变207人，中位无进展生存期10个月对5.5个月、进展或死亡风险降62%，肿瘤缩小27%对14%，总生存数据未成熟。快讯：FDA批准首款双结合纳米抗体C5抑制剂治全身型重症肌无力，PREVAIL三期260人、26周日常活动评分改善4.2分对2.6分，每周一次皮下注射。轮换位：Nature Medicine汇总51项临床研究、110多个表观遗传指标，运动配合健康饮食稳定降低表观年龄指标、常见保健品无明确效果，表观年龄下降不等于已证明延寿。",
+     "audio": "content/longevity/2026-11-16/audio.mp3",
+     "page": "content/longevity/2026-11-16/index.md",
+     "duration_sec": 128,
+     "duration": "2:08",
+     "video_url": "https://www.youtube.com/watch?v=f_8l6PgR6ok",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=9_IixLfN6Ow"
+      "youtube": "https://www.youtube.com/watch?v=f_8l6PgR6ok"
      }
     },
     {
@@ -9514,19 +9578,19 @@
      }
     },
     {
-     "date": "2026-11-13",
-     "title": "长寿前沿日报｜11月13日：首款新机制抗凝药获批，复发中风降了两成六",
+     "date": "2026-11-15",
+     "title": "长寿前沿日报｜11月15日：膀胱癌新组合获批，死亡风险降了四成二",
      "scripture": "",
-     "theme": "本期：FDA批准首款Factor XIa抑制剂asundexian（SUNHARBO），联合抗血小板治疗降低近期非心源性缺血性中风或高风险短暂性脑缺血发作后再次中风的风险；三期试验12327人，缺血性中风6.2%对8.4%、相对下降26%，大出血率两组相近，不适用于房颤患者。快讯：Lancet Digital Health发表ClinicalAge衰老模型研究，在4728376名英国患者中验证、与20种非癌症疾病及死亡风险相关，观察性不等于因果。轮换位：CDC 11月13日更新全美麻疹5412例、96%与暴发相关、死亡6例，消除地位决定预计下周初公布。",
-     "audio": "content/longevity/2026-11-13/audio.mp3",
-     "page": "content/longevity/2026-11-13/index.md",
-     "duration_sec": 113,
-     "duration": "1:53",
-     "video_url": "https://www.youtube.com/watch?v=Z4EvkD0hKPk",
+     "theme": "本期：FDA批准度伐利尤单抗联合恩诺单抗用于肌层浸润性膀胱癌（手术前联合、手术后单药），适用不能用或拒绝顺铂的成年人；VOLGA三期695人，中位无事件生存期未达到对12.1个月、事件风险降49%，死亡风险降42%。快讯：Lancet Diabetes & Endocrinology发表REDEFINE 9三期，在研减重复方药68周平均体重下降约21%、安慰剂2.0%，在研未获批。轮换位：FDA批准Gazyva为首款原发性膜性肾病专用药，MAJESTY三期142人、104周尿蛋白完全缓解36%对6%。",
+     "audio": "content/longevity/2026-11-15/audio.mp3",
+     "page": "content/longevity/2026-11-15/index.md",
+     "duration_sec": 103,
+     "duration": "1:43",
+     "video_url": "https://www.youtube.com/watch?v=9_IixLfN6Ow",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Z4EvkD0hKPk"
+      "youtube": "https://www.youtube.com/watch?v=9_IixLfN6Ow"
      }
     },
     {
@@ -9546,19 +9610,19 @@
      }
     },
     {
-     "date": "2026-11-12",
-     "title": "长寿前沿日报｜11月12日：脂蛋白降了七成八，心血管事件没降",
+     "date": "2026-11-13",
+     "title": "长寿前沿日报｜11月13日：首款新机制抗凝药获批，复发中风降了两成六",
      "scripture": "",
-     "theme": "本期：NEJM发表Lp(a)HORIZON三期试验（8322人、42国797中心，中位随访57个月）：pelacarsen一年时把脂蛋白(a)压低78.4%（安慰剂3.2%），但主要心血管事件12.3%对12.1%几乎没有差别；该药仍为在研、未获批，资深作者称单项试验不能定论降脂蛋白(a)策略无益。快讯：CDC 11月12日确认2026年全美麻疹相关死亡6例，病例超过5000例、1991年以来首次，两剂MMR疫苗有效率约97%，消除地位审查决定预计未来几天公布。轮换位：FDA授予nula-cel再生医学先进疗法认定，优化工艺治疗的3人均脱离输血、无血管阻塞事件，但认定不是批准、仍是1/2期早期证据。",
-     "audio": "content/longevity/2026-11-12/audio.mp3",
-     "page": "content/longevity/2026-11-12/index.md",
-     "duration_sec": 109,
-     "duration": "1:49",
-     "video_url": "https://www.youtube.com/watch?v=D3LgX_RncCY",
+     "theme": "本期：FDA批准首款Factor XIa抑制剂asundexian（SUNHARBO），联合抗血小板治疗降低近期非心源性缺血性中风或高风险短暂性脑缺血发作后再次中风的风险；三期试验12327人，缺血性中风6.2%对8.4%、相对下降26%，大出血率两组相近，不适用于房颤患者。快讯：Lancet Digital Health发表ClinicalAge衰老模型研究，在4728376名英国患者中验证、与20种非癌症疾病及死亡风险相关，观察性不等于因果。轮换位：CDC 11月13日更新全美麻疹5412例、96%与暴发相关、死亡6例，消除地位决定预计下周初公布。",
+     "audio": "content/longevity/2026-11-13/audio.mp3",
+     "page": "content/longevity/2026-11-13/index.md",
+     "duration_sec": 113,
+     "duration": "1:53",
+     "video_url": "https://www.youtube.com/watch?v=Z4EvkD0hKPk",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=D3LgX_RncCY"
+      "youtube": "https://www.youtube.com/watch?v=Z4EvkD0hKPk"
      }
     },
     {
@@ -9578,19 +9642,19 @@
      }
     },
     {
-     "date": "2026-11-11",
-     "title": "长寿前沿日报｜11月11日：干燥综合征三期达标，无获批药的病有了候选",
+     "date": "2026-11-12",
+     "title": "长寿前沿日报｜11月12日：脂蛋白降了七成八，心血管事件没降",
      "scripture": "",
-     "theme": "本期：安进2026年11月11日公布dazodalibep三期OASIZ-301完整结果：648名干燥综合征患者，随机双盲安慰剂对照，第48周每4周用药组疾病活动评分降5.6分、安慰剂组降3.8分，两组给药方案均达主要终点；该病目前无美国食品药品管理局批准疗法，本次是试验达标、不是获批。快讯：Neurology队列352名70岁女性，绝经激素治疗与更低脑小血管病负担相关（比值比0.41），观察性、不等于因果，作者称证据不足以推荐激素预防认知衰退。轮换位：430名平均78岁老人横断面分析，每天至少4025步者认知受损几率比少于2449步者低约54%，但4年随访无显著关联，不能证明走路防痴呆。",
-     "audio": "content/longevity/2026-11-11/audio.mp3",
-     "page": "content/longevity/2026-11-11/index.md",
-     "duration_sec": 110,
-     "duration": "1:50",
-     "video_url": "https://www.youtube.com/watch?v=XI1vq4DnbR4",
+     "theme": "本期：NEJM发表Lp(a)HORIZON三期试验（8322人、42国797中心，中位随访57个月）：pelacarsen一年时把脂蛋白(a)压低78.4%（安慰剂3.2%），但主要心血管事件12.3%对12.1%几乎没有差别；该药仍为在研、未获批，资深作者称单项试验不能定论降脂蛋白(a)策略无益。快讯：CDC 11月12日确认2026年全美麻疹相关死亡6例，病例超过5000例、1991年以来首次，两剂MMR疫苗有效率约97%，消除地位审查决定预计未来几天公布。轮换位：FDA授予nula-cel再生医学先进疗法认定，优化工艺治疗的3人均脱离输血、无血管阻塞事件，但认定不是批准、仍是1/2期早期证据。",
+     "audio": "content/longevity/2026-11-12/audio.mp3",
+     "page": "content/longevity/2026-11-12/index.md",
+     "duration_sec": 109,
+     "duration": "1:49",
+     "video_url": "https://www.youtube.com/watch?v=D3LgX_RncCY",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=XI1vq4DnbR4"
+      "youtube": "https://www.youtube.com/watch?v=D3LgX_RncCY"
      }
     },
     {
@@ -9610,19 +9674,19 @@
      }
     },
     {
-     "date": "2026-11-10",
-     "title": "长寿前沿日报｜11月10日：关节肿瘤新药获批，难切的有了口服选择",
+     "date": "2026-11-11",
+     "title": "长寿前沿日报｜11月11日：干燥综合征三期达标，无获批药的病有了候选",
      "scripture": "",
-     "theme": "本期：FDA今日批准pimicotinib治手术难切的成人有症状腱鞘巨细胞瘤，三期94人第25周缓解率54%对3%、说明书警告肝毒性；78,656人队列显示布洛芬与急性肾损伤风险高约22%相关、观察性不等于因果；50人随机试验显示尿石素A主要终点无改善、不能证明抗衰老。",
-     "audio": "content/longevity/2026-11-10/audio.mp3",
-     "page": "content/longevity/2026-11-10/index.md",
-     "duration_sec": 122,
-     "duration": "2:02",
-     "video_url": "https://www.youtube.com/watch?v=JGSHUmCeUK8",
+     "theme": "本期：安进2026年11月11日公布dazodalibep三期OASIZ-301完整结果：648名干燥综合征患者，随机双盲安慰剂对照，第48周每4周用药组疾病活动评分降5.6分、安慰剂组降3.8分，两组给药方案均达主要终点；该病目前无美国食品药品管理局批准疗法，本次是试验达标、不是获批。快讯：Neurology队列352名70岁女性，绝经激素治疗与更低脑小血管病负担相关（比值比0.41），观察性、不等于因果，作者称证据不足以推荐激素预防认知衰退。轮换位：430名平均78岁老人横断面分析，每天至少4025步者认知受损几率比少于2449步者低约54%，但4年随访无显著关联，不能证明走路防痴呆。",
+     "audio": "content/longevity/2026-11-11/audio.mp3",
+     "page": "content/longevity/2026-11-11/index.md",
+     "duration_sec": 110,
+     "duration": "1:50",
+     "video_url": "https://www.youtube.com/watch?v=XI1vq4DnbR4",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=JGSHUmCeUK8"
+      "youtube": "https://www.youtube.com/watch?v=XI1vq4DnbR4"
      }
     },
     {
@@ -9642,19 +9706,19 @@
      }
     },
     {
-     "date": "2026-11-09",
-     "title": "长寿前沿日报｜11月9日：头颈癌双靶向药获加速批准",
+     "date": "2026-11-10",
+     "title": "长寿前沿日报｜11月10日：关节肿瘤新药获批，难切的有了口服选择",
      "scripture": "",
-     "theme": "本期：FDA加速批准Rybrevant Faspro治化疗免疫后进展的头颈鳞癌，102人有效率42%、仍需确证试验；FDA宣布苜蓿芽苗暴发结束、77人感染；1068人横断面研究显示全血NAD不随健康衰老下降、不能证明补充剂有用。",
-     "audio": "content/longevity/2026-11-09/audio.mp3",
-     "page": "content/longevity/2026-11-09/index.md",
-     "duration_sec": 108,
-     "duration": "1:48",
-     "video_url": "https://www.youtube.com/watch?v=6qUe9pTjetw",
+     "theme": "本期：FDA今日批准pimicotinib治手术难切的成人有症状腱鞘巨细胞瘤，三期94人第25周缓解率54%对3%、说明书警告肝毒性；78,656人队列显示布洛芬与急性肾损伤风险高约22%相关、观察性不等于因果；50人随机试验显示尿石素A主要终点无改善、不能证明抗衰老。",
+     "audio": "content/longevity/2026-11-10/audio.mp3",
+     "page": "content/longevity/2026-11-10/index.md",
+     "duration_sec": 122,
+     "duration": "2:02",
+     "video_url": "https://www.youtube.com/watch?v=JGSHUmCeUK8",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=6qUe9pTjetw"
+      "youtube": "https://www.youtube.com/watch?v=JGSHUmCeUK8"
      }
     },
     {
@@ -9674,19 +9738,19 @@
      }
     },
     {
-     "date": "2026-11-06",
-     "title": "长寿前沿日报｜11月6日：高龄乳腺癌，先看肿瘤不只看年龄",
+     "date": "2026-11-09",
+     "title": "长寿前沿日报｜11月9日：头颈癌双靶向药获加速批准",
      "scripture": "",
-     "theme": "本期：JAMA Network Open荟萃分析显示高龄乳腺癌先用内分泌治疗生存不劣于先手术、选人要看肿瘤生物学；全美麻疹确诊5182例；五种长寿干预在小鼠身上的共同代谢分子是麦角硫因（小鼠阶段）。",
-     "audio": "content/longevity/2026-11-06/audio.mp3",
-     "page": "content/longevity/2026-11-06/index.md",
-     "duration_sec": 106,
-     "duration": "1:46",
-     "video_url": "https://www.youtube.com/watch?v=nY1lVOqlSOg",
+     "theme": "本期：FDA加速批准Rybrevant Faspro治化疗免疫后进展的头颈鳞癌，102人有效率42%、仍需确证试验；FDA宣布苜蓿芽苗暴发结束、77人感染；1068人横断面研究显示全血NAD不随健康衰老下降、不能证明补充剂有用。",
+     "audio": "content/longevity/2026-11-09/audio.mp3",
+     "page": "content/longevity/2026-11-09/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=6qUe9pTjetw",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=nY1lVOqlSOg"
+      "youtube": "https://www.youtube.com/watch?v=6qUe9pTjetw"
      }
     },
     {
@@ -9706,19 +9770,19 @@
      }
     },
     {
-     "date": "2026-11-05",
-     "title": "长寿前沿日报｜11月5日：儿童失眠药，拿到突破性疗法认定",
+     "date": "2026-11-06",
+     "title": "长寿前沿日报｜11月6日：高龄乳腺癌，先看肿瘤不只看年龄",
      "scripture": "",
-     "theme": "本期：FDA授予达瑞雷生突破性疗法认定治儿童青少年失眠，认定不是批准；助听器随机试验主要结局未达标；奥洛他定仿制滴眼液获最终批准。",
-     "audio": "content/longevity/2026-11-05/audio.mp3",
-     "page": "content/longevity/2026-11-05/index.md",
-     "duration_sec": 117,
-     "duration": "1:57",
-     "video_url": "https://www.youtube.com/watch?v=nYx6xQ-YLh4",
+     "theme": "本期：JAMA Network Open荟萃分析显示高龄乳腺癌先用内分泌治疗生存不劣于先手术、选人要看肿瘤生物学；全美麻疹确诊5182例；五种长寿干预在小鼠身上的共同代谢分子是麦角硫因（小鼠阶段）。",
+     "audio": "content/longevity/2026-11-06/audio.mp3",
+     "page": "content/longevity/2026-11-06/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
+     "video_url": "https://www.youtube.com/watch?v=nY1lVOqlSOg",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=nYx6xQ-YLh4"
+      "youtube": "https://www.youtube.com/watch?v=nY1lVOqlSOg"
      }
     },
     {
@@ -9738,19 +9802,19 @@
      }
     },
     {
-     "date": "2026-11-04",
-     "title": "长寿前沿日报｜11月4日：白血病药维奈克拉，有了仿制版",
+     "date": "2026-11-05",
+     "title": "长寿前沿日报｜11月5日：儿童失眠药，拿到突破性疗法认定",
      "scripture": "",
-     "theme": "本期：FDA最终批准维奈克拉片仿制药，10、50、100毫克三规格、与原研药治疗等效；体能研究随访7年综合最高组死亡风险低61%，观察性、不等于因果；维生素E测的是血液水平、不是补剂证据。",
-     "audio": "content/longevity/2026-11-04/audio.mp3",
-     "page": "content/longevity/2026-11-04/index.md",
-     "duration_sec": 115,
-     "duration": "1:55",
-     "video_url": "https://www.youtube.com/watch?v=joCcPrtD-ek",
+     "theme": "本期：FDA授予达瑞雷生突破性疗法认定治儿童青少年失眠，认定不是批准；助听器随机试验主要结局未达标；奥洛他定仿制滴眼液获最终批准。",
+     "audio": "content/longevity/2026-11-05/audio.mp3",
+     "page": "content/longevity/2026-11-05/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=nYx6xQ-YLh4",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=joCcPrtD-ek"
+      "youtube": "https://www.youtube.com/watch?v=nYx6xQ-YLh4"
      }
     },
     {
@@ -9770,19 +9834,19 @@
      }
     },
     {
-     "date": "2026-11-03",
-     "title": "长寿前沿日报｜11月3日：脑龄跑太快，死亡风险跟着升",
+     "date": "2026-11-04",
+     "title": "长寿前沿日报｜11月4日：白血病药维奈克拉，有了仿制版",
      "scripture": "",
-     "theme": "这里是《长寿前沿日报》——目标是活到150岁，所以我每天替你读论文。今天是2026年11月3日。头条：脑龄跑得太快，死亡风险跟着升。",
-     "audio": "content/longevity/2026-11-03/audio.mp3",
-     "page": "content/longevity/2026-11-03/index.md",
-     "duration_sec": 106,
-     "duration": "1:46",
-     "video_url": "",
+     "theme": "本期：FDA最终批准维奈克拉片仿制药，10、50、100毫克三规格、与原研药治疗等效；体能研究随访7年综合最高组死亡风险低61%，观察性、不等于因果；维生素E测的是血液水平、不是补剂证据。",
+     "audio": "content/longevity/2026-11-04/audio.mp3",
+     "page": "content/longevity/2026-11-04/index.md",
+     "duration_sec": 115,
+     "duration": "1:55",
+     "video_url": "https://www.youtube.com/watch?v=joCcPrtD-ek",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": ""
+      "youtube": "https://www.youtube.com/watch?v=joCcPrtD-ek"
      }
     },
     {
@@ -9802,14 +9866,14 @@
      }
     },
     {
-     "date": "2026-11-02",
-     "title": "长寿前沿日报｜11月2日：一年两针防艾滋病毒，仿制药获初步批准",
+     "date": "2026-11-03",
+     "title": "长寿前沿日报｜11月3日：脑龄跑太快，死亡风险跟着升",
      "scripture": "",
-     "theme": "这里是《长寿前沿日报》——目标是活到150岁，所以我每天替你读论文。今天是2026年11月2日。头条：一年两针防艾滋病毒，仿制药获初步批准。",
-     "audio": "content/longevity/2026-11-02/audio.mp3",
-     "page": "content/longevity/2026-11-02/index.md",
-     "duration_sec": 93,
-     "duration": "1:33",
+     "theme": "这里是《长寿前沿日报》——目标是活到150岁，所以我每天替你读论文。今天是2026年11月3日。头条：脑龄跑得太快，死亡风险跟着升。",
+     "audio": "content/longevity/2026-11-03/audio.mp3",
+     "page": "content/longevity/2026-11-03/index.md",
+     "duration_sec": 106,
+     "duration": "1:46",
      "video_url": "",
      "links": {
       "spotify": "",
@@ -9834,19 +9898,19 @@
      }
     },
     {
-     "date": "2026-10-30",
-     "title": "长寿前沿日报｜10月30日：关节炎新选择，一款银屑病药扩大用途",
+     "date": "2026-11-02",
+     "title": "长寿前沿日报｜11月2日：一年两针防艾滋病毒，仿制药获初步批准",
      "scripture": "",
-     "theme": "本期：Sun Pharma 10月30日宣布，FDA批准ILUMYA（tildrakizumab-asmn）扩大用途，用于成人活动性银屑病关节炎；依据两项52周三期试验（合计超过800名患者），24周主要终点达标，企业公告未公布具体应答百分",
-     "audio": "content/longevity/2026-10-30/audio.mp3",
-     "page": "content/longevity/2026-10-30/index.md",
-     "duration_sec": 108,
-     "duration": "1:48",
-     "video_url": "https://www.youtube.com/watch?v=QUwOXrSXRu4",
+     "theme": "这里是《长寿前沿日报》——目标是活到150岁，所以我每天替你读论文。今天是2026年11月2日。头条：一年两针防艾滋病毒，仿制药获初步批准。",
+     "audio": "content/longevity/2026-11-02/audio.mp3",
+     "page": "content/longevity/2026-11-02/index.md",
+     "duration_sec": 93,
+     "duration": "1:33",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=QUwOXrSXRu4"
+      "youtube": ""
      }
     },
     {
@@ -9866,19 +9930,19 @@
      }
     },
     {
-     "date": "2026-10-29",
-     "title": "长寿前沿日报｜10月29日：治动脉出血的水凝胶，获批扩大用途",
+     "date": "2026-10-30",
+     "title": "长寿前沿日报｜10月30日：关节炎新选择，一款银屑病药扩大用途",
      "scripture": "",
-     "theme": "本期：Instylla 10月29日宣布，FDA批准Embrace水凝胶栓塞系统扩大用途，用于直径不超过6毫米的外周动脉出血；依据HALT前瞻性多中心试验（130名患者、22家中心），30天内无重大不良事件100%、临床成功90%。Orex",
-     "audio": "content/longevity/2026-10-29/audio.mp3",
-     "page": "content/longevity/2026-10-29/index.md",
-     "duration_sec": 102,
-     "duration": "1:42",
-     "video_url": "https://www.youtube.com/watch?v=Z6C9xbEtu3U",
+     "theme": "本期：Sun Pharma 10月30日宣布，FDA批准ILUMYA（tildrakizumab-asmn）扩大用途，用于成人活动性银屑病关节炎；依据两项52周三期试验（合计超过800名患者），24周主要终点达标，企业公告未公布具体应答百分",
+     "audio": "content/longevity/2026-10-30/audio.mp3",
+     "page": "content/longevity/2026-10-30/index.md",
+     "duration_sec": 108,
+     "duration": "1:48",
+     "video_url": "https://www.youtube.com/watch?v=QUwOXrSXRu4",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=Z6C9xbEtu3U"
+      "youtube": "https://www.youtube.com/watch?v=QUwOXrSXRu4"
      }
     },
     {
@@ -9898,19 +9962,19 @@
      }
     },
     {
-     "date": "2026-10-28",
-     "title": "长寿前沿日报｜10月28日：一人一药的基因编辑，有了申报新路",
+     "date": "2026-10-29",
+     "title": "长寿前沿日报｜10月29日：治动脉出血的水凝胶，获批扩大用途",
      "scripture": "",
-     "theme": "本期：美国卫生与公众服务部10月27日宣布，FDA发布个性化基因组编辑产品指南草案：一份申请可容纳多个患者特异性变异，变异落在预设边界内、实验室检测达标时可补进同一申请而不必再做新临床试验；这只是草案，正征求30天意见，不是批准某款疗法。哥",
-     "audio": "content/longevity/2026-10-28/audio.mp3",
-     "page": "content/longevity/2026-10-28/index.md",
-     "duration_sec": 115,
-     "duration": "1:55",
-     "video_url": "https://www.youtube.com/watch?v=pryiRtqN3ac",
+     "theme": "本期：Instylla 10月29日宣布，FDA批准Embrace水凝胶栓塞系统扩大用途，用于直径不超过6毫米的外周动脉出血；依据HALT前瞻性多中心试验（130名患者、22家中心），30天内无重大不良事件100%、临床成功90%。Orex",
+     "audio": "content/longevity/2026-10-29/audio.mp3",
+     "page": "content/longevity/2026-10-29/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=Z6C9xbEtu3U",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=pryiRtqN3ac"
+      "youtube": "https://www.youtube.com/watch?v=Z6C9xbEtu3U"
      }
     },
     {
@@ -9930,19 +9994,19 @@
      }
     },
     {
-     "date": "2026-10-27",
-     "title": "长寿前沿日报｜10月27日：治黄斑变性的眼药，有了平价版",
+     "date": "2026-10-28",
+     "title": "长寿前沿日报｜10月28日：一人一药的基因编辑，有了申报新路",
      "scripture": "",
-     "theme": "本期：企业公告宣布FDA批准雷珠单抗生物类似药Lucamzi，用于湿性年龄相关性黄斑变性等视网膜疾病（582人3期研究显示与原研药疗效等效、安全性可比，计划2027年在美国上市）；JAMA Network Open队列研究（4067人，观察",
-     "audio": "content/longevity/2026-10-27/audio.mp3",
-     "page": "content/longevity/2026-10-27/index.md",
-     "duration_sec": 111,
-     "duration": "1:51",
-     "video_url": "https://www.youtube.com/watch?v=b5thrsbDGmY",
+     "theme": "本期：美国卫生与公众服务部10月27日宣布，FDA发布个性化基因组编辑产品指南草案：一份申请可容纳多个患者特异性变异，变异落在预设边界内、实验室检测达标时可补进同一申请而不必再做新临床试验；这只是草案，正征求30天意见，不是批准某款疗法。哥",
+     "audio": "content/longevity/2026-10-28/audio.mp3",
+     "page": "content/longevity/2026-10-28/index.md",
+     "duration_sec": 115,
+     "duration": "1:55",
+     "video_url": "https://www.youtube.com/watch?v=pryiRtqN3ac",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=b5thrsbDGmY"
+      "youtube": "https://www.youtube.com/watch?v=pryiRtqN3ac"
      }
     },
     {
@@ -9962,19 +10026,19 @@
      }
     },
     {
-     "date": "2026-10-26",
-     "title": "长寿前沿日报｜10月26日：前列腺癌联合疗法，获批用在更早阶段",
+     "date": "2026-10-27",
+     "title": "长寿前沿日报｜10月27日：治黄斑变性的眼药，有了平价版",
      "scripture": "",
-     "theme": "本期：FDA 批准他拉唑帕利联合恩扎卢胺，用于带同源重组修复基因突变的转移性前列腺癌成人患者（须先以获批检测查出突变），适用阶段较此前前移（监管机构一手）。",
-     "audio": "content/longevity/2026-10-26/audio.mp3",
-     "page": "content/longevity/2026-10-26/index.md",
-     "duration_sec": 121,
-     "duration": "2:01",
-     "video_url": "https://www.youtube.com/watch?v=WrdSKWmbHh0",
+     "theme": "本期：企业公告宣布FDA批准雷珠单抗生物类似药Lucamzi，用于湿性年龄相关性黄斑变性等视网膜疾病（582人3期研究显示与原研药疗效等效、安全性可比，计划2027年在美国上市）；JAMA Network Open队列研究（4067人，观察",
+     "audio": "content/longevity/2026-10-27/audio.mp3",
+     "page": "content/longevity/2026-10-27/index.md",
+     "duration_sec": 111,
+     "duration": "1:51",
+     "video_url": "https://www.youtube.com/watch?v=b5thrsbDGmY",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=WrdSKWmbHh0"
+      "youtube": "https://www.youtube.com/watch?v=b5thrsbDGmY"
      }
     },
     {
@@ -9994,19 +10058,19 @@
      }
     },
     {
-     "date": "2026-10-23",
-     "title": "长寿前沿日报｜10月23日：胰岛素一周打一针，十岁孩子也能用了",
+     "date": "2026-10-26",
+     "title": "长寿前沿日报｜10月26日：前列腺癌联合疗法，获批用在更早阶段",
      "scripture": "",
-     "theme": "本期：诺和诺德宣布，FDA 批准依柯胰岛素（Awiqli）用于 10 岁及以上 2 型糖尿病儿童——首个获批用于儿童的一周一次基础胰岛素（企业公告口径）。",
-     "audio": "content/longevity/2026-10-23/audio.mp3",
-     "page": "content/longevity/2026-10-23/index.md",
-     "duration_sec": 117,
-     "duration": "1:57",
-     "video_url": "https://www.youtube.com/watch?v=nmwrkkOtg-c",
+     "theme": "本期：FDA 批准他拉唑帕利联合恩扎卢胺，用于带同源重组修复基因突变的转移性前列腺癌成人患者（须先以获批检测查出突变），适用阶段较此前前移（监管机构一手）。",
+     "audio": "content/longevity/2026-10-26/audio.mp3",
+     "page": "content/longevity/2026-10-26/index.md",
+     "duration_sec": 121,
+     "duration": "2:01",
+     "video_url": "https://www.youtube.com/watch?v=WrdSKWmbHh0",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=nmwrkkOtg-c"
+      "youtube": "https://www.youtube.com/watch?v=WrdSKWmbHh0"
      }
     },
     {
@@ -10026,19 +10090,19 @@
      }
     },
     {
-     "date": "2026-10-22",
-     "title": "长寿前沿日报｜10月22日：不开胸修三尖瓣，FDA批了新器械",
+     "date": "2026-10-23",
+     "title": "长寿前沿日报｜10月23日：胰岛素一周打一针，十岁孩子也能用了",
      "scripture": "",
-     "theme": "本期：FDA 批准 PASCAL Precision 系统经导管修复重度三尖瓣反流，适用于用药后仍有症状、开胸风险中等或更高的患者（Edwards 企业公告）。",
-     "audio": "content/longevity/2026-10-22/audio.mp3",
-     "page": "content/longevity/2026-10-22/index.md",
-     "duration_sec": 120,
-     "duration": "2:00",
-     "video_url": "",
+     "theme": "本期：诺和诺德宣布，FDA 批准依柯胰岛素（Awiqli）用于 10 岁及以上 2 型糖尿病儿童——首个获批用于儿童的一周一次基础胰岛素（企业公告口径）。",
+     "audio": "content/longevity/2026-10-23/audio.mp3",
+     "page": "content/longevity/2026-10-23/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=nmwrkkOtg-c",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": ""
+      "youtube": "https://www.youtube.com/watch?v=nmwrkkOtg-c"
      }
     },
     {
@@ -10058,14 +10122,14 @@
      }
     },
     {
-     "date": "2026-10-21",
-     "title": "长寿前沿日报｜10月21日：罕见病预防药有了不用吞的颗粒剂",
+     "date": "2026-10-22",
+     "title": "长寿前沿日报｜10月22日：不开胸修三尖瓣，FDA批了新器械",
      "scripture": "",
-     "theme": "本期：FDA 批准奥拉迪约（berotralstat）150 毫克颗粒剂补充新药申请，用于 12 岁及以上遗传性血管性水肿患者预防发作（BioCryst 企业公告）。",
-     "audio": "content/longevity/2026-10-21/audio.mp3",
-     "page": "content/longevity/2026-10-21/index.md",
-     "duration_sec": 124,
-     "duration": "2:04",
+     "theme": "本期：FDA 批准 PASCAL Precision 系统经导管修复重度三尖瓣反流，适用于用药后仍有症状、开胸风险中等或更高的患者（Edwards 企业公告）。",
+     "audio": "content/longevity/2026-10-22/audio.mp3",
+     "page": "content/longevity/2026-10-22/index.md",
+     "duration_sec": 120,
+     "duration": "2:00",
      "video_url": "",
      "links": {
       "spotify": "",
@@ -10090,14 +10154,14 @@
      }
     },
     {
-     "date": "2026-10-20",
-     "title": "长寿前沿日报｜10月20日：FDA加速批准直肠癌药多塔利单抗",
+     "date": "2026-10-21",
+     "title": "长寿前沿日报｜10月21日：罕见病预防药有了不用吞的颗粒剂",
      "scripture": "",
-     "theme": "本期：FDA 10月19日加速批准多塔利单抗用于 MSI-H/dMMR 局部晚期直肠癌成人患者（企业与 FDA 公告口径）。",
-     "audio": "content/longevity/2026-10-20/audio.mp3",
-     "page": "content/longevity/2026-10-20/index.md",
-     "duration_sec": 129,
-     "duration": "2:09",
+     "theme": "本期：FDA 批准奥拉迪约（berotralstat）150 毫克颗粒剂补充新药申请，用于 12 岁及以上遗传性血管性水肿患者预防发作（BioCryst 企业公告）。",
+     "audio": "content/longevity/2026-10-21/audio.mp3",
+     "page": "content/longevity/2026-10-21/index.md",
+     "duration_sec": 124,
+     "duration": "2:04",
      "video_url": "",
      "links": {
       "spotify": "",
@@ -10114,6 +10178,22 @@
      "page": "content/longevity/2026-10-20-pm/index.md",
      "duration_sec": 106,
      "duration": "1:46",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-10-20",
+     "title": "长寿前沿日报｜10月20日：FDA加速批准直肠癌药多塔利单抗",
+     "scripture": "",
+     "theme": "本期：FDA 10月19日加速批准多塔利单抗用于 MSI-H/dMMR 局部晚期直肠癌成人患者（企业与 FDA 公告口径）。",
+     "audio": "content/longevity/2026-10-20/audio.mp3",
+     "page": "content/longevity/2026-10-20/index.md",
+     "duration_sec": 129,
+     "duration": "2:09",
      "video_url": "",
      "links": {
       "spotify": "",
@@ -10154,7 +10234,7 @@
      }
     }
    ],
-   "count": 110,
+   "count": 115,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
