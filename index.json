@@ -4892,6 +4892,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-28",
+     "title": "美股盘后小结 12月28日：三大指数小幅收跌，半导体设备与稀土逆势走强",
+     "scripture": "",
+     "theme": "美股盘后小结 12月28日：三大指数小幅收跌，半导体设备与稀土逆势走强",
+     "audio": "content/stocks-pm/2026-12-28/audio.mp3",
+     "page": "content/stocks-pm/2026-12-28/index.md",
+     "duration_sec": 112,
+     "duration": "1:52",
+     "video_url": "https://www.youtube.com/watch?v=LSEcphLwQx0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=LSEcphLwQx0"
+     }
+    },
+    {
      "date": "2026-12-24",
      "title": "美股盘后小结 12月24日：三大指数全线收涨，道指创12月9日以来最高收盘",
      "scripture": "",
@@ -5788,7 +5804,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
