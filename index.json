@@ -13905,6 +13905,16 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "第12篇：倒掉一年的工钱，浪费吗",
+     "scripture": "约翰福音 12:1-19",
+     "theme": "约翰福音第十二章：马利亚把一瓶贵得离谱的香膏一次全倒在耶稣脚上，饭桌上当场有人算账说浪费；第二天耶稣骑着小驴进耶路撒冷，满城的人挥着棕树枝喊他作王。两种热闹底下是同一个问题：耶稣这个人，到底值多少。",
+     "audio": "content/audiobook-john/2026-12-29-ch12/audio.mp3",
+     "page": "content/audiobook-john/2026-12-29-ch12/index.md",
+     "duration_sec": 1018,
+     "duration": "16:57"
+    },
+    {
      "date": "2026-12-28",
      "title": "第11篇：祂来晚了四天吗",
      "scripture": "约翰福音 11:1-44",
@@ -14015,7 +14025,7 @@
      "duration": "16:02"
     }
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "yishixianfeng",
