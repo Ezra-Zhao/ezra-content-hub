@@ -8110,6 +8110,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-30",
+     "title": "长寿前沿日报｜12月30日：九项指标拉满预计多活十年，但只是相关",
+     "scripture": "",
+     "theme": "本期：LC9九项关键指标前瞻队列（7,763人、100,231人年，最高组复发风险比0.62，50岁预期寿命差约10年为模型推算、观察性不等于因果）；出院后在家时间7项风险评分（35.8%偏短、区分度0.71）；中国10,299人追踪显示慢病、抑郁与跌倒链。",
+     "audio": "content/longevity/2026-12-30/audio.mp3",
+     "page": "content/longevity/2026-12-30/index.md",
+     "duration_sec": 133,
+     "duration": "2:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-29",
      "title": "长寿前沿日报｜12月29日：GLP-1类药与头颈癌风险更低相关，但只是相关",
      "scripture": "",
@@ -9982,7 +9998,7 @@
      }
     }
    ],
-   "count": 117,
+   "count": 118,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
