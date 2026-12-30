@@ -4892,6 +4892,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "美股盘后小结 12月29日：连跌第二日芯片领跌，莫德纳领涨网安走强",
+     "scripture": "",
+     "theme": "美股盘后小结 12月29日：连跌第二日芯片领跌，莫德纳领涨网安走强",
+     "audio": "content/stocks-pm/2026-12-29/audio.mp3",
+     "page": "content/stocks-pm/2026-12-29/index.md",
+     "duration_sec": 110,
+     "duration": "1:50",
+     "video_url": "https://www.youtube.com/watch?v=xPPbBUyULDc",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=xPPbBUyULDc"
+     }
+    },
+    {
      "date": "2026-12-28",
      "title": "美股盘后小结 12月28日：三大指数小幅收跌，半导体设备与稀土逆势走强",
      "scripture": "",
@@ -5804,7 +5820,7 @@
      }
     }
    ],
-   "count": 57,
+   "count": 58,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
