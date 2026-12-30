@@ -6936,6 +6936,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "美国百指日报·晚间速报｜12月29日：三大指数连跌第二日纳指领跌，房价双指数分化",
+     "scripture": "",
+     "theme": "> 三大指数连跌第二日，纳指跌0.61%领跌、费城半导体跌1.94%，年末交投清淡；今日发布的10月房价双指数分化：凯斯席勒20城同比+2.4%合预期，FHFA环比意外下跌0.6%。",
+     "audio": "content/fred-pm/2026-12-29/audio.mp3",
+     "page": "content/fred-pm/2026-12-29/index.md",
+     "duration_sec": 120,
+     "duration": "2:00",
+     "video_url": "https://www.youtube.com/watch?v=QAifZEup4TY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=QAifZEup4TY"
+     }
+    },
+    {
      "date": "2026-12-28",
      "title": "美国百指日报·晚间速报｜12月28日：圣诞后首日齐跌纳指领跌，贸易逆差扩大到达拉斯转负",
      "scripture": "",
@@ -8056,7 +8072,7 @@
      }
     }
    ],
-   "count": 70,
+   "count": 71,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
