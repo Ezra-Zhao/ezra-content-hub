@@ -7,7 +7,7 @@
     <language>en</language>
     <description>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 21:55:44 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:14:30 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>Daily Devotion: a morning edition for when you wake, a midday edition to pause and be renewed, and a bedtime edition for the night — meditation and prayer on the day's Scripture passage. Hosted by Guangyi Zhao. Keywords: daily devotion, Bible reading, prayer, morning devotion, midday devotion, bedtime devotion. All shows and transcripts: https://ezra-zhao.github.io/ezra-content-hub/ Also from this family: Daily Devotion in Chinese, Spanish, Vietnamese and Hindi.</itunes:summary>
     <itunes:keywords>daily devotion,bible reading,prayer,scripture,morning devotion,bedtime devotion,christian faith,meditation</itunes:keywords>
@@ -22,8 +22,32 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] Carried in His Arms | Isaiah 40:11: He will gather the lambs in his arm</title>
+      <description>He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom — rest tonight in the Shepherd&#x27;s arms. Scripture: Isaiah 40:11 (WEB)</description>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-en-2026-12-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-30/audio.mp3" length="1793325" type="audio/mpeg"/>
+      <itunes:duration>1:52</itunes:duration>
+    </item>
+    <item>
+      <title>[NOON] Do All in His Name | Colossians 3:17: Whatever you do, in word or in deed</title>
+      <description>Whatever you do, in word or in deed, do all in the name of the Lord Jesus — put the afternoon&#x27;s words and work back under His name, with thanks. Scripture: Colossians 3:17 (WEB)</description>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-noon-en-2026-12-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-30/audio.mp3" length="1971117" type="audio/mpeg"/>
+      <itunes:duration>2:03</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] Renewed Strength | Isaiah 40:28-31: those who wait for Yahweh will renew their strength</title>
+      <description>Haven&#x27;t you known? Haven&#x27;t you heard? The everlasting God, Yahweh, doesn&#x27;t faint and isn&#x27;t weary — those who wait for Him renew their strength. Scripture: Isaiah 40:28-31 (WEB)</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-en-2026-12-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-30/audio.mp3" length="2509101" type="audio/mpeg"/>
+      <itunes:duration>2:37</itunes:duration>
+    </item>
+    <item>
       <title>[PM] Rest for the Weary | Matthew 11:28-29: Come to me, all you who labor</title>
-      <description>Come to me, all you who labor and are heavily burdened, and I will give you rest — lay the year's burdens down tonight and rest in Him. Scripture: Matthew 11:28-29 (WEB)</description>
+      <description>Come to me, all you who labor and are heavily burdened, and I will give you rest — lay the year&#x27;s burdens down tonight and rest in Him. Scripture: Matthew 11:28-29 (WEB)</description>
       <pubDate>Tue, 29 Dec 2026 21:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-pm-en-2026-12-29</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-en/2026-12-29/audio.mp3" length="1996845" type="audio/mpeg"/>
@@ -55,7 +79,7 @@
     </item>
     <item>
       <title>[NOON] Trust in the LORD | Proverbs 3:5-6: Trust in Yahweh with all your heart</title>
-      <description>Trust in Yahweh with all your heart, and don't lean on your own understanding — at midday, set the weight of the week on the right foundation. Scripture: Proverbs 3:5-6 (WEB)</description>
+      <description>Trust in Yahweh with all your heart, and don&#x27;t lean on your own understanding — at midday, set the weight of the week on the right foundation. Scripture: Proverbs 3:5-6 (WEB)</description>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-en-2026-12-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon-en/2026-12-28/audio.mp3" length="2341293" type="audio/mpeg"/>
@@ -63,7 +87,7 @@
     </item>
     <item>
       <title>[AM] Be Strong and Courageous | Joshua 1:9: Be strong and courageous</title>
-      <description>Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go — courage for the first workday of the new week. Scripture: Joshua 1:9 (WEB)</description>
+      <description>Be strong and courageous. Don&#x27;t be afraid. Don&#x27;t be dismayed, for Yahweh your God is with you wherever you go — courage for the first workday of the new week. Scripture: Joshua 1:9 (WEB)</description>
       <pubDate>Mon, 28 Dec 2026 07:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-am-en-2026-12-28</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-28/audio.mp3" length="2295213" type="audio/mpeg"/>
@@ -87,7 +111,7 @@
     </item>
     <item>
       <title>[AM] The Heavens Declare | Psalm 19:1: The heavens declare the glory of God</title>
-      <description>The heavens declare the glory of God. The expanse shows his handiwork — on the Lord's Day morning, lift your head and hear creation preach. Scripture: Psalm 19:1 (WEB)</description>
+      <description>The heavens declare the glory of God. The expanse shows his handiwork — on the Lord&#x27;s Day morning, lift your head and hear creation preach. Scripture: Psalm 19:1 (WEB)</description>
       <pubDate>Sun, 27 Dec 2026 07:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-am-en-2026-12-27</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-en/2026-12-27/audio.mp3" length="2022573" type="audio/mpeg"/>
