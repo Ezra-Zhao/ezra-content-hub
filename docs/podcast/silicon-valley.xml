@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 18:03:27 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:15:48 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Tech News"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月29日：隐藏检查后续，开发商道歉给出干净版本</title>
+      <description>日间版主打的隐藏检查今天有后续：开发商发正式说明、工程师公开道歉，并给出能去掉那段代码的干净版本号；官方漏洞目录今日再增4条，修复期限是2027年1月1日。</description>
+      <pubDate>Tue, 29 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-29-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-29-pm/audio.mp3" length="1668537" type="audio/mpeg"/>
+      <itunes:duration>1:44</itunes:duration>
+    </item>
     <item>
       <title>硅谷科技日报·晚间版｜12月28日：对手的编程智能体，亚马逊托管上线</title>
       <description>亚马逊今天把对手家的编程智能体框架托管上线，预览期不另收服务费；官方漏洞目录今天新增三条，联邦整改期限就在12月31日，节后先打补丁。</description>

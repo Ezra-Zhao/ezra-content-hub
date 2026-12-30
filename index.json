@@ -9924,6 +9924,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "硅谷科技日报·晚间版｜12月29日：隐藏检查后续，开发商道歉给出干净版本",
+     "scripture": "",
+     "theme": "日间版主打的隐藏检查今天有后续：开发商发正式说明、工程师公开道歉，并给出能去掉那段代码的干净版本号；官方漏洞目录今日再增4条，修复期限是2027年1月1日。",
+     "audio": "content/silicon-valley/2026-12-29-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-29-pm/index.md",
+     "duration_sec": 104,
+     "duration": "1:44",
+     "video_url": "https://www.youtube.com/watch?v=6iLPRUOz3EM",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=6iLPRUOz3EM"
+     }
+    },
+    {
      "date": "2026-12-28",
      "title": "硅谷科技日报｜12月28日：576台芯片服务器涉违规转运，新加坡起诉",
      "scripture": "",
@@ -11844,7 +11860,7 @@
      }
     }
    ],
-   "count": 120,
+   "count": 121,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
