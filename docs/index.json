@@ -3991,6 +3991,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-29",
+     "title": "新闻矩阵｜12月29日晚间版：安理会三小时无果古巴转战联大，俄乌明起交换七百战俘迎新年停火，美股连跌两日纳指失守两万五",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月29日晚间版：安理会三小时无果古巴转战联大，俄乌明起交换七百战俘迎新年停火，美股连跌两日纳指失守两万五",
+     "audio": "content/news-pm/2026-12-29/audio.mp3",
+     "page": "content/news-pm/2026-12-29/index.md",
+     "duration_sec": 266,
+     "duration": "4:26",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-28",
      "title": "新闻矩阵｜12月28日晚间版：美国空袭哈瓦那港古巴进入全面战备，乌克兰首次用国产弹道导弹打击俄境目标，美股圣诞后首日小幅收跌",
      "scripture": "",
@@ -4854,7 +4870,7 @@
      }
     }
    ],
-   "count": 54,
+   "count": 55,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4891,6 +4907,38 @@
    "desc": "晚间股市播报：美股盘后小结，三大指数、板块与个股要点。",
    "category": "财经",
    "episodes": [
+    {
+     "date": "2026-12-29",
+     "title": "美股盘后小结 12月29日：连跌第二日芯片领跌，莫德纳领涨网安走强",
+     "scripture": "",
+     "theme": "美股盘后小结 12月29日：连跌第二日芯片领跌，莫德纳领涨网安走强",
+     "audio": "content/stocks-pm/2026-12-29/audio.mp3",
+     "page": "content/stocks-pm/2026-12-29/index.md",
+     "duration_sec": 0,
+     "duration": "",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "title": "美股盘后小结 12月28日：三大指数小幅收跌，半导体设备与稀土逆势走强",
+     "scripture": "",
+     "theme": "美股盘后小结 12月28日：三大指数小幅收跌，半导体设备与稀土逆势走强",
+     "audio": "content/stocks-pm/2026-12-28/audio.mp3",
+     "page": "content/stocks-pm/2026-12-28/index.md",
+     "duration_sec": 0,
+     "duration": "",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-24",
      "title": "美股盘后小结 12月24日：三大指数全线收涨，道指创12月9日以来最高收盘",
@@ -5788,7 +5836,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 58,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -8030,6 +8078,22 @@
      }
     },
     {
+     "date": "2026-12-29",
+     "title": "长寿前沿日报·晚间版｜12月29日：在线记忆训练，让老人活动参与更好",
+     "scripture": "",
+     "theme": "本期：主打新增——《神经心理康复》随机试验202名60至90岁、自觉记忆变差但认知正常的老人，训练组8个在线模块加练习册，主分析132人，活动参与、记忆影响、应对与常态感更好，无伤害报告。快讯新增：《国际运动营养学会杂志》18项研究荟萃分析，身体活跃成人中乳清蛋白对体重、脂肪量、去脂体重均不优于其他蛋白来源。轮换位新增：《美国国家科学院院刊》果蝇实验、未到人体，肠道干细胞随衰老迁移过度活跃、失去方向，再生变差，只是机制线索。三条均为当日新增，不重复日间版。",
+     "audio": "content/longevity/2026-12-29-pm/audio.mp3",
+     "page": "content/longevity/2026-12-29-pm/index.md",
+     "duration_sec": 110,
+     "duration": "1:50",
+     "video_url": "https://www.youtube.com/watch?v=dh9FKKPHjQo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=dh9FKKPHjQo"
+     }
+    },
+    {
      "date": "2026-12-28",
      "title": "长寿前沿日报｜12月28日：阿尔茨海默风险基因伤的是星形胶质细胞的脂代谢",
      "scripture": "",
@@ -9870,7 +9934,7 @@
      }
     }
    ],
-   "count": 116,
+   "count": 117,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -9891,6 +9955,54 @@
    "desc": "硅谷科技动态速报：AI 与科技公司最新进展。",
    "category": "科技",
    "episodes": [
+    {
+     "date": "2026-12-30",
+     "title": "硅谷科技日报｜12月30日：一张员工凭证，摸走了双子星两款模型的代码",
+     "scripture": "",
+     "theme": "谷歌确认攻击者用员工凭证漏洞进入独立云端测试环境、复制两款双子星模型代码，未见模型篡改与客户数据被访问；CISA在野利用漏洞目录12月29日新增4条、修复期限2027年1月1日；甲骨文近160亿美元融资买自研芯片。",
+     "audio": "content/silicon-valley/2026-12-30/audio.mp3",
+     "page": "content/silicon-valley/2026-12-30/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=AoS6vFYVMMg",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=AoS6vFYVMMg"
+     }
+    },
+    {
+     "date": "2026-12-29",
+     "title": "硅谷科技日报｜12月29日：藏在桌面版里的隐藏检查，曝光后撤了",
+     "scripture": "",
+     "theme": "Claude桌面版里的隐藏设备检查12月15—27日运行、覆盖不到一成账号，只收设备标识不碰聊天，曝光后组件已删、数据正在销毁；CISA在野利用漏洞目录12月28日新增3条、修复期限12月31日。",
+     "audio": "content/silicon-valley/2026-12-29/audio.mp3",
+     "page": "content/silicon-valley/2026-12-29/index.md",
+     "duration_sec": 120,
+     "duration": "2:00",
+     "video_url": "https://www.youtube.com/watch?v=8xU-QCYyXI0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=8xU-QCYyXI0"
+     }
+    },
+    {
+     "date": "2026-12-29",
+     "title": "硅谷科技日报·晚间版｜12月29日：隐藏检查后续，开发商道歉给出干净版本",
+     "scripture": "",
+     "theme": "日间版主打的隐藏检查今天有后续：开发商发正式说明、工程师公开道歉，并给出能去掉那段代码的干净版本号；官方漏洞目录今日再增4条，修复期限是2027年1月1日。",
+     "audio": "content/silicon-valley/2026-12-29-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-29-pm/index.md",
+     "duration_sec": 104,
+     "duration": "1:44",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-28",
      "title": "硅谷科技日报｜12月28日：576台芯片服务器涉违规转运，新加坡起诉",
@@ -11812,7 +11924,7 @@
      }
     }
    ],
-   "count": 120,
+   "count": 123,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
@@ -13140,7 +13252,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 45,
+   "count": 46,
    "related": [
     "news-am",
     "news-pm",
@@ -13151,6 +13263,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2026-12-29",
+     "title": "《弹古论今》12月29日｜二十三具棺材与一本医书：美国麻疹创数十年最重，对照建安大疫与张仲景写《伤寒论》",
+     "scripture": "",
+     "theme": "美国麻疹数十年最重、23 死，对照建安大疫与张仲景宗族之账：有解法的病为何还能死人。开工无到期对账，四条新预判登记。",
+     "audio": "content/history-rhymes/2026-12-29/audio.mp3",
+     "page": "content/history-rhymes/2026-12-29/index.md",
+     "duration_sec": 772,
+     "duration": "12:52",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-28",
      "title": "《弹古论今》12月28日｜凌晨的炸弹落在哈瓦那：美军空袭古巴，对照唐太宗征高句丽与房玄龄「无此三条」",
