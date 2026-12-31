@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 11:56:49 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:57:05 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[AM] 내가 온 것은 양으로 생명을 얻게 하고 | 요한복음 10:10: 더 풍성히 얻게 하려는 것이라</title>
+      <description>내가 온 것은 양으로 생명을 얻게 하고 더 풍성히 얻게 하려는 것이라, 빼앗는 도둑이 아니라 생명을 주시는 목자를 따라 올해의 마지막 하루를 걸으십시오. 성경: 요한복음 10:10 (개역개정)</description>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-ko-2026-12-31</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am-ko/2026-12-31/audio.mp3" length="4337180" type="audio/mpeg"/>
+      <itunes:duration>9:02</itunes:duration>
+    </item>
     <item>
       <title>[PM] 그는 목자 같이 양 떼를 먹이시며 | 이사야 40:11: 어린 양을 그 팔로 모아 품에 안으시며</title>
       <description>그는 목자 같이 양 떼를 먹이시며 어린 양을 그 팔로 모아 품에 안으시며, 걷지 못하는 마음을 그 품에 맡기고 오늘 밤 평안히 쉬십시오. 성경: 이사야 40:11 (개역개정)</description>
