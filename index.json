@@ -4924,6 +4924,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-30",
+     "title": "美股盘后小结 12月30日：道指跌破五万点，网安股逆势暴涨一成",
+     "scripture": "",
+     "theme": "美股盘后小结 12月30日：道指跌破五万点，网安股逆势暴涨一成",
+     "audio": "content/stocks-pm/2026-12-30/audio.mp3",
+     "page": "content/stocks-pm/2026-12-30/index.md",
+     "duration_sec": 97,
+     "duration": "1:37",
+     "video_url": "https://www.youtube.com/watch?v=celhoW7z3KY",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=celhoW7z3KY"
+     }
+    },
+    {
      "date": "2026-12-29",
      "title": "美股盘后小结 12月29日：连跌第二日芯片领跌，莫德纳领涨网安走强",
      "scripture": "",
@@ -5852,7 +5868,7 @@
      }
     }
    ],
-   "count": 58,
+   "count": 59,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
