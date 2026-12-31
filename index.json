@@ -3987,7 +3987,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4006,6 +4006,22 @@
    "desc": "每日 21 点综合新闻播报：当日要闻收官与次日日程。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-30",
+     "title": "新闻矩阵｜12月30日晚间版：俄乌新年停火生效首日各换三百五十人，道指三连跌失守五万点",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月30日晚间版：俄乌新年停火生效首日各换三百五十人，道指三连跌失守五万点",
+     "audio": "content/news-pm/2026-12-30/audio.mp3",
+     "page": "content/news-pm/2026-12-30/index.md",
+     "duration_sec": 272,
+     "duration": "4:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-29",
      "title": "新闻矩阵｜12月29日晚间版：安理会三小时无果古巴转战联大，俄乌明起交换七百战俘迎新年停火，美股连跌两日纳指失守两万五",
@@ -4886,7 +4902,7 @@
      }
     }
    ],
-   "count": 55,
+   "count": 56,
    "related": [
     "fred-am",
     "fred-pm",
@@ -10068,6 +10084,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2026-12-31",
+     "title": "硅谷科技日报｜12月31日：谷歌代码刚被偷，第二家实验室也被摸了门",
+     "scripture": "",
+     "theme": "Anthropic确认在谷歌Gemini代码失窃前后也遭未成功的入侵尝试，未发现源代码、客户数据或模型权重受影响；CISA在野利用漏洞目录12月30日新增8条、含9.1分终端安全控制台认证绕过，修复期限2027年1月2日；SK hynix约70亿美元向ASML购买芯片制造设备扩产。",
+     "audio": "content/silicon-valley/2026-12-31/audio.mp3",
+     "page": "content/silicon-valley/2026-12-31/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=R7lz_WPgnyI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=R7lz_WPgnyI"
+     }
+    },
+    {
      "date": "2026-12-30",
      "title": "硅谷科技日报｜12月30日：一张员工凭证，摸走了双子星两款模型的代码",
      "scripture": "",
@@ -12052,7 +12084,7 @@
      }
     }
    ],
-   "count": 124,
+   "count": 125,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
