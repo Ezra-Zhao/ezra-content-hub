@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 20:21:15 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:05:33 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>取当日美国头条，从中国与世界历史中找对应事件，讲清两边的前因后果再作评论。主讲 Guangyi Zhao。关键词：历史类比、时事评论、科技史、人物命运。全部节目：https://ezrazhao.com/ 同组节目：新闻矩阵、硅谷科技日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,14 @@
       <itunes:category text="Politics"/>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>《弹古论今》2026-12-30｜一把符调十万兵，一条算法锁全网：NSA点名P-256脆弱，对照杜虎符与信陵君窃符救赵｜12月30日</title>
+      <description>国家安全局 2026-12-30 公开点名脆弱加密算法：椭圆曲线算法族、核心 P-256（锁着无数网站流量）、已弃用 DSA 与非标准配对类曲线，要求各机构尽快弃用换新；谷歌/Mozilla 12 月初已先行弃用，官员称此举非威胁升级、是给资源不足机构的路线图——对照战国秦杜虎符（长 9.5 厘米、错金铭文「五十人以上必会君符乃敢行之、燔燧事虽毋会符行也」）与前 257 年信陵君窃符救赵（晋鄙合符疑之、朱亥四十斤铁椎、选兵八万、秦军解去）：验证系统的信任押在「不可伪造」上，假设一倒，安全取决于换锁速度。开工无到期未对账预判（下一批验证日 2027-01-01；12-29 美联储纪要预判只报信号、12-31 正式对账），四条新预判按方法 v2 登记。</description>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 -0700</pubDate>
+      <guid isPermaLink="false">history-rhymes-2026-12-30</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/history-rhymes/2026-12-30/audio.mp3" length="8083348" type="audio/mpeg"/>
+      <itunes:duration>16:50</itunes:duration>
+    </item>
     <item>
       <title>《弹古论今》2026-12-29｜二十三具棺材与一本医书：美国麻疹创数十年最重，对照建安大疫与张仲景写《伤寒论》｜12月29日</title>
       <description>美国麻疹创数十年来最重：CDC 截至 12-28 全国 9,934 例确认、23 死；纽约州 511 例、55 例住院、2 死，塞尼卡县 194 例占全州近四成——对照东汉建安大疫：张仲景《伤寒杂病论》序自述宗族二百余口不到十年死亡三分之二、伤寒十居其七，因而撰书十六卷；建安二十二年（217）大疫，曹丕《与吴质书》记徐干、陈琳、应玚、刘桢一时俱逝。开工无到期未对账预判（下一批验证日 2027-01-01），四条新预判按方法 v2 登记。</description>
