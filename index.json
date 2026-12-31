@@ -3075,6 +3075,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-31",
+     "title": "新闻矩阵｜12月31日早间版：俄乌停火首夜无空袭今日再换三百五十人，伊朗称七艘油轮霍尔木兹触雷，美股三连跌道指失守五万",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月31日早间版：俄乌停火首夜无空袭今日再换三百五十人，伊朗称七艘油轮霍尔木兹触雷，美股三连跌道指失守五万",
+     "audio": "content/news-am/2026-12-31/audio.mp3",
+     "page": "content/news-am/2026-12-31/index.md",
+     "duration_sec": 355,
+     "duration": "5:55",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-30",
      "title": "新闻矩阵｜12月30日早间版：安理会交锋美为古巴空袭辩护，俄弹袭基辅迎今晚新年停火，美股连跌纳指失守两万五",
      "scripture": "",
@@ -3987,7 +4003,7 @@
      }
     }
    ],
-   "count": 57,
+   "count": 58,
    "related": [
     "fred-am",
     "fred-pm",
@@ -14465,8 +14481,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 61,
+   "count": 62,
    "items": [
+    {
+     "date": "2026-12-31",
+     "title": "雨还要再下2到4英寸，跨年夜的车全免费——今晚出门别硬开车",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2026-12-31-flood-watch-nye-free-rides.md",
+     "page": "articles/baylocal/2026-12-31-flood-watch-nye-free-rides.html"
+    },
     {
      "date": "2026-12-30",
      "title": "5到8英寸的雨还没下完，洪水观察直接拉到1月2日凌晨",
