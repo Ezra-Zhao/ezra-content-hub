@@ -10037,6 +10037,22 @@
    "episodes": [
     {
      "date": "2026-12-30",
+     "title": "硅谷科技日报·晚间版｜12月30日：代码被偷之后，谷歌母公司把事件报给了证监会",
+     "scripture": "",
+     "theme": "日间版主打的谷歌双子星代码被盗事件今天有后续：母公司Alphabet向美国SEC提交重大网络安全事件披露、FBI介入调查，股价一度跌近2%；官方漏洞目录今日再增8条，最高9.3分，多数修复期限是2027年1月2日。",
+     "audio": "content/silicon-valley/2026-12-30-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-30-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=rsHOJ2ctT_U",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=rsHOJ2ctT_U"
+     }
+    },
+    {
+     "date": "2026-12-30",
      "title": "硅谷科技日报｜12月30日：一张员工凭证，摸走了双子星两款模型的代码",
      "scripture": "",
      "theme": "谷歌确认攻击者用员工凭证漏洞进入独立云端测试环境、复制两款双子星模型代码，未见模型篡改与客户数据被访问；CISA在野利用漏洞目录12月29日新增4条、修复期限2027年1月1日；甲骨文近160亿美元融资买自研芯片。",
@@ -12004,7 +12020,7 @@
      }
     }
    ],
-   "count": 123,
+   "count": 124,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
