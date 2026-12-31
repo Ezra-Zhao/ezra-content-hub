@@ -3987,7 +3987,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4006,6 +4006,22 @@
    "desc": "每日 21 点综合新闻播报：当日要闻收官与次日日程。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-30",
+     "title": "新闻矩阵｜12月30日晚间版：俄乌新年停火生效首日各换三百五十人，道指三连跌失守五万点",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月30日晚间版：俄乌新年停火生效首日各换三百五十人，道指三连跌失守五万点",
+     "audio": "content/news-pm/2026-12-30/audio.mp3",
+     "page": "content/news-pm/2026-12-30/index.md",
+     "duration_sec": 272,
+     "duration": "4:32",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-29",
      "title": "新闻矩阵｜12月29日晚间版：安理会三小时无果古巴转战联大，俄乌明起交换七百战俘迎新年停火，美股连跌两日纳指失守两万五",
@@ -4886,7 +4902,7 @@
      }
     }
    ],
-   "count": 55,
+   "count": 56,
    "related": [
     "fred-am",
     "fred-pm",
