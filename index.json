@@ -4930,13 +4930,13 @@
      "theme": "美股盘后小结 12月30日：道指跌破五万点，网安股逆势暴涨一成",
      "audio": "content/stocks-pm/2026-12-30/audio.mp3",
      "page": "content/stocks-pm/2026-12-30/index.md",
-     "duration_sec": 97,
-     "duration": "1:37",
-     "video_url": "https://www.youtube.com/watch?v=celhoW7z3KY",
+     "duration_sec": 0,
+     "duration": "",
+     "video_url": "",
      "links": {
       "spotify": "",
       "x": "",
-      "youtube": "https://www.youtube.com/watch?v=celhoW7z3KY"
+      "youtube": ""
      }
     },
     {
@@ -6968,6 +6968,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-30",
+     "title": "美国百指日报·晚间速报｜12月30日：道指跌破五万点纪要却说还要加息，三连跌年末承压",
+     "scripture": "",
+     "theme": "> 道指跌破五万点收49962.51、连跌第三日，美联储12月会议纪要却显示几乎所有与会者认为后续进一步加息可能合适、通胀进展已经停滞。",
+     "audio": "content/fred-pm/2026-12-30/audio.mp3",
+     "page": "content/fred-pm/2026-12-30/index.md",
+     "duration_sec": 123,
+     "duration": "2:03",
+     "video_url": "https://www.youtube.com/watch?v=pS5H7mf80YE",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=pS5H7mf80YE"
+     }
+    },
+    {
      "date": "2026-12-29",
      "title": "美国百指日报·晚间速报｜12月29日：三大指数连跌第二日纳指领跌，房价双指数分化",
      "scripture": "",
@@ -8104,7 +8120,7 @@
      }
     }
    ],
-   "count": 71,
+   "count": 72,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8139,6 +8155,22 @@
       "spotify": "",
       "x": "",
       "youtube": ""
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "title": "长寿前沿日报·晚间版｜12月30日：一针号称管五年，五年后过半膝盖还是撑不住",
+     "scripture": "",
+     "theme": "本期：主打新增——《膝关节手术、运动创伤与关节镜杂志》双盲随机试验98只膝盖，一侧骨髓浓缩液、一侧透明质酸，平均随访约5年，失败率53.1%对63.3%、各6只膝盖置换，差别不显著。快讯新增：《临床老年病学杂志》横断面分析1505名帕金森病患者，活动越多、睡得越久抑郁症状越少，吸烟者更多，不等于因果。轮换位谨慎看待：《外科与医学激光》血管内激光光疗先导试验21名高血压患者、单次治疗，无显著组间获益。三条均为当日下午新增，不重复日间版。",
+     "audio": "content/longevity/2026-12-30-pm/audio.mp3",
+     "page": "content/longevity/2026-12-30-pm/index.md",
+     "duration_sec": 118,
+     "duration": "1:58",
+     "video_url": "https://www.youtube.com/watch?v=jl88gAWV6g8",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=jl88gAWV6g8"
      }
     },
     {
@@ -10012,25 +10044,9 @@
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=sEBKeomPybQ"
      }
-    },
-    {
-     "date": "2026-12-30",
-     "title": "长寿前沿日报·晚间版｜12月30日：一针号称管五年，五年后过半膝盖还是撑不住",
-     "scripture": "",
-     "theme": "本期：主打新增——《膝关节手术、运动创伤与关节镜杂志》双盲随机试验98只膝盖，一侧骨髓浓缩液、一侧透明质酸，平均随访约5年，失败率53.1%对63.3%、各6只膝盖置换，差别不显著。快讯新增：《临床老年病学杂志》横断面分析1505名帕金森病患者，活动越多、睡得越久抑郁症状越少，吸烟者更多，不等于因果。轮换位谨慎看待：《外科与医学激光》血管内激光光疗先导试验21名高血压患者、单次治疗，无显著组间获益。三条均为当日下午新增，不重复日间版。",
-     "audio": "content/longevity/2026-12-30-pm/audio.mp3",
-     "page": "content/longevity/2026-12-30-pm/index.md",
-     "duration_sec": 118,
-     "duration": "1:58",
-     "video_url": "https://www.youtube.com/watch?v=jl88gAWV6g8",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=jl88gAWV6g8"
-     }
     }
    ],
-   "count": 118,
+   "count": 119,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -10053,22 +10069,6 @@
    "episodes": [
     {
      "date": "2026-12-30",
-     "title": "硅谷科技日报·晚间版｜12月30日：代码被偷之后，谷歌母公司把事件报给了证监会",
-     "scripture": "",
-     "theme": "日间版主打的谷歌双子星代码被盗事件今天有后续：母公司Alphabet向美国SEC提交重大网络安全事件披露、FBI介入调查，股价一度跌近2%；官方漏洞目录今日再增8条，最高9.3分，多数修复期限是2027年1月2日。",
-     "audio": "content/silicon-valley/2026-12-30-pm/audio.mp3",
-     "page": "content/silicon-valley/2026-12-30-pm/index.md",
-     "duration_sec": 102,
-     "duration": "1:42",
-     "video_url": "https://www.youtube.com/watch?v=rsHOJ2ctT_U",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": "https://www.youtube.com/watch?v=rsHOJ2ctT_U"
-     }
-    },
-    {
-     "date": "2026-12-30",
      "title": "硅谷科技日报｜12月30日：一张员工凭证，摸走了双子星两款模型的代码",
      "scripture": "",
      "theme": "谷歌确认攻击者用员工凭证漏洞进入独立云端测试环境、复制两款双子星模型代码，未见模型篡改与客户数据被访问；CISA在野利用漏洞目录12月29日新增4条、修复期限2027年1月1日；甲骨文近160亿美元融资买自研芯片。",
@@ -10081,6 +10081,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=AoS6vFYVMMg"
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "title": "硅谷科技日报·晚间版｜12月30日：代码被偷之后，谷歌母公司把事件报给了证监会",
+     "scripture": "",
+     "theme": "日间版主打的谷歌双子星代码被盗事件今天有后续：母公司Alphabet向美国SEC提交重大网络安全事件披露、FBI介入调查，股价一度跌近2%；官方漏洞目录今日再增8条，最高9.3分，多数修复期限是2027年1月2日。",
+     "audio": "content/silicon-valley/2026-12-30-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-30-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=rsHOJ2ctT_U",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=rsHOJ2ctT_U"
      }
     },
     {
