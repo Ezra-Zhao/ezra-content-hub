@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 07:05:46 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:20:12 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>硅谷与全球科技动态速报：AI、科技公司与产业进展。主讲 Guangyi Zhao。关键词：硅谷、科技新闻、人工智能、科技公司。全部节目：https://ezrazhao.com/ 同组节目：美国百指日报、长寿前沿日报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -28,6 +28,14 @@
       <guid isPermaLink="false">silicon-valley-2027-01-01</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2027-01-01/audio.mp3" length="1000612" type="audio/mpeg"/>
       <itunes:duration>2:05</itunes:duration>
+    </item>
+    <item>
+      <title>硅谷科技日报·晚间版｜12月31日：157亿美元借出去，只为买一家公司的芯片</title>
+      <description>据报道，Broadcom同意借给Oracle最高157亿美元，专门购买OpenAI自研的Jalapeño推理芯片、再租回给OpenAI使用；Anthropic对Opus 5.6的API数据保留30天、零保留协议客户也在内；CISA在野利用漏洞目录更新到2026.12.31版共1883条，新增HaloPSA漏洞、联邦机构须在2027年1月3日前修复。</description>
+      <pubDate>Thu, 31 Dec 2026 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">silicon-valley-2026-12-31-pm</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/silicon-valley/2026-12-31-pm/audio.mp3" length="816501" type="audio/mpeg"/>
+      <itunes:duration>1:42</itunes:duration>
     </item>
     <item>
       <title>硅谷科技日报｜12月31日：谷歌代码刚被偷，第二家实验室也被摸了门</title>
