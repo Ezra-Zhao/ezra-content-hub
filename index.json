@@ -10148,6 +10148,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2027-01-01",
+     "title": "硅谷科技日报｜1月1日：新年第一天，谷歌把模型价格翻了一倍",
+     "scripture": "",
+     "theme": "谷歌Gemini轻量版模型优惠价到期、标准价1月1日起翻倍（输入0.75→1.50美元、输出3.75→7.50美元，每百万词元）；CISA在野利用漏洞目录12月31日新增1条9.8分服务台软件认证绕过，修复期限2027年1月3日；多州人工智能新规同日生效。",
+     "audio": "content/silicon-valley/2027-01-01/audio.mp3",
+     "page": "content/silicon-valley/2027-01-01/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=MhG7MZkEZlI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=MhG7MZkEZlI"
+     }
+    },
+    {
      "date": "2026-12-31",
      "title": "硅谷科技日报｜12月31日：谷歌代码刚被偷，第二家实验室也被摸了门",
      "scripture": "",
