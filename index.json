@@ -5938,6 +5938,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2027-01-01",
+     "title": "《美国百指日报》2027-01-01｜逆回购一夜跳增3612.67%冲到222.76亿美元，四连跌却给2026收了官",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2027-01-01｜逆回购一夜跳增3612.67%冲到222.76亿美元，四连跌却给2026收了官",
+     "audio": "content/fred-am/2027-01-01/audio.mp3",
+     "page": "content/fred-am/2027-01-01/index.md",
+     "duration_sec": 350,
+     "duration": "5:50",
+     "video_url": "https://www.youtube.com/watch?v=orVjGCXbtC0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=orVjGCXbtC0"
+     }
+    },
+    {
      "date": "2026-12-31",
      "title": "《美国百指日报》2026-12-31｜初请18.8万守住57年最低，黑客却搅浑了这份就业数据",
      "scripture": "",
@@ -7010,7 +7026,7 @@
      }
     }
    ],
-   "count": 67,
+   "count": 68,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7035,7 +7051,7 @@
      "date": "2026-12-31",
      "title": "美国百指日报·晚间速报｜12月31日：四连跌收官，十年期美债收益率升至5.21%",
      "scripture": "",
-     "theme": "> 四连跌收官、十年期国债收益率跳升至5.21%，全年标普仍涨6.14%。",
+     "theme": "> 四连跌收官、十年期国债收益率跳升至5.21%，全年标普仍涨6.14%。（2027-01-01更正：原题作「2026年最贵的一根利率」，经美国财政部官方数据核实不成立——2026年10年期收益率最高为10月5日的5.31%，10月2日为5.28%，均高于12月31日的5.21%。）",
      "audio": "content/fred-pm/2026-12-31/audio.mp3",
      "page": "content/fred-pm/2026-12-31/index.md",
      "duration_sec": 128,
@@ -10212,6 +10228,22 @@
      }
     },
     {
+     "date": "2026-12-31",
+     "title": "硅谷科技日报·晚间版｜12月31日：157亿美元借出去，只为买一家公司的芯片",
+     "scripture": "",
+     "theme": "据报道，Broadcom同意借给Oracle最高157亿美元，专门购买OpenAI自研的Jalapeño推理芯片、再租回给OpenAI使用；Anthropic对Opus 5.6的API数据保留30天、零保留协议客户也在内；CISA在野利用漏洞目录更新到2026.12.31版共1883条，新增HaloPSA漏洞、联邦机构须在2027年1月3日前修复。",
+     "audio": "content/silicon-valley/2026-12-31-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-31-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=L_1Bnhgsuxk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=L_1Bnhgsuxk"
+     }
+    },
+    {
      "date": "2026-12-30",
      "title": "硅谷科技日报｜12月30日：一张员工凭证，摸走了双子星两款模型的代码",
      "scripture": "",
@@ -12196,7 +12228,7 @@
      }
     }
    ],
-   "count": 125,
+   "count": 127,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"

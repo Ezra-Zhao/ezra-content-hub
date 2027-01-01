@@ -3060,644 +3060,8 @@
    "slot": "讲书",
    "desc": "讲书节目：五大领域轮值选书，十几分钟讲清一本书的主线与取舍。",
    "category": "读书",
-   "episodes": [
-    {
-     "date": "2026-12-02",
-     "title": "同样的东西凭什么贵五倍｜《个人MBA》价值要装进十二种形态里卖",
-     "theme": "乔希·考夫曼《The Personal MBA》（《个人MBA》）解读续集：价值造出来还不够，得装进别人愿意付钱的形态里——本集讲清产品、服务、订阅、租赁、代理、保险等十二种价值形态的组合玩法，以及感知价值、打包拆包、原型与最小可售版本为什么决定一门小生意卖得贵不贵、转得快不快。",
-     "audio": "content/jiangshu/ep004/audio.mp3",
-     "page": "content/jiangshu/ep004/index.md",
-     "duration_sec": 264,
-     "duration": "4:24"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "普通人怎么挣钱｜《个人MBA》创业失败多半不是不努力，是市场压根不存在",
-     "theme": "乔希·考夫曼《The Personal MBA》（《个人MBA》）解读：绝大多数创业失败，根本不是技术不行，也不是不够努力，而是这个市场压根不存在。本集讲清价值创造这一步——先确认有人真的需要、愿意付钱，再谈自己能卖什么；并预告下一集的十二种价值形态。",
-     "audio": "content/jiangshu/ep001/audio.mp3",
-     "page": "content/jiangshu/ep001/index.md",
-     "duration_sec": 536,
-     "duration": "8:56"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "把复杂讲清楚｜《Transformer》拆掉行李箱，AI 为什么突然能读懂长文章",
-     "theme": "2017 年之前的人工智能靠「传话」读文章：把读到的内容压缩塞进固定大小的行李箱，文章一长，最先塞进去的就被挤没了。Transformer 把行李箱拆了——每个词直接回头看原文。本集用自写演示代码的实测数字讲清注意力机制与四块积木（注意力层、前馈层、归一化、残差连接），以及朴素的「猜下一个词」如何猜出推理的样子。",
-     "audio": "content/jiangshu/ep002/audio.mp3",
-     "page": "content/jiangshu/ep002/index.md",
-     "duration_sec": 317,
-     "duration": "5:17"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "钱从哪里来｜《国富论》工资高低不看谁更富，看哪里长得快",
-     "theme": "亚当·斯密《国富论》第一卷第八章「论劳动工资」选读（公版经典）：两个地方，一个已经富得流油，另一个还在起步、到处缺人——打工的去哪儿工资高？斯密给的答案正好与直觉相反。本集讲清工资由增长速度而非存量财富决定，以及这条 1776 年的规律对今天选城市、选行业的启发。",
-     "audio": "content/jiangshu/ep003/audio.mp3",
-     "page": "content/jiangshu/ep003/index.md",
-     "duration_sec": 340,
-     "duration": "5:40"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Why Most Startups Fail | The Personal MBA by Josh Kaufman: the market you're chasing may not exist",
-     "theme": "Josh Kaufman's The Personal MBA: most startups don't die from weak technology or lazy founders — they die because the market they were chasing simply never existed. This episode covers step one, value creation: first make sure someone truly needs what you offer and is willing to pay, and only then think about what you can sell. Next episode: the twelve forms of value.",
-     "audio": "content/jiangshu-en/ep001/audio.mp3",
-     "page": "content/jiangshu-en/ep001/index.md",
-     "duration_sec": 554,
-     "duration": "9:14"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Why AI Suddenly Reads Long Documents | Transformer: the story starts with a suitcase",
-     "theme": "Before 2017, AI read text like a game of telephone: it compressed everything it had read into a fixed-size 'suitcase,' and in long texts the beginning got crushed out. The Transformer tore the suitcase apart — every word looks straight back at the original text. This episode explains the attention mechanism and its four building blocks — the attention layer, the feed-forward layer, normalization and residual connections — and how a simple 'guess the next word' ends up looking like reasoning.",
-     "audio": "content/jiangshu-en/ep002/audio.mp3",
-     "page": "content/jiangshu-en/ep002/index.md",
-     "duration_sec": 329,
-     "duration": "5:29"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Where Wages Are Higher — Not Where It's Richer, but Where It Grows Faster | Adam Smith, The Wealth of Nations: what decides your pay",
-     "theme": "Adam Smith, The Wealth of Nations, Book I, Chapter VIII 'Of the Wages of Labour' (a public-domain classic): two places — one already rich beyond measure, the other just starting out and short of hands everywhere. Where does a worker earn more? Smith's answer runs against intuition. This episode explains why wages are decided by the speed of growth, not the stock of wealth, and what that 1776 law tells us today about choosing a city and an industry.",
-     "audio": "content/jiangshu-en/ep003/audio.mp3",
-     "page": "content/jiangshu-en/ep003/index.md",
-     "duration_sec": 348,
-     "duration": "5:48"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por qué fracasan la mayoría de los negocios | «The Personal MBA» de Josh Kaufman: el mercado que persigues simplemente no existe",
-     "theme": "Josh Kaufman, «The Personal MBA»: la mayoría de los negocios no muere por una tecnología débil ni por fundadores perezosos, sino porque el mercado que perseguían simplemente no existía. En este episodio, el primer paso: la creación de valor — primero comprueba que alguien necesita de verdad lo que ofreces y está dispuesto a pagar, y solo después piensa en qué puedes vender tú. En el próximo episodio: las doce formas de valor.",
-     "audio": "content/jiangshu-es/ep001/audio.mp3",
-     "page": "content/jiangshu-es/ep001/index.md",
-     "duration_sec": 537,
-     "duration": "8:57"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por qué la IA de pronto lee documentos largos | Transformer: la historia empieza con una maleta",
-     "theme": "Antes de 2017, la IA leía textos como en el juego del teléfono descompuesto: comprimía todo lo leído en una «maleta» de tamaño fijo, y en los textos largos lo primero que entraba acababa expulsado. El Transformer rompió la maleta: cada palabra mira directamente al texto original. Este episodio explica el mecanismo de atención y sus cuatro piezas —capa de atención, capa feed-forward, normalización y conexiones residuales— y cómo un simple «adivina la siguiente palabra» termina pareciendo razonamiento.",
-     "audio": "content/jiangshu-es/ep002/audio.mp3",
-     "page": "content/jiangshu-es/ep002/index.md",
-     "duration_sec": 338,
-     "duration": "5:38"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Dónde se paga más: no donde hay más riqueza, sino donde se crece más rápido | «La riqueza de las naciones» de Adam Smith: qué decide tu salario",
-     "theme": "Adam Smith, «La riqueza de las naciones», libro I, capítulo VIII «De los salarios del trabajo» (clásico de dominio público): dos lugares — uno ya rico sin medida, el otro apenas empezando y con falta de manos en todas partes. ¿Dónde gana más un trabajador? La respuesta de Smith es contraria a la intuición. En este episodio: por qué el salario lo decide la velocidad del crecimiento y no la cantidad de riqueza acumulada, y qué nos dice hoy esa ley de 1776 sobre elegir ciudad e industria.",
-     "audio": "content/jiangshu-es/ep003/audio.mp3",
-     "page": "content/jiangshu-es/ep003/index.md",
-     "duration_sec": 400,
-     "duration": "6:40"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Vì sao phần lớn startup thất bại | «The Personal MBA» của Josh Kaufman: thị trường bạn theo đuổi đơn giản là không tồn tại",
-     "theme": "Josh Kaufman, «The Personal MBA»: phần lớn startup không chết vì công nghệ yếu hay người sáng lập lười biếng — chúng chết vì thị trường họ theo đuổi đơn giản là không tồn tại. Tập này nói về bước đầu tiên, tạo ra giá trị: trước hết hãy chắc chắn có người thật sự cần thứ bạn làm và sẵn lòng trả tiền, rồi mới nghĩ đến việc bạn có thể bán gì. Tập sau: mười hai hình thái của giá trị.",
-     "audio": "content/jiangshu-vi/ep001/audio.mp3",
-     "page": "content/jiangshu-vi/ep001/index.md",
-     "duration_sec": 511,
-     "duration": "8:31"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Vì sao AI bỗng đọc được tài liệu dài | Transformer: câu chuyện bắt đầu từ một chiếc vali",
-     "theme": "Trước năm 2017, AI đọc văn bản như trò tam sao thất bản: nén mọi thứ đã đọc vào một «chiếc vali» kích thước cố định, tài liệu càng dài thì phần đầu càng bị đẩy ra ngoài. Transformer đã xé bỏ chiếc vali — mỗi từ nhìn thẳng về văn bản gốc. Tập này giải thích cơ chế chú ý (attention) cùng bốn khối ghép — lớp chú ý, lớp feed-forward, chuẩn hóa và kết nối residual — và cách trò «đoán từ tiếp theo» đơn giản lại tạo ra dáng vẻ của suy luận.",
-     "audio": "content/jiangshu-vi/ep002/audio.mp3",
-     "page": "content/jiangshu-vi/ep002/index.md",
-     "duration_sec": 310,
-     "duration": "5:10"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Nơi nào trả lương cao hơn — không phải nơi giàu nhất, mà là nơi tăng trưởng nhanh nhất | «Của Cải Của Các Quốc Gia» của Adam Smith: điều gì quyết định tiền lương",
-     "theme": "Adam Smith, «Của Cải Của Các Quốc Gia», quyển I, chương VIII «Về tiền lương của lao động» (tác phẩm kinh điển thuộc phạm vi công cộng): hai nơi — một nơi đã giàu không kể xiết, nơi còn lại mới bắt đầu và đang thiếu người khắp nơi. Người lao động sẽ kiếm được nhiều hơn ở đâu? Câu trả lời của Smith ngược hẳn với trực giác. Tập này giải thích vì sao tiền lương được quyết định bởi tốc độ tăng trưởng chứ không phải lượng của cải tích lũy, và quy luật năm 1776 ấy nói gì với chúng ta hôm nay khi chọn thành phố và ngành nghề.",
-     "audio": "content/jiangshu-vi/ep003/audio.mp3",
-     "page": "content/jiangshu-vi/ep003/index.md",
-     "duration_sec": 366,
-     "duration": "6:06"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por que a maioria das startups fracassa | «The Personal MBA» de Josh Kaufman: o mercado que você persegue simplesmente não existe",
-     "theme": "Josh Kaufman, «The Personal MBA»: a maioria das startups não morre por tecnologia fraca nem por fundadores preguiçosos — morre porque o mercado que perseguiam simplesmente não existia. Neste episódio, o primeiro passo: a criação de valor — primeiro confirme que alguém realmente precisa do que você oferece e está disposto a pagar, e só depois pense no que você pode vender. No próximo episódio: as doze formas de valor.",
-     "audio": "content/jiangshu-pt/ep001/audio.mp3",
-     "page": "content/jiangshu-pt/ep001/index.md",
-     "duration_sec": 525,
-     "duration": "8:45"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Por que a IA de repente lê documentos longos | Transformer: a história começa com uma mala",
-     "theme": "Antes de 2017, a IA lia textos como no jogo do telefone sem fio: comprimia tudo o que tinha lido numa «mala» de tamanho fixo, e nos textos longos o começo acabava esmagado para fora. O Transformer despedaçou a mala: cada palavra olha diretamente para o texto original. Este episódio explica o mecanismo de atenção e seus quatro blocos — camada de atenção, camada de avanço, normalização e conexões residuais — e como um simples «adivinhe a próxima palavra» acaba parecendo raciocínio.",
-     "audio": "content/jiangshu-pt/ep002/audio.mp3",
-     "page": "content/jiangshu-pt/ep002/index.md",
-     "duration_sec": 311,
-     "duration": "5:11"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Onde se paga mais — não onde há mais riqueza, mas onde se cresce mais rápido | «A Riqueza das Nações» de Adam Smith: o que decide o seu salário",
-     "theme": "Adam Smith, «A Riqueza das Nações», livro I, capítulo VIII «Dos salários do trabalho» (clássico de domínio público): dois lugares — um já rico sem medida, o outro apenas começando e com falta de mão de obra em toda parte. Onde um trabalhador ganha mais? A resposta de Smith é contrária à intuição. Neste episódio: por que o salário é decidido pela velocidade do crescimento, e não pelo estoque de riqueza, e o que essa lei de 1776 nos diz hoje sobre escolher cidade e setor.",
-     "audio": "content/jiangshu-pt/ep003/audio.mp3",
-     "page": "content/jiangshu-pt/ep003/index.md",
-     "duration_sec": 392,
-     "duration": "6:32"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Почему стартапы терпят неудачу | «Личный MBA» Джоша Кауфмана: рынка, за которым вы гонитесь, просто не существует",
-     "theme": "Джош Кауфман, «The Personal MBA» («Личный MBA»): большинство стартапов гибнет вовсе не из-за слабой технологии и не из-за лени основателей, а потому, что рынка, за которым они гонятся, просто не существует. В этом выпуске — первый шаг, создание ценности: сначала убедитесь, что кому-то это действительно нужно и он готов платить, и только потом думайте, что именно вы можете продать. В следующем выпуске — двенадцать форм ценности.",
-     "audio": "content/jiangshu-ru/ep001/audio.mp3",
-     "page": "content/jiangshu-ru/ep001/index.md",
-     "duration_sec": 439,
-     "duration": "7:19"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Почему ИИ вдруг научился читать длинные тексты | Transformer: история, которая началась с чемодана",
-     "theme": "До 2017 года ИИ читал тексты, как в игре в испорченный телефон: сжимал всё прочитанное в «чемодан» фиксированного размера, и в длинных текстах начало вытеснялось первым. Transformer разорвал чемодан: каждое слово смотрит прямо в исходный текст. В этом выпуске — механизм внимания и его четыре блока (слой внимания, feed-forward, нормализация и остаточные связи), а также то, как простое «угадай следующее слово» начинает выглядеть как рассуждение.",
-     "audio": "content/jiangshu-ru/ep002/audio.mp3",
-     "page": "content/jiangshu-ru/ep002/index.md",
-     "duration_sec": 255,
-     "duration": "4:15"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Где платят больше — не где богаче, а где быстрее растут | «Богатство народов» Адама Смита: что определяет зарплату",
-     "theme": "Адам Смит, «Богатство народов», книга I, глава VIII «О заработной плате» (классика общественного достояния): два места — одно уже богато без меры, другое только поднимается и повсюду не хватает рук. Где работнику заплатят больше? Ответ Смита противоположен интуиции. В этом выпуске — почему зарплату определяет скорость роста, а не запас богатства, и что эта закономерность 1776 года говорит нам сегодня о выборе города и отрасли.",
-     "audio": "content/jiangshu-ru/ep003/audio.mp3",
-     "page": "content/jiangshu-ru/ep003/index.md",
-     "duration_sec": 324,
-     "duration": "5:24"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Why the Same Thing Sells for Five Times More | The Personal MBA by Josh Kaufman: value has to be packaged into one of twelve forms",
-     "book": "《The Personal MBA》Josh Kaufman",
-     "theme": "The same value sells for five times more when packaged right: twelve forms of value, perceived value, and iterate fast with prototypes and MVPs.",
-     "audio": "content/jiangshu-en/ep004/audio.mp3",
-     "page": "content/jiangshu-en/ep004/index.md",
-     "duration_sec": 488,
-     "duration": "8:08",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Por qué lo mismo se vende cinco veces más caro | «The Personal MBA» de Josh Kaufman: el valor hay que empaquetarlo en una de las doce formas",
-     "book": "《The Personal MBA》Josh Kaufman",
-     "theme": "El mismo valor se vende cinco veces más caro bien empaquetado: doce formas de valor, valor percibido e iteración rápida.",
-     "audio": "content/jiangshu-es/ep004/audio.mp3",
-     "page": "content/jiangshu-es/ep004/index.md",
-     "duration_sec": 444,
-     "duration": "7:24",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Vì sao cùng một thứ lại bán đắt gấp năm lần | «The Personal MBA» của Josh Kaufman: giá trị phải được đóng gói vào một trong mười hai hình thái",
-     "book": "《The Personal MBA》Josh Kaufman",
-     "theme": "Cùng một giá trị, đóng gói đúng cách sẽ bán đắt gấp năm lần: mười hai hình thái giá trị, giá trị cảm nhận và vòng lặp nhanh.",
-     "audio": "content/jiangshu-vi/ep004/audio.mp3",
-     "page": "content/jiangshu-vi/ep004/index.md",
-     "duration_sec": 437,
-     "duration": "7:17",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Por que a mesma coisa se vende por cinco vezes mais | «The Personal MBA» de Josh Kaufman: o valor precisa ser embalado numa das doze formas",
-     "book": "《The Personal MBA》Josh Kaufman",
-     "theme": "O mesmo valor vende por cinco vezes mais quando bem embalado: doze formas de valor, valor percebido e iteração rápida.",
-     "audio": "content/jiangshu-pt/ep004/audio.mp3",
-     "page": "content/jiangshu-pt/ep004/index.md",
-     "duration_sec": 429,
-     "duration": "7:09",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-02",
-     "title": "Почему одно и то же продаётся в пять раз дороже | «Личный MBA» Джоша Кауфмана: ценность нужно упаковать в одну из двенадцати форм",
-     "book": "《The Personal MBA》Josh Kaufman",
-     "theme": "Одна и та же ценность продаётся в пять раз дороже при правильной упаковке: двенадцать форм ценности, воспринимаемая ценность и быстрые циклы.",
-     "audio": "content/jiangshu-ru/ep004/audio.mp3",
-     "page": "content/jiangshu-ru/ep004/index.md",
-     "duration_sec": 355,
-     "duration": "5:55",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-09",
-     "title": "没有股权，睡觉时就没人替你赚钱｜《纳瓦尔宝典》：为什么靠一份工资很难走到财务自由",
-     "book": "《纳瓦尔宝典》Eric Jorgenson 编",
-     "theme": "工资是卖时间，股权是所有权：检查你的收入结构，你在优化价格，还是在积累所有权。",
-     "audio": "content/jiangshu/ep005/audio.mp3",
-     "page": "content/jiangshu/ep005/index.md",
-     "duration_sec": 349,
-     "duration": "5:49",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-09",
-     "title": "Why a Salary Alone Won't Set You Free | The Almanack of Naval Ravikant: own equity, and assets earn while you sleep",
-     "book": "《The Almanack of Naval Ravikant》ed. Eric Jorgenson",
-     "theme": "A salary sells time; equity is ownership. Check your income structure: are you optimizing your price, or accumulating ownership?",
-     "audio": "content/jiangshu-en/ep005/audio.mp3",
-     "page": "content/jiangshu-en/ep005/index.md",
-     "duration_sec": 354,
-     "duration": "5:54",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-09",
-     "title": "Por qué un sueldo solo no te hará libre | «El almanaque de Naval Ravikant»: ten participación y los activos ganan mientras duermes",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (ed.)",
-     "theme": "El salario vende tiempo; la participación es propiedad. Revisa la estructura de tus ingresos: ¿optimizas tu precio o acumulas propiedad?",
-     "audio": "content/jiangshu-es/ep005/audio.mp3",
-     "page": "content/jiangshu-es/ep005/index.md",
-     "duration_sec": 323,
-     "duration": "5:23",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-09",
-     "title": "Vì sao chỉ dựa vào lương sẽ không đưa bạn tới tự do tài chính | «Almanack của Naval Ravikant»: nắm cổ phần để tài sản kiếm tiền cả khi bạn ngủ",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (biên soạn)",
-     "theme": "Lương là bán thời gian; cổ phần là quyền sở hữu. Hãy kiểm tra cấu trúc thu nhập: bạn đang tối ưu hóa giá, hay tích lũy quyền sở hữu?",
-     "audio": "content/jiangshu-vi/ep005/audio.mp3",
-     "page": "content/jiangshu-vi/ep005/index.md",
-     "duration_sec": 302,
-     "duration": "5:02",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-09",
-     "title": "Por que só o salário não te leva à liberdade financeira | «O Almanaque de Naval Ravikant»: tenha participação e os ativos ganham enquanto você dorme",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (org.)",
-     "theme": "Salário vende tempo; participação é propriedade. Examine a estrutura da sua renda: você otimiza o seu preço ou acumula propriedade?",
-     "audio": "content/jiangshu-pt/ep005/audio.mp3",
-     "page": "content/jiangshu-pt/ep005/index.md",
-     "duration_sec": 323,
-     "duration": "5:23",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-09",
-     "title": "Почему одной зарплаты не хватит для финансовой свободы | «Альманах Наваля Равиканта»: владей долей — и активы зарабатывают, пока ты спишь",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (ed.)",
-     "theme": "Зарплата продаёт время; доля — это собственность. Проверьте структуру своего дохода: вы оптимизируете цену или накапливаете собственность?",
-     "audio": "content/jiangshu-ru/ep005/audio.mp3",
-     "page": "content/jiangshu-ru/ep005/index.md",
-     "duration_sec": 280,
-     "duration": "4:40",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-17",
-     "title": "同样干一天活，为什么有人睡着了还在赚钱｜《纳瓦尔宝典》：三种杠杆里，只有一种不用求人",
-     "book": "《纳瓦尔宝典》Eric Jorgenson 编",
-     "theme": "先别问怎么更努力，先问你站在哪种杠杆上：努力之前，先检查你的杠杆要不要过别人那一关。",
-     "audio": "content/jiangshu/ep006/audio.mp3",
-     "page": "content/jiangshu/ep006/index.md",
-     "duration_sec": 413,
-     "duration": "6:53",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Почему одни зарабатывают даже во сне | «Альманах Наваля Равиканта»: три вида рычага, и только одному не нужно разрешение",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (ed.)",
-     "theme": "Не спрашивайте, как работать усерднее; спросите, на каком рычаге вы стоите — и нужно ли ему чьё-либо разрешение.",
-     "audio": "content/jiangshu-ru/ep006/audio.mp3",
-     "page": "content/jiangshu-ru/ep006/index.md",
-     "duration_sec": 397,
-     "duration": "6:37",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Why Some People Earn While They Sleep | The Almanack of Naval Ravikant: three kinds of leverage, and only one needs no permission",
-     "book": "《The Almanack of Naval Ravikant》ed. Eric Jorgenson",
-     "theme": "Don't ask how to work harder; ask which leverage you stand on — and whether it needs anyone's permission.",
-     "audio": "content/jiangshu-en/ep006/audio.mp3",
-     "page": "content/jiangshu-en/ep006/index.md",
-     "duration_sec": 526,
-     "duration": "8:46",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Por qué algunos ganan dinero mientras duermen | «El almanaque de Naval Ravikant»: tres palancas, y solo una no necesita permiso",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (ed.)",
-     "theme": "No preguntes cómo esforzarte más; pregunta sobre qué palanca estás — y si necesita el permiso de alguien.",
-     "audio": "content/jiangshu-es/ep006/audio.mp3",
-     "page": "content/jiangshu-es/ep006/index.md",
-     "duration_sec": 516,
-     "duration": "8:36",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Vì sao có người ngủ vẫn kiếm được tiền | «Almanack của Naval Ravikant»: ba loại đòn bẩy, và chỉ một loại không cần xin phép ai",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (biên soạn)",
-     "theme": "Đừng hỏi làm sao nỗ lực hơn; hãy hỏi bạn đang đứng trên đòn bẩy nào — và nó có cần xin phép ai không.",
-     "audio": "content/jiangshu-vi/ep006/audio.mp3",
-     "page": "content/jiangshu-vi/ep006/index.md",
-     "duration_sec": 425,
-     "duration": "7:05",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Por que alguns ganham dinheiro enquanto dormem | «O Almanaque de Naval Ravikant»: três alavancas, e só uma não precisa de permissão",
-     "book": "《The Almanack of Naval Ravikant》Eric Jorgenson (org.)",
-     "theme": "Não pergunte como se esforçar mais; pergunte sobre qual alavanca você está — e se ela precisa da permissão de alguém.",
-     "audio": "content/jiangshu-pt/ep006/audio.mp3",
-     "page": "content/jiangshu-pt/ep006/index.md",
-     "duration_sec": 524,
-     "duration": "8:44",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-29",
-     "title": "谈加薪磨了半小时，钱没多多少，关系先凉了｜《谈判力》：对人要软，对问题要硬",
-     "book": "《谈判力》罗杰·费希尔、威廉·尤里",
-     "theme": "谈判谈的不是谁嗓门大，是谁把利益看得清、谁的替代方案站得住：对人要软，对问题要硬。",
-     "audio": "content/jiangshu/ep007/audio.mp3",
-     "page": "content/jiangshu/ep007/index.md",
-     "duration_sec": 324,
-     "duration": "5:24",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Half an Hour Haggling Over a Raise Bought Little Money and a Colder Relationship | Getting to Yes: soft on the people, hard on the problem",
-     "book": "《Getting to Yes》Roger Fisher and William Ury",
-     "theme": "Negotiation is not about who has the loudest voice; it is about who sees the interests clearly and whose alternative can stand up — soft on the people, hard on the problem.",
-     "audio": "content/jiangshu-en/ep007/audio.mp3",
-     "page": "content/jiangshu-en/ep007/index.md",
-     "duration_sec": 420,
-     "duration": "7:00",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Media hora regateando un aumento: poco dinero y una relación más fría | «El método Harvard de negociación»: suave con las personas, duro con el problema",
-     "book": "《Getting to Yes》Roger Fisher y William Ury",
-     "theme": "Negociar no va de quién grita más fuerte, sino de quién ve los intereses con claridad y de quién tiene una alternativa que se sostiene: suave con las personas, duro con el problema.",
-     "audio": "content/jiangshu-es/ep007/audio.mp3",
-     "page": "content/jiangshu-es/ep007/index.md",
-     "duration_sec": 420,
-     "duration": "7:00",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Nửa giờ mặc cả tăng lương: tiền chẳng được bao nhiêu, quan hệ đã lạnh trước | «Được lòng đôi bên»: mềm với con người, cứng với vấn đề",
-     "book": "《Getting to Yes》Roger Fisher và William Ury",
-     "theme": "Đàm phán không phải chuyện ai giọng to hơn, mà là ai nhìn rõ lợi ích hơn và phương án thay thế của ai đứng vững hơn: mềm với con người, cứng với vấn đề.",
-     "audio": "content/jiangshu-vi/ep007/audio.mp3",
-     "page": "content/jiangshu-vi/ep007/index.md",
-     "duration_sec": 365,
-     "duration": "6:05",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Meia hora pechinchando um aumento: pouco dinheiro e uma relação mais fria | «Como Chegar ao Sim»: suave com as pessoas, duro com o problema",
-     "book": "《Getting to Yes》Roger Fisher e William Ury",
-     "theme": "Negociar não é sobre quem tem a voz mais alta; é sobre quem enxerga os interesses com clareza e cuja alternativa se sustenta: suave com as pessoas, duro com o problema.",
-     "audio": "content/jiangshu-pt/ep007/audio.mp3",
-     "page": "content/jiangshu-pt/ep007/index.md",
-     "duration_sec": 412,
-     "duration": "6:52",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Полчаса торга о повышении: денег немного, а отношения охладели | «Переговоры без поражения»: мягко — к людям, жёстко — к проблеме",
-     "book": "《Getting to Yes》Роджер Фишер и Уильям Юри",
-     "theme": "Переговоры — это не о том, у кого голос громче, а о том, кто ясно видит интересы и чья альтернатива устоит: мягко — к людям, жёстко — к проблеме.",
-     "audio": "content/jiangshu-ru/ep007/audio.mp3",
-     "page": "content/jiangshu-ru/ep007/index.md",
-     "duration_sec": 333,
-     "duration": "5:33",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2027-01-01",
-     "title": "有些话一出口，会议室就降温｜《关键对话》：坦诚和尊重，从来不是单选题",
-     "book": "《关键对话》帕特森、格雷尼、麦克米兰、史威茨勒",
-     "theme": "坦诚和尊重从来不是一道单选题，把它当二选一的那一刻，对话就已经输了。",
-     "audio": "content/jiangshu/ep008/audio.mp3",
-     "page": "content/jiangshu/ep008/index.md",
-     "duration_sec": 306,
-     "duration": "5:06",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2027-01-01",
-     "title": "Some Conversations Turn Cold Before You Even Speak | Crucial Conversations: candor and respect are not an either-or",
-     "book": "《Crucial Conversations》Kerry Patterson, Joseph Grenny, Ron McMillan, and Al Switzler",
-     "theme": "Candor and respect were never a multiple-choice question with only one answer — the moment you treat them as either-or, the conversation has already lost.",
-     "audio": "content/jiangshu-en/ep008/audio.mp3",
-     "page": "content/jiangshu-en/ep008/index.md",
-     "duration_sec": 366,
-     "duration": "6:06",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2027-01-01",
-     "title": "Hay conversaciones que se enfrían antes de que hables | «Conversaciones cruciales»: sinceridad y respeto no son una disyuntiva",
-     "book": "《Crucial Conversations》Kerry Patterson, Joseph Grenny, Ron McMillan y Al Switzler",
-     "theme": "La sinceridad y el respeto nunca fueron una pregunta de opción única; en el momento en que los conviertes en una disyuntiva, la conversación ya ha perdido.",
-     "audio": "content/jiangshu-es/ep008/audio.mp3",
-     "page": "content/jiangshu-es/ep008/index.md",
-     "duration_sec": 354,
-     "duration": "5:54",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2027-01-01",
-     "title": "Có những cuộc đối thoại lạnh đi trước khi bạn kịp mở lời | «Đối thoại then chốt»: thẳng thắn và tôn trọng không phải chọn một trong hai",
-     "book": "《Crucial Conversations》Kerry Patterson, Joseph Grenny, Ron McMillan và Al Switzler",
-     "theme": "Thẳng thắn và tôn trọng chưa bao giờ là câu hỏi trắc nghiệm chỉ chọn một đáp án; khoảnh khắc bạn biến nó thành hoặc này hoặc kia, cuộc đối thoại đã thua.",
-     "audio": "content/jiangshu-vi/ep008/audio.mp3",
-     "page": "content/jiangshu-vi/ep008/index.md",
-     "duration_sec": 318,
-     "duration": "5:18",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2027-01-01",
-     "title": "Há conversas que esfriam antes de você falar | «Conversas Cruciais»: sinceridade e respeito não são uma disjunção",
-     "book": "《Crucial Conversations》Kerry Patterson, Joseph Grenny, Ron McMillan e Al Switzler",
-     "theme": "A sinceridade e o respeito nunca foram uma pergunta de alternativa única; no momento em que você os transforma numa disjunção, a conversa já perdeu.",
-     "audio": "content/jiangshu-pt/ep008/audio.mp3",
-     "page": "content/jiangshu-pt/ep008/index.md",
-     "duration_sec": 367,
-     "duration": "6:07",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
-    {
-     "date": "2027-01-01",
-     "title": "Есть разговоры, от которых холодеет до первого слова | «Трудные диалоги»: откровенность и уважение — не выбор «или–или»",
-     "book": "《Crucial Conversations》Керри Паттерсон, Джозеф Гренни, Рон Макмиллан и Эл Свитцлер",
-     "theme": "Откровенность и уважение никогда не были вопросом с одним вариантом ответа; в ту минуту, когда вы превращаете их в «или–или», разговор уже проигран.",
-     "audio": "content/jiangshu-ru/ep008/audio.mp3",
-     "page": "content/jiangshu-ru/ep008/index.md",
-     "duration_sec": 300,
-     "duration": "5:00",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    }
-   ],
-   "count": 48,
+   "episodes": [],
+   "count": 0,
    "related": [
     "sermons",
     "devotion-am"
@@ -3710,22 +3074,6 @@
    "desc": "每日 7 点综合新闻播报：国际、美国、财经、科技要闻一次说清。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
-    {
-     "date": "2027-01-01",
-     "title": "新闻矩阵｜1月1日早间版：俄乌停火今晚到期换俘收官逾三千四百人，伊朗再称四艘油轮霍尔木兹触雷，美股休市铜关税今日生效",
-     "scripture": "",
-     "theme": "新闻矩阵｜1月1日早间版：俄乌停火今晚到期换俘收官逾三千四百人，伊朗再称四艘油轮霍尔木兹触雷，美股休市铜关税今日生效",
-     "audio": "content/news-am/2027-01-01/audio.mp3",
-     "page": "content/news-am/2027-01-01/index.md",
-     "duration_sec": 313,
-     "duration": "5:13",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
     {
      "date": "2026-12-31",
      "title": "新闻矩阵｜12月31日早间版：俄乌停火首夜无空袭今日再换三百五十人，伊朗称七艘油轮霍尔木兹触雷，美股三连跌道指失守五万",
@@ -4655,7 +4003,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 58,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4674,22 +4022,6 @@
    "desc": "每日 21 点综合新闻播报：当日要闻收官与次日日程。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
-    {
-     "date": "2026-12-31",
-     "title": "新闻矩阵｜12月31日晚间版：第二批换俘完成两日一千四百人回家过年，美股四连跌收官油价一天涨百分之六",
-     "scripture": "",
-     "theme": "新闻矩阵｜12月31日晚间版：第二批换俘完成两日一千四百人回家过年，美股四连跌收官油价一天涨百分之六",
-     "audio": "content/news-pm/2026-12-31/audio.mp3",
-     "page": "content/news-pm/2026-12-31/index.md",
-     "duration_sec": 249,
-     "duration": "4:09",
-     "video_url": "",
-     "links": {
-      "spotify": "",
-      "x": "",
-      "youtube": ""
-     }
-    },
     {
      "date": "2026-12-30",
      "title": "新闻矩阵｜12月30日晚间版：俄乌新年停火生效首日各换三百五十人，道指三连跌失守五万点",
@@ -5586,7 +4918,7 @@
      }
     }
    ],
-   "count": 57,
+   "count": 56,
    "related": [
     "fred-am",
     "fred-pm",
@@ -5623,6 +4955,22 @@
    "desc": "晚间股市播报：美股盘后小结，三大指数、板块与个股要点。",
    "category": "财经",
    "episodes": [
+    {
+     "date": "2026-12-31",
+     "title": "美股盘后小结 12月31日：三大指数大跌超1%，铜价暴涨近一成",
+     "scripture": "",
+     "theme": "美股盘后小结 12月31日：三大指数大跌超1%，铜价暴涨近一成",
+     "audio": "content/stocks-pm/2026-12-31/audio.mp3",
+     "page": "content/stocks-pm/2026-12-31/index.md",
+     "duration_sec": 0,
+     "duration": "",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-30",
      "title": "美股盘后小结 12月30日：道指跌破五万点，网安股逆势暴涨一成",
@@ -6568,7 +5916,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 60,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
@@ -6589,6 +5937,22 @@
    "desc": "美国百指日报早版：100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2027-01-01",
+     "title": "《美国百指日报》2027-01-01｜逆回购一夜跳增3612.67%冲到222.76亿美元，四连跌却给2026收了官",
+     "scripture": "",
+     "theme": "> 《美国百指日报》2027-01-01｜逆回购一夜跳增3612.67%冲到222.76亿美元，四连跌却给2026收了官",
+     "audio": "content/fred-am/2027-01-01/audio.mp3",
+     "page": "content/fred-am/2027-01-01/index.md",
+     "duration_sec": 350,
+     "duration": "5:50",
+     "video_url": "https://www.youtube.com/watch?v=orVjGCXbtC0",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=orVjGCXbtC0"
+     }
+    },
     {
      "date": "2026-12-31",
      "title": "《美国百指日报》2026-12-31｜初请18.8万守住57年最低，黑客却搅浑了这份就业数据",
@@ -7662,7 +7026,7 @@
      }
     }
    ],
-   "count": 67,
+   "count": 68,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -7685,9 +7049,9 @@
    "episodes": [
     {
      "date": "2026-12-31",
-     "title": "美国百指日报·晚间速报｜12月31日：四连跌收官十年期冲上5.21%，2026年最贵的一根利率",
+     "title": "美国百指日报·晚间速报｜12月31日：四连跌收官，十年期美债收益率升至5.21%",
      "scripture": "",
-     "theme": "> 四连跌收官、十年期国债收益率跳升至5.21%，2026年以最贵的一根利率收尾，全年标普仍涨6.14%。",
+     "theme": "> 四连跌收官、十年期国债收益率跳升至5.21%，全年标普仍涨6.14%。（2027-01-01更正：原题作「2026年最贵的一根利率」，经美国财政部官方数据核实不成立——2026年10年期收益率最高为10月5日的5.31%，10月2日为5.28%，均高于12月31日的5.21%。）",
      "audio": "content/fred-pm/2026-12-31/audio.mp3",
      "page": "content/fred-pm/2026-12-31/index.md",
      "duration_sec": 128,
@@ -8873,6 +8237,22 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-31",
+     "title": "长寿前沿日报｜12月31日：每周一针，睡眠呼吸暂停每小时少24次——但这药还没获批",
+     "scripture": "",
+     "theme": "本期：瑞他鲁肽治疗阻塞性睡眠呼吸暂停两项三期试验（共691人，80周9毫克组呼吸暂停低通气指数比安慰剂多降每小时24.4次（无糖尿病）与14.4次（有糖尿病），体重下降约12%–22%，药尚未获批）；肠促胰素类药物减重时瘦体重约占减掉体重的12%–45%（22篇系统综述汇总，真肌肉占比仍不确定）；269名成人连续监测13个月，活动量最高组久坐更少、睡眠更规律。",
+     "audio": "content/longevity/2026-12-31/audio.mp3",
+     "page": "content/longevity/2026-12-31/index.md",
+     "duration_sec": 136,
+     "duration": "2:16",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-31",
      "title": "长寿前沿日报·晚间版｜12月31日：八十岁以后中风溶栓，近半数人三个月后能自己生活",
@@ -10794,7 +10174,7 @@
      }
     }
    ],
-   "count": 120,
+   "count": 121,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
@@ -10816,6 +10196,22 @@
    "category": "科技",
    "episodes": [
     {
+     "date": "2027-01-01",
+     "title": "硅谷科技日报｜1月1日：新年第一天，谷歌把模型价格翻了一倍",
+     "scripture": "",
+     "theme": "谷歌Gemini轻量版模型优惠价到期、标准价1月1日起翻倍（输入0.75→1.50美元、输出3.75→7.50美元，每百万词元）；CISA在野利用漏洞目录12月31日新增1条9.8分服务台软件认证绕过，修复期限2027年1月3日；多州人工智能新规同日生效。",
+     "audio": "content/silicon-valley/2027-01-01/audio.mp3",
+     "page": "content/silicon-valley/2027-01-01/index.md",
+     "duration_sec": 125,
+     "duration": "2:05",
+     "video_url": "https://www.youtube.com/watch?v=MhG7MZkEZlI",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=MhG7MZkEZlI"
+     }
+    },
+    {
      "date": "2026-12-31",
      "title": "硅谷科技日报｜12月31日：谷歌代码刚被偷，第二家实验室也被摸了门",
      "scripture": "",
@@ -10829,6 +10225,22 @@
       "spotify": "",
       "x": "",
       "youtube": "https://www.youtube.com/watch?v=R7lz_WPgnyI"
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "title": "硅谷科技日报·晚间版｜12月31日：157亿美元借出去，只为买一家公司的芯片",
+     "scripture": "",
+     "theme": "据报道，Broadcom同意借给Oracle最高157亿美元，专门购买OpenAI自研的Jalapeño推理芯片、再租回给OpenAI使用；Anthropic对Opus 5.6的API数据保留30天、零保留协议客户也在内；CISA在野利用漏洞目录更新到2026.12.31版共1883条，新增HaloPSA漏洞、联邦机构须在2027年1月3日前修复。",
+     "audio": "content/silicon-valley/2026-12-31-pm/audio.mp3",
+     "page": "content/silicon-valley/2026-12-31-pm/index.md",
+     "duration_sec": 102,
+     "duration": "1:42",
+     "video_url": "https://www.youtube.com/watch?v=L_1Bnhgsuxk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=L_1Bnhgsuxk"
      }
     },
     {
@@ -12816,7 +12228,7 @@
      }
     }
    ],
-   "count": 125,
+   "count": 127,
    "listen": {
     "pocketcasts": "https://pca.st/x7267sh2",
     "castbox": "https://castbox.fm/channel/id7461835"
