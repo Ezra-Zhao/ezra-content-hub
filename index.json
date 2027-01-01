@@ -14593,8 +14593,16 @@
    "name": "湾区本地速报",
    "desc": "圣何塞 + 硅谷湾区本地新闻：市政、交通、安全与天气、社区与学区动态，数字逐项标注来源与证据等级。",
    "category": "时效",
-   "count": 62,
+   "count": 63,
    "items": [
+    {
+     "date": "2027-01-01",
+     "title": "过桥今天起分三档：有牌9美元、没牌10美元",
+     "scripture": "",
+     "author": "Guangyi Zhao",
+     "path": "articles/baylocal/2027-01-01-bridge-tolls-three-tiers.md",
+     "page": "articles/baylocal/2027-01-01-bridge-tolls-three-tiers.html"
+    },
     {
      "date": "2026-12-31",
      "title": "雨还要再下2到4英寸，跨年夜的车全免费——今晚出门别硬开车",
