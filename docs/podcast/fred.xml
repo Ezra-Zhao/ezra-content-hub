@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 21:52:41 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:46 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天用 100 个美国关键经济指标（FRED）看异常、比变化，深耕 AI 与生物科技。早晚双版。主讲 Guangyi Zhao。关键词：美国经济、经济指标、FRED、美联储、宏观经济。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、美股盘后小结等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -22,8 +22,8 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>美国百指日报·晚间速报｜12月31日：四连跌收官十年期冲上5.21%，2026年最贵的一根利率</title>
-      <description>&gt; 四连跌收官、十年期国债收益率跳升至5.21%，2026年以最贵的一根利率收尾，全年标普仍涨6.14%。</description>
+      <title>美国百指日报·晚间速报｜12月31日：四连跌收官，十年期美债收益率升至5.21%</title>
+      <description>&gt; 四连跌收官、十年期国债收益率跳升至5.21%，全年标普仍涨6.14%。（2027-01-01更正：原题作「2026年最贵的一根利率」，经美国财政部官方数据核实不成立——2026年10年期收益率最高为10月5日的5.31%，10月2日为5.28%，均高于12月31日的5.21%。）</description>
       <pubDate>Thu, 31 Dec 2026 21:00:00 -0700</pubDate>
       <guid isPermaLink="false">fred-pm-2026-12-31</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/fred-pm/2026-12-31/audio.mp3" length="1027988" type="audio/mpeg"/>
