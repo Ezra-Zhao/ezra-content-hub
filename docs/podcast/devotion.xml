@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 01:44:08 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:47:30 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每日灵修：早间版、中午版与睡前版，围绕当日经文默想与祷告。主讲 Guangyi Zhao。关键词：每日灵修、读经、祷告、圣经、早祷、午间灵修、睡前灵修。全部节目与文字稿：https://ezrazhao.com/ 同组节目：讲道节目《瓦器分享》也在本枢纽更新。</itunes:summary>
     <itunes:keywords>每日灵修,读经,祷告,圣经,早祷,午间灵修,睡前灵修,基督教,默想</itunes:keywords>
@@ -22,12 +22,28 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>[PM] 安息｜诗篇90:14：求你使我们早早饱得你的慈爱｜睡前灵修</title>
+      <description>诗篇90:14：新年第一天的夜里，不先盘点今天做成了多少，先领受他的慈爱——饱得慈爱的人，今晚可以安然睡去，讲解与祷告均为原创。 经文：诗篇 90:14（和合本）</description>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-2027-01-01</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm/2027-01-01/audio.mp3" length="2389293" type="audio/mpeg"/>
+      <itunes:duration>2:29</itunes:duration>
+    </item>
+    <item>
       <title>[NOON] 新年午间重新得力｜诗篇90:1-2：主啊，你世世代代作我们的居所｜午间灵修</title>
       <description>诗篇90:1-2：新年第一天周五午间，先回到世世代代作我们居所的主那里，心安顿下来，再靠着他走下午的路，讲解与祷告均为原创。 经文：诗篇 90:1-2（和合本）</description>
       <pubDate>Fri, 01 Jan 2027 12:00:00 -0700</pubDate>
       <guid isPermaLink="false">devotion-noon-2027-01-01</guid>
       <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-noon/2027-01-01/audio.mp3" length="3168813" type="audio/mpeg"/>
       <itunes:duration>3:18</itunes:duration>
+    </item>
+    <item>
+      <title>[AM] 重新开始｜诗篇90:12：求你指教我们怎样数算自己的日子｜晨起读经</title>
+      <description>诗篇90:12：新年第一天先不忙着许大愿，先求神指教我们怎样数算自己的日子，好叫我们得着智慧的心——日子一天一天数，智慧一天一天得，讲解与祷告均为原创。 经文：诗篇 90:12（和合本）</description>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-am-2027-01-01</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-am/2027-01-01/audio.mp3" length="2644269" type="audio/mpeg"/>
+      <itunes:duration>2:45</itunes:duration>
     </item>
     <item>
       <title>[PM] 安息｜约翰福音10:11：我是好牧人；好牧人为羊舍命｜睡前灵修</title>
