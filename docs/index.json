@@ -7016,6 +7016,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2026-12-31",
+     "title": "美国百指日报·晚间速报｜12月31日：四连跌收官十年期冲上5.21%，2026年最贵的一根利率",
+     "scripture": "",
+     "theme": "> 四连跌收官、十年期国债收益率跳升至5.21%，2026年以最贵的一根利率收尾，全年标普仍涨6.14%。",
+     "audio": "content/fred-pm/2026-12-31/audio.mp3",
+     "page": "content/fred-pm/2026-12-31/index.md",
+     "duration_sec": 128,
+     "duration": "2:08",
+     "video_url": "https://www.youtube.com/watch?v=ccqUU906jBk",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=ccqUU906jBk"
+     }
+    },
+    {
      "date": "2026-12-30",
      "title": "美国百指日报·晚间速报｜12月30日：道指跌破五万点纪要却说还要加息，三连跌年末承压",
      "scripture": "",
@@ -8168,7 +8184,7 @@
      }
     }
    ],
-   "count": 72,
+   "count": 73,
    "listen": {
     "pocketcasts": "https://pca.st/6f0xci2e",
     "castbox": "https://castbox.fm/channel/id7461832"
@@ -8189,6 +8205,22 @@
    "desc": "长寿与健康前沿速报：每天替你读长寿与健康领域的论文与研究。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-31",
+     "title": "长寿前沿日报·晚间版｜12月31日：八十岁以后中风溶栓，近半数人三个月后能自己生活",
+     "scripture": "",
+     "theme": "本期：主打新增——《神经病学·临床实践》5项随机试验荟萃分析1328名80岁及以上急性缺血性中风患者，90天功能独立47.5%对39.9%，出血3.2%对3.0%、死亡19.5%对20.8%差别不显著。快讯新增：《临床肥胖》停用肠促胰素类药物后心血管反弹双重差分分析，890对890配对，观察性不等于因果。轮换位新增：《预防医学报告》台湾118名65岁以上门诊老人队列，11人升至中高强度，1年后生活质量评分多涨8.62分。三条均为当日下午新增，不重复日间版。",
+     "audio": "content/longevity/2026-12-31-pm/audio.mp3",
+     "page": "content/longevity/2026-12-31-pm/index.md",
+     "duration_sec": 117,
+     "duration": "1:57",
+     "video_url": "https://www.youtube.com/watch?v=Oa3zuPnfUYo",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": "https://www.youtube.com/watch?v=Oa3zuPnfUYo"
+     }
+    },
     {
      "date": "2026-12-30",
      "title": "长寿前沿日报｜12月30日：九项指标拉满预计多活十年，但只是相关",
@@ -10094,7 +10126,7 @@
      }
     }
    ],
-   "count": 119,
+   "count": 120,
    "listen": {
     "pocketcasts": "https://pca.st/6j7eccp9",
     "castbox": "https://castbox.fm/channel/id7461840"
