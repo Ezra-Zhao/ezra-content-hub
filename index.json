@@ -4956,6 +4956,22 @@
    "category": "财经",
    "episodes": [
     {
+     "date": "2026-12-31",
+     "title": "美股盘后小结 12月31日：三大指数大跌超1%，铜价暴涨近一成",
+     "scripture": "",
+     "theme": "美股盘后小结 12月31日：三大指数大跌超1%，铜价暴涨近一成",
+     "audio": "content/stocks-pm/2026-12-31/audio.mp3",
+     "page": "content/stocks-pm/2026-12-31/index.md",
+     "duration_sec": 0,
+     "duration": "",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-30",
      "title": "美股盘后小结 12月30日：道指跌破五万点，网安股逆势暴涨一成",
      "scripture": "",
@@ -5900,7 +5916,7 @@
      }
     }
    ],
-   "count": 59,
+   "count": 60,
    "listen": {
     "pocketcasts": "https://pca.st/hjlsxiw2",
     "castbox": "https://castbox.fm/channel/id7461849"
