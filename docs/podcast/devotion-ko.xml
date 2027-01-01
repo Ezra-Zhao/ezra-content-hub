@@ -7,7 +7,7 @@
     <language>ko</language>
     <description>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 12:14:26 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:17:53 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>매일 묵상: 아침에 일어나서 듣는 아침판, 점심에 잠시 쉬어 가는 점심판, 잠자리에 들기 전의 취침판 — 그날의 성경 말씀으로 묵상하고 기도합니다. 진행: Guangyi Zhao. 키워드: 매일 묵상, 성경 읽기, 기도, 아침 묵상, 저녁 묵상. 모든 프로그램과 원고: https://ezra-zhao.github.io/ezra-content-hub/ 같은 프로그램의 중국어, 영어, 스페인어, 베트남어, 힌디어판도 있습니다.</itunes:summary>
     <itunes:keywords>매일 묵상,성경 읽기,기도,성경,아침 묵상,저녁 묵상,기독교 신앙,묵상</itunes:keywords>
@@ -21,6 +21,14 @@
     </itunes:category>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>[PM] 아침에 주의 인자하심이 우리를 만족하게 하사 | 시편 90:14: 우리를 일생 동안 즐겁고 기쁘게 하소서</title>
+      <description>아침에 주의 인자하심이 우리를 만족하게 하사, 오늘의 성과가 아니라 인자하심으로 만족하며 새해 첫날 밤 평안히 잠드십시오. 성경: 시편 90:14 (개역개정)</description>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 -0700</pubDate>
+      <guid isPermaLink="false">devotion-pm-ko-2027-01-01</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/devotion-pm-ko/2027-01-01/audio.mp3" length="3111097" type="audio/mpeg"/>
+      <itunes:duration>6:29</itunes:duration>
+    </item>
     <item>
       <title>[NOON] 주여 주는 대대에 우리의 거처가 되셨나이다 | 시편 90:1-2: 영원부터 영원까지 주는 하나님이시니이다</title>
       <description>주여 주는 대대에 우리의 거처가 되셨나이다, 주소는 바뀌어도 거처이신 하나님은 바뀌지 않으니 그분 안에서 새해 첫날 오후를 다시 시작하십시오. 성경: 시편 90:1-2 (개역개정)</description>
