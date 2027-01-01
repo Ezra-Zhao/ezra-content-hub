@@ -7,7 +7,7 @@
     <language>zh-cn</language>
     <description>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</description>
     <copyright>© 2026 Guangyi Zhao</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 11:14:36 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:48:42 -0700</lastBuildDate>
     <itunes:author>Guangyi Zhao</itunes:author>
     <itunes:summary>每天替你读长寿与健康领域的前沿论文与研究。主讲 Guangyi Zhao。关键词：长寿、健康、抗衰老、前沿研究、论文解读。全部节目：https://ezrazhao.com/ 同组节目：硅谷科技日报、移民政策速报等每日速报也在本枢纽更新。</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,14 @@
     <itunes:category text="Health &amp; Fitness"/>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>长寿前沿日报｜1月1日：1478人数据说清：有氧最助眠，多练反而未必更好</title>
+      <description>本期：不同运动方式对有睡眠障碍中老年人睡眠质量的荟萃分析（23项随机对照试验、1478人，有氧运动效应最大、每周约539 MET-分钟时预测效果最好且呈倒U形，证据确定性低到中等）；特立帕肽注射液仿制药获FDA最终批准（560微克预充笔，用于骨折高风险骨质疏松，上市日期未给）；帕博西利仿制药只是暂时批准，专利障碍清除前不能上市销售。</description>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 -0700</pubDate>
+      <guid isPermaLink="false">longevity-2027-01-01</guid>
+      <enclosure url="https://raw.githubusercontent.com/Ezra-Zhao/ezra-content-hub/main/content/longevity/2027-01-01/audio.mp3" length="1013569" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+    </item>
     <item>
       <title>长寿前沿日报·晚间版｜12月31日：八十岁以后中风溶栓，近半数人三个月后能自己生活</title>
       <description>本期：主打新增——《神经病学·临床实践》5项随机试验荟萃分析1328名80岁及以上急性缺血性中风患者，90天功能独立47.5%对39.9%，出血3.2%对3.0%、死亡19.5%对20.8%差别不显著。快讯新增：《临床肥胖》停用肠促胰素类药物后心血管反弹双重差分分析，890对890配对，观察性不等于因果。轮换位新增：《预防医学报告》台湾118名65岁以上门诊老人队列，11人升至中高强度，1年后生活质量评分多涨8.62分。三条均为当日下午新增，不重复日间版。</description>
