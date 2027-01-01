@@ -3711,6 +3711,22 @@
    "category": "时效",
    "episodes": [
     {
+     "date": "2027-01-01",
+     "title": "新闻矩阵｜1月1日早间版：俄乌停火今晚到期换俘收官逾三千四百人，伊朗再称四艘油轮霍尔木兹触雷，美股休市铜关税今日生效",
+     "scripture": "",
+     "theme": "新闻矩阵｜1月1日早间版：俄乌停火今晚到期换俘收官逾三千四百人，伊朗再称四艘油轮霍尔木兹触雷，美股休市铜关税今日生效",
+     "audio": "content/news-am/2027-01-01/audio.mp3",
+     "page": "content/news-am/2027-01-01/index.md",
+     "duration_sec": 313,
+     "duration": "5:13",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
+    {
      "date": "2026-12-31",
      "title": "新闻矩阵｜12月31日早间版：俄乌停火首夜无空袭今日再换三百五十人，伊朗称七艘油轮霍尔木兹触雷，美股三连跌道指失守五万",
      "scripture": "",
@@ -4639,7 +4655,7 @@
      }
     }
    ],
-   "count": 58,
+   "count": 59,
    "related": [
     "fred-am",
     "fred-pm",
@@ -4658,6 +4674,22 @@
    "desc": "每日 21 点综合新闻播报：当日要闻收官与次日日程。主讲 Guangyi Zhao。",
    "category": "时效",
    "episodes": [
+    {
+     "date": "2026-12-31",
+     "title": "新闻矩阵｜12月31日晚间版：第二批换俘完成两日一千四百人回家过年，美股四连跌收官油价一天涨百分之六",
+     "scripture": "",
+     "theme": "新闻矩阵｜12月31日晚间版：第二批换俘完成两日一千四百人回家过年，美股四连跌收官油价一天涨百分之六",
+     "audio": "content/news-pm/2026-12-31/audio.mp3",
+     "page": "content/news-pm/2026-12-31/index.md",
+     "duration_sec": 249,
+     "duration": "4:09",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-30",
      "title": "新闻矩阵｜12月30日晚间版：俄乌新年停火生效首日各换三百五十人，道指三连跌失守五万点",
@@ -5554,7 +5586,7 @@
      }
     }
    ],
-   "count": 56,
+   "count": 57,
    "related": [
     "fred-am",
     "fred-pm",
