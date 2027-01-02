@@ -410,6 +410,12 @@ def main():
         os.makedirs(OUT_ROOT, exist_ok=True)
         open(os.path.join(OUT_ROOT, "index.html"), "w",
              encoding="utf-8").write(render_top_index(existing))
+        # 灵修入口「最近一期」按钮跟随最新逐字稿自动更新（2027-01-02 巡检整改）
+        import subprocess as _sp
+        _r = _sp.run([sys.executable, os.path.join(
+            os.path.dirname(os.path.abspath(__file__)),
+            "update_devotion_entry.py")], capture_output=True, text=True)
+        print("[devotion-entry]", (_r.stdout or _r.stderr).strip())
 
 
 if __name__ == "__main__":
