@@ -14433,6 +14433,16 @@
    "category": "信仰",
    "episodes": [
     {
+     "date": "2027-01-02",
+     "title": "第13篇：爱，是弯下腰来",
+     "scripture": "约翰福音 13:1-35",
+     "theme": "约翰福音第十三章：逾越节前的最后一晚，耶稣知道自己的时候到了，却起身脱了外衣、束上毛巾，一盆水挨个给门徒洗脚——连几个小时后要出卖他的犹大也在内。然后他留下一条新命令：我怎样爱你们，你们也要怎样相爱。爱，是弯下腰来。",
+     "audio": "content/audiobook-john/2027-01-02-ch13/audio.mp3",
+     "page": "content/audiobook-john/2027-01-02-ch13/index.md",
+     "duration_sec": 985,
+     "duration": "16:24"
+    },
+    {
      "date": "2026-12-29",
      "title": "第12篇：倒掉一年的工钱，浪费吗",
      "scripture": "约翰福音 12:1-19",
@@ -14553,7 +14563,7 @@
      "duration": "16:02"
     }
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "yishixianfeng",
