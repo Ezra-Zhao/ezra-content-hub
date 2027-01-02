@@ -13636,7 +13636,7 @@
    "slot": "晚间",
    "desc": "取当日美国头条，从中国与世界历史中找对应事件，讲清前因后果再作评论。主讲 Guangyi Zhao。",
    "category": "时效",
-   "count": 47,
+   "count": 48,
    "related": [
     "news-am",
     "news-pm",
@@ -13647,6 +13647,22 @@
    ],
    "title": "弹古论今 · History Rhymes",
    "episodes": [
+    {
+     "date": "2027-01-01",
+     "title": "《弹古论今》1月1日｜167人免死只走一半：纽森减刑撞上3比2，对照唐太宗纵囚与欧阳修那句上下交相贼",
+     "scripture": "",
+     "theme": "纽森减刑167名死囚只走一半：原拟全减548人、被州最高法院4票门槛挡住，对照唐太宗纵囚与欧阳修《纵囚论》。开工到期21条预判全对账（应验17、未应验4），四条新预判登记。",
+     "audio": "content/history-rhymes/2027-01-01/audio.mp3",
+     "page": "content/history-rhymes/2027-01-01/index.md",
+     "duration_sec": 1049,
+     "duration": "17:29",
+     "video_url": "",
+     "links": {
+      "spotify": "",
+      "x": "",
+      "youtube": ""
+     }
+    },
     {
      "date": "2026-12-30",
      "title": "《弹古论今》12月30日｜一把符调十万兵，一条算法锁全网：NSA点名P-256脆弱，对照杜虎符与信陵君窃符救赵",
